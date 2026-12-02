@@ -64,6 +64,24 @@ Selected major development activity and the plans and datasets needed to underst
 
   [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/RailYardsEnvironmentalLeadBasedPaintReport.pdf/view) · [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/RailYardsEnvironmentalLeadBasedPaintReport.pdf)
 
+## New Mexico State Fairgrounds
+
+- [State Fairgrounds District Act (2025 SB 481) (archived PDF)](https://files.abqinfo.com/development-land-use/projects/state-fairgrounds-district-act-sb481-2025.pdf)
+
+  Creates the district at Albuquerque’s State Fairgrounds and defines its boundaries, governing board, taxing powers, and authority to issue bonds. [Official source](https://www.nmlegis.gov/Sessions/25%20Regular/final/SB0481.pdf) · [Legislative record](https://www.nmlegis.gov/Legislation/Legislation?Chamber=S&LegNo=481&LegType=B&year=25)
+
+- [March 2026 State Fairgrounds District Board Packet (archived PDF)](https://files.abqinfo.com/development-land-use/projects/state-fairgrounds-district-march-2026-board-packet.pdf)
+
+  Includes the board agenda and Stantec’s draft master plan, which sets out site conditions, community feedback, redevelopment concepts, implementation phases, and economic analysis. [Official source](https://www.fairgroundsdistrict.nm.gov/wp-content/uploads/2026/10/SFDB-03262026-Package-W_Supplemental-Info-1.pdf)
+
+- [Estimating the Economic, Fiscal, and Social Impacts of Fairgrounds Redevelopment (archived PDF)](https://files.abqinfo.com/development-land-use/projects/state-fairgrounds-economic-fiscal-social-impacts-2025.pdf)
+
+  Presents preliminary August 2025 analysis comparing three scenarios for the State Fair and racetrack, with discussion of jobs, tax revenue, housing, and displacement. [Official source](https://www.fairgroundsdistrict.nm.gov/wp-content/uploads/2025/11/StateFairPresentation_16August25.pptx.pdf)
+
+- [Governor’s State Fair Task Force Recommendations and Final Report (archived PDF)](https://files.abqinfo.com/development-land-use/projects/governors-state-fair-task-force-report-2006.pdf)
+
+  Records the task force’s January 2006 recommendations on the fair’s mission, governing structure, finances, and whether to keep the fair at its Albuquerque site. The district’s scan contains the recommendations section and refers to separate supporting tabs. [Official source](https://www.fairgroundsdistrict.nm.gov/wp-content/uploads/2025/10/Governors_State_Fair_Task_Force_2006.pdf)
+
 ## Redevelopment Portfolio
 
 - [De Anza Motor Lodge Redevelopment Official Notice of Decision (2015 Archived PDF)](https://files.abqinfo.com/development-land-use/projects/cabq-de-anza-motor-lodge-official-notice-decision-2015.pdf)
