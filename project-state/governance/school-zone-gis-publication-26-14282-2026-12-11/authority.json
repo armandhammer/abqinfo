@@ -1,0 +1,26 @@
+{
+  "governance_metadata": {
+    "governance_id": "owner-school-zone-gis-publication-26-14282-2026-12-11"
+  },
+  "approval_question": "Do you approve uploading those two ZIPs to R2?",
+  "owner_response": "yes",
+  "city_source_confirmation": {
+    "owner_confirmation": "The files came from an IPRA request. They are straight from the Albuquerque Clerk's office.",
+    "source": "City of Albuquerque Office of the City Clerk, IPRA request 26-14282; request number recorded in the staged folder name.",
+    "public_reference": "https://www.cabq.gov/clerk/public-records/public-records",
+    "inference_limit": "The portal reference explains the records process. It is not represented as a direct download, and confirmation of delivery is distinct from completeness or currency of the data."
+  },
+  "archive_objects": [
+    {
+      "r2_key": "transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip",
+      "sha256": "004dfc90eda14815de7c22b33201d9a4ad4f7c49095df7fd828ed7c3a52e8fa4",
+      "size_bytes": 468311
+    },
+    {
+      "r2_key": "transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip",
+      "sha256": "206761b8415fa02ce3c7af2513eda0121f8b6eea95d764b91c17f3f80e4aaf90",
+      "size_bytes": 688816
+    }
+  ],
+  "authorized_action": "Upload only the two specified ZIP wrappers containing the unchanged City shapefile components, for public archival under the exact keys, sizes and SHA-256 values shown. Current R2 storage and absent keys must be verified. Verify the full public bytes before site implementation. The original conditional site-addition request proceeds through the unmerged content PR workflow. No overwrite, deletion, other object, merge or production deployment is authorized."
+}
