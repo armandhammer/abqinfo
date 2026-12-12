@@ -12,7 +12,7 @@
   ],
   "precedence_rule": "No newest-artifact precedence. Active until explicit authorized supersession.",
   "audit_artifact": "project-state/governance/audit-2026-09-27/artifact-audit.json",
-  "audit_sha256": "530db70c74d1c018cef6168f3a6dc2bb3d28f33f6b160bb09222782857aa3584",
+  "audit_sha256": "f6af16cd5b96b54d42fc44e04840f311c176c717add9efd81a3b79758437843b",
   "entries": [
     {
       "governance_id": "authorization-profile-ordinary-review-large",
@@ -36737,6 +36737,44 @@
       "settled_decisions": [],
       "unresolved_gates": [],
       "implementation_status": "authorized_closeout"
+    },
+    {
+      "governance_id": "owner-school-zone-gis-publication-26-14282-2026-12-11",
+      "category": "active storage/external-action authorization",
+      "title": "Owner approval for the two public-records request 26-14282 school GIS archives",
+      "scope": {
+        "task_ids": [
+          "school-zone-gis-publication-26-14282-2026-12-11"
+        ],
+        "candidate_ids": [
+          "local-school-flashing-beacons-26-14282",
+          "local-school-zones-26-14282"
+        ]
+      },
+      "authority": "Explicit current owner approval of the two specified archive objects",
+      "decision_date": "2026-12-11",
+      "effective_date": "2026-12-11",
+      "state": "active",
+      "controlling_artifacts": [
+        {
+          "path": "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/authority.json",
+          "sha256": "6974f9a62246d620f5223ec8f72a7f3add0b10dab60a127a8e3c53e0b87e9ac8",
+          "binding_pointers": [
+            "/"
+          ]
+        }
+      ],
+      "binding_requirement": "Upload only the two specified ZIP wrappers containing the unchanged City shapefile components, for public archival under the exact keys, sizes and SHA-256 values shown. Current R2 storage and absent keys must be verified. Verify the full public bytes before site implementation. The original conditional site-addition request proceeds through the unmerged content PR workflow. No overwrite, deletion, other object, merge or production deployment is authorized.",
+      "required_actions": [
+        "Upload only the two specified ZIP wrappers containing the unchanged City shapefile components, for public archival under the exact keys, sizes and SHA-256 values shown. Current R2 storage and absent keys must be verified. Verify the full public bytes before site implementation. The original conditional site-addition request proceeds through the unmerged content PR workflow. No overwrite, deletion, other object, merge or production deployment is authorized."
+      ],
+      "prohibited_actions": [
+        "Overwrite, deletion, unrelated uploads, or site-content merge or deployment."
+      ],
+      "constraints": [],
+      "settled_decisions": [],
+      "unresolved_gates": [],
+      "implementation_status": "Exact two-object authorization; operational receipts are separate."
     }
   ]
 }
