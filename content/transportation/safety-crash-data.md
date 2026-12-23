@@ -198,6 +198,12 @@ title: "Safety & Crash Data"
 
   Provides Albuquerque middle and high school zone flasher schedules, including activation times, locations, shared-school schedules, and operational notes. Obtained through an Inspection of Public Records Act (IPRA) request, this 33-page record is archived unchanged by ABQInfo. The PDF identifies no issuing agency or single effective date.
 
+- **Albuquerque School Zones and Flashing Beacons (Archived GIS data)**
+
+  Maps 229 school-zone polygons and 125 school-flasher locations from two GIS layers released by the Albuquerque City Clerk under public-records request 26-14282. City materials include August 2026 metadata, while the layers’ effective dates are unconfirmed. Some school-zone attributes are missing or marked unknown.
+
+  [School Zones shapefile (ZIP)](https://files.abqinfo.com/transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip) · [School Flashing Beacons shapefile (ZIP)](https://files.abqinfo.com/transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip) · [City of Albuquerque Public Records](https://www.cabq.gov/clerk/public-records/public-records)
+
 ### APS Vision Zero Task Force Records
 
 - [Task Force Meeting 1 Notes (2021 archived PDF)](https://files.abqinfo.com/transportation/bicycling/safety-crash-data/aps-vision-zero-task-force-meeting-1-2021.pdf)

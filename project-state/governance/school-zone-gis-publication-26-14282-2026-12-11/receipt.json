@@ -1,0 +1,223 @@
+{
+  "artifact_type": "nonbinding_publication_receipt",
+  "task_id": "school-zone-gis-publication-26-14282-2026-12-11",
+  "review": [
+    {
+      "candidate_id": "local-school-flashing-beacons-26-14282",
+      "scope": "The points directly identify Albuquerque City-owned and maintained school-flasher locations. They show the distribution of this school safety infrastructure and complement the existing timing PDF.",
+      "quality": "125 indexed point features matched 125 DBF rows and were rendered in a single overview. All 125 were labeled School Flasher and Existing. DMD credit and August 27, 2026 metadata occur in the broader DMD_Signalized_Intersections layer metadata. Data includes editor-account and internal asset fields as well as site locations; it does not supply activation times.",
+      "comparison": "The City Signalized Intersections live service has a School Flasher category and a corresponding schema. Exact feature/edition equality to the staged snapshot was not established.",
+      "publication_recommendation": "Include as a dated, paired GIS download under School Transportation Safety after authorization, governed archival and full archive verification."
+    },
+    {
+      "candidate_id": "local-school-zones-26-14282",
+      "scope": "The street-level Albuquerque zone boundaries and crossing conditions provide material geographic context for school transportation safety. They differ from the City dashboard that assesses discrete school crossings.",
+      "quality": "229 indexed PolygonZ features with closed rings matched 229 DBF rows and rendered in the overview. The metadata title is School_Zones and its modification stamp is 20260827, but it supplies no issuer credit or effective date in the inspected fields. Includes elementary, middle and high school records and other classifications. Of 229, 21 lack a school name, 8 have Unknown crossing conditions, 5 have a zero speed value, and the field verification codes are X (204) and Y (25), with no confirmed definition. The layer should be described as a dated inventory snapshot and not used as a present-day restriction or completeness claim.",
+      "publication_recommendation": "Include as a dated, paired GIS download under School Transportation Safety after authorization, governed archival and full archive verification."
+    }
+  ],
+  "source_confirmation": {
+    "owner_confirmation": "The files came from an IPRA request. They are straight from the Albuquerque Clerk's office.",
+    "source": "City of Albuquerque Office of the City Clerk, IPRA request 26-14282; request number recorded in the staged folder name.",
+    "public_reference": "https://www.cabq.gov/clerk/public-records/public-records",
+    "inference_limit": "The portal reference explains the records process. It is not represented as a direct download, and confirmation of delivery is distinct from completeness or currency of the data."
+  },
+  "original_gis_members": [
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Flashing_Beacons.CPG.cpg",
+      "size_bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Flashing_Beacons.dbf",
+      "size_bytes": 179488,
+      "sha256": "7c4828e25182a4182a8b3270ca46244822b1752493494b0db7e1fbb44b586a66"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Flashing_Beacons.prj",
+      "size_bytes": 503,
+      "sha256": "172255104737c77687fc1cec3d9e14993816f1464f1c41f7ca63e208bd05b5d4"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Flashing_Beacons.sbn",
+      "size_bytes": 1476,
+      "sha256": "eb0ff223bf85c0e4abb5ad4b4d1d719044e9ce259958ba9959bf8418642c59c8"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Flashing_Beacons.sbx",
+      "size_bytes": 228,
+      "sha256": "8b69e8ce4f21f48fd3b0958e1cf1863c6172537a7d7bbb7367ad82d28af46352"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Flashing_Beacons.shp",
+      "size_bytes": 3600,
+      "sha256": "6055c6b6c2329b621ff25267bce6e46a457511bc928ee38b4e6e478149d0cc43"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Flashing_Beacons.shp.xml",
+      "size_bytes": 280833,
+      "sha256": "a967a88632d677c16ef9a7a64b9a80df3763cb534d95a4223ae54bfebd69226d"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Flashing_Beacons.shx",
+      "size_bytes": 1100,
+      "sha256": "144aaf6f9639eb04d9707958ada30445e9352b0c337e00db18b78dbb2ced3eb2"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Zones.cpg",
+      "size_bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Zones.dbf",
+      "size_bytes": 538861,
+      "sha256": "1b0e716615b924ee9b676dbf56cce9c941d46484e95cd8bc6dafd7f372e7e916"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Zones.prj",
+      "size_bytes": 503,
+      "sha256": "172255104737c77687fc1cec3d9e14993816f1464f1c41f7ca63e208bd05b5d4"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Zones.sbn",
+      "size_bytes": 2332,
+      "sha256": "011629ceda6ea18a7ae9bf8ded2e2f34897e6df6d45fea8fb58d127a61592eb6"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Zones.sbx",
+      "size_bytes": 252,
+      "sha256": "5db6666736d38c49b806844f74c38f81e8339a69def99ef64087981aeed1c1f9"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Zones.shp",
+      "size_bytes": 111580,
+      "sha256": "61d6a09823b6c53dc1fda7081ee135d8cc256af2ee47500be4d85e3e7cadd04b"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Zones.shp.xml",
+      "size_bytes": 32457,
+      "sha256": "1c4397195378a65eb06b6624336973eed9a4de337fee1db443584b41533e7375"
+    },
+    {
+      "path": "research/staging/document-review/26-14282_2026-12-01 08_51_16 -0700/School_Zones.shx",
+      "size_bytes": 1932,
+      "sha256": "690ca2a9453013220a355d7e09d3e9157da98c25b245489f9bd3d0babbfeaffa"
+    }
+  ],
+  "entry": {
+    "page": "content/transportation/safety-crash-data.md",
+    "heading": "School Transportation Safety",
+    "title": "Albuquerque School Zones and Flashing Beacons",
+    "description": "Maps 229 school-zone polygons and 125 school-flasher locations from two GIS layers released by the Albuquerque City Clerk under public-records request 26-14282. The August 2026 metadata dates the snapshot. Some school-zone attributes are missing or marked unknown.",
+    "source_label": "City of Albuquerque public records",
+    "related_entry": "Albuquerque Middle and High School Zone Active Timings"
+  },
+  "archive_intent": [
+    {
+      "candidate_id": "local-school-flashing-beacons-26-14282",
+      "path": "tmp/school-zone-26-14282/abq-school-flashing-beacons-ipra-26-14282.zip",
+      "r2_key": "transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip",
+      "sha256": "004dfc90eda14815de7c22b33201d9a4ad4f7c49095df7fd828ed7c3a52e8fa4",
+      "size_bytes": 468311,
+      "verified_members": [
+        "School_Flashing_Beacons.CPG.cpg",
+        "School_Flashing_Beacons.dbf",
+        "School_Flashing_Beacons.prj",
+        "School_Flashing_Beacons.sbn",
+        "School_Flashing_Beacons.sbx",
+        "School_Flashing_Beacons.shp",
+        "School_Flashing_Beacons.shp.xml",
+        "School_Flashing_Beacons.shx"
+      ]
+    },
+    {
+      "candidate_id": "local-school-zones-26-14282",
+      "path": "tmp/school-zone-26-14282/abq-school-zones-ipra-26-14282.zip",
+      "r2_key": "transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip",
+      "sha256": "206761b8415fa02ce3c7af2513eda0121f8b6eea95d764b91c17f3f80e4aaf90",
+      "size_bytes": 688816,
+      "verified_members": [
+        "School_Zones.cpg",
+        "School_Zones.dbf",
+        "School_Zones.prj",
+        "School_Zones.sbn",
+        "School_Zones.sbx",
+        "School_Zones.shp",
+        "School_Zones.shp.xml",
+        "School_Zones.shx"
+      ]
+    }
+  ],
+  "dry_run": {
+    "current_r2_bytes": 11035847253,
+    "combined_projected_r2_bytes": 11037004380,
+    "destination_keys": "Both absent at read-only preflight."
+  },
+  "upload_results": {
+    "local-school-flashing-beacons-26-14282": {
+      "ObjectKey": "transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip",
+      "PublicUrl": "https://files.abqinfo.com/transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip",
+      "Bytes": 468311,
+      "CurrentR2Bytes": 11035847253,
+      "ProjectedR2Bytes": 11036315564,
+      "ContentType": "application/zip",
+      "SHA256": "004dfc90eda14815de7c22b33201d9a4ad4f7c49095df7fd828ed7c3a52e8fa4",
+      "R2Metadata": [
+        "{",
+        "    \"AcceptRanges\": \"bytes\",",
+        "    \"LastModified\": \"2026-12-12T00:35:40+00:00\",",
+        "    \"ContentLength\": 468311,",
+        "    \"ETag\": \"\\\"75cd2f2162272d0def634277c09fb626\\\"\",",
+        "    \"ContentType\": \"application/zip\",",
+        "    \"Metadata\": {}",
+        "}"
+      ]
+    },
+    "local-school-zones-26-14282": {
+      "ObjectKey": "transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip",
+      "PublicUrl": "https://files.abqinfo.com/transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip",
+      "Bytes": 688816,
+      "CurrentR2Bytes": 11036315564,
+      "ProjectedR2Bytes": 11037004380,
+      "ContentType": "application/zip",
+      "SHA256": "206761b8415fa02ce3c7af2513eda0121f8b6eea95d764b91c17f3f80e4aaf90",
+      "R2Metadata": [
+        "{",
+        "    \"AcceptRanges\": \"bytes\",",
+        "    \"LastModified\": \"2026-12-12T00:36:12+00:00\",",
+        "    \"ContentLength\": 688816,",
+        "    \"ETag\": \"\\\"36f670bafc0846eb7abd37178d4ba851\\\"\",",
+        "    \"ContentType\": \"application/zip\",",
+        "    \"Metadata\": {}",
+        "}"
+      ]
+    }
+  },
+  "public_verification": {
+    "local-school-flashing-beacons-26-14282": {
+      "public_url": "https://files.abqinfo.com/transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip",
+      "size_bytes": 468311,
+      "checksum_sha256": "004dfc90eda14815de7c22b33201d9a4ad4f7c49095df7fd828ed7c3a52e8fa4",
+      "byte_identical": true,
+      "verified_at": "2026-12-12T00:35:35.3593667Z"
+    },
+    "local-school-zones-26-14282": {
+      "public_url": "https://files.abqinfo.com/transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip",
+      "size_bytes": 688816,
+      "checksum_sha256": "206761b8415fa02ce3c7af2513eda0121f8b6eea95d764b91c17f3f80e4aaf90",
+      "byte_identical": true,
+      "verified_at": "2026-12-12T00:36:06.8927581Z"
+    }
+  },
+  "archive_summary": {
+    "uploaded_objects": 2,
+    "bytes_added": 1157127,
+    "full_public_downloads_verified": 2
+  },
+  "validation_attempts": [
+    {
+      "result": "corrected",
+      "finding": "Master inventory validation flagged the initial flasher description at 15 words. Expanded it to fit the 20–50 word requirement without changing the public page or archive objects."
+    }
+  ]
+}

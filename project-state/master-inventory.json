@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:47:59.256318Z",
+  "generated_at": "2026-12-23T20:12:10.464800Z",
   "allowed_statuses": [
     "pending review",
     "approved for addition",
@@ -25,7 +25,7 @@
     "parsed": 0,
     "description drafted": 0,
     "placement assigned": 360,
-    "implemented": 330,
+    "implemented": 332,
     "validated": 1473,
     "excluded": 2873,
     "duplicate": 1603,
@@ -13346,6 +13346,117 @@
       "local_path": null,
       "discovered_at": "2026-08-04T15:02:46.6505999Z",
       "updated_at": "2026-08-20T15:35:24.8762795Z"
+    },
+    {
+      "id": "local-school-zones-26-14282",
+      "status": "implemented",
+      "source_url": null,
+      "direct_file_url": null,
+      "r2_url": "https://files.abqinfo.com/transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip",
+      "r2_key": "transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip",
+      "r2_etag": "36f670bafc0846eb7abd37178d4ba851",
+      "r2_last_modified": "2026-12-12T00:36:12+00:00",
+      "agency": "City of Albuquerque",
+      "title": "Albuquerque School Zones",
+      "date": null,
+      "file_type": "ZIP",
+      "size_bytes": 688816,
+      "checksum_sha256": "206761b8415fa02ce3c7af2513eda0121f8b6eea95d764b91c17f3f80e4aaf90",
+      "page_count": 0,
+      "parent_url": "https://www.cabq.gov/clerk/public-records/public-records",
+      "referring_urls": [
+        "https://www.cabq.gov/clerk/public-records/public-records"
+      ],
+      "discovery_path": [
+        "https://www.cabq.gov/clerk/public-records/public-records",
+        "IPRA request 26-14282"
+      ],
+      "discovery_method": "Owner-supplied files released by the Albuquerque City Clerk in response to IPRA request 26-14282",
+      "crawl_depth": 0,
+      "cited_predecessors": [],
+      "cited_successors": [],
+      "provenance_status": "Clerk release confirmed by the owner. Full public archive bytes verified.",
+      "provenance": {
+        "response_agency_or_request_number": "City of Albuquerque Office of the City Clerk, 26-14282",
+        "release_evidence": "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/receipt.json",
+        "packaging": "Uncompressed ABQInfo ZIP of eight unchanged City shapefile components.",
+        "public_reference": "https://www.cabq.gov/clerk/public-records/public-records"
+      },
+      "proposed_canonical_page": "content/transportation/safety-crash-data.md",
+      "description": "Contains 229 Albuquerque school-zone polygons with available school names, crossing conditions, and recorded speed values. Some fields are unknown or unset.",
+      "description_word_count": 21,
+      "processing_notes": [
+        "August 2026 GIS metadata. Effective dates and completeness of the City layers are unverified.",
+        "229 indexed PolygonZ features with closed rings matched 229 DBF rows and rendered in the overview. The metadata title is School_Zones and its modification stamp is 20260827, but it supplies no issuer credit or effective date in the inspected fields. Includes elementary, middle and high school records and other classifications. Of 229, 21 lack a school name, 8 have Unknown crossing conditions, 5 have a zero speed value, and the field verification codes are X (204) and Y (25), with no confirmed definition. The layer should be described as a dated inventory snapshot and not used as a present-day restriction or completeness claim."
+      ],
+      "implementation_location": "content/transportation/safety-crash-data.md",
+      "implementation_locations": [
+        "content/transportation/safety-crash-data.md"
+      ],
+      "cross_listing_approved": false,
+      "validation_status": "not run",
+      "exclusion_reason": null,
+      "local_path": null,
+      "discovered_at": "2026-12-11",
+      "updated_at": "2026-12-12T00:37:16.533646Z",
+      "scope_assessment": {
+        "assessed_at": "2026-12-12T00:37:16.533646Z",
+        "geographic_institutional_scope": "City of Albuquerque school transportation safety infrastructure as released by the Albuquerque City Clerk.",
+        "specific_albuquerque_connection": "The street-level Albuquerque zone boundaries and crossing conditions provide material geographic context for school transportation safety. They differ from the City dashboard that assesses discrete school crossings.",
+        "abqinfo_public_information_value": "Contains 229 Albuquerque school-zone polygons with available school names, crossing conditions, and recorded speed values. Some fields are unknown or unset.",
+        "general_context_exclusion_test": "The records identify actual Albuquerque infrastructure at specific mapped locations and provide street-level evidence for a core local public safety topic.",
+        "final_scope_decision": "passes_both_gates",
+        "substantive_rationale": "The two layers show where Albuquerque installed school flashers and which street segments its zone inventory covers. Together they let residents inspect the network and compare boundaries against flasher locations while preserving each City dataset separately."
+      },
+      "quality_assessment": {
+        "visual_inspection": "Reviewed the rendered geometry overview of both layers, and checked feature geometry, attribute row counts, and matching shapefile index entries.",
+        "page_count": 0,
+        "extractable_words": 0,
+        "feature_count": 229,
+        "standalone_public_value": "Shows mapped Albuquerque school safety infrastructure and its spatial distribution independent of the schedule PDF.",
+        "information_density": "Contains 229 Albuquerque school-zone polygons with available school names, crossing conditions, and recorded speed values. Some fields are unknown or unset.",
+        "series_component_relationships": "One of two companion shapefile datasets, each with eight unchanged component files. The school timing PDF remains a separate published schedule reference.",
+        "intended_publication_form": "Two archived ZIP downloads in a single grouped School Transportation Safety entry.",
+        "substantive_rationale": "The two layers show where Albuquerque installed school flashers and which street segments its zone inventory covers. Together they let residents inspect the network and compare boundaries against flasher locations while preserving each City dataset separately."
+      },
+      "publication_quality_decision": {
+        "decision": "passes",
+        "evidence": [
+          "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/receipt.json"
+        ],
+        "assessment": {
+          "document_function": "A GIS reference for Albuquerque school transportation safety infrastructure.",
+          "substantive_content": "Contains 229 Albuquerque school-zone polygons with available school names, crossing conditions, and recorded speed values. Some fields are unknown or unset.",
+          "durable_public_usefulness": "The snapshot supports historical comparisons and provides mappable detail about public school-area roadway infrastructure.",
+          "information_density": "Contains 229 Albuquerque school-zone polygons with available school names, crossing conditions, and recorded speed values. Some fields are unknown or unset.",
+          "unique_information": "This layer supplies structured feature geometries and attributes beyond the existing schedule PDF and school crossing dashboard.",
+          "rationale": "The two layers show where Albuquerque installed school flashers and which street segments its zone inventory covers. Together they let residents inspect the network and compare boundaries against flasher locations while preserving each City dataset separately.",
+          "reviewed_document_content": true,
+          "visual_inspection_completed": true,
+          "publication_form": "grouped_component",
+          "series_relationship": "component",
+          "aggregation_decision": {
+            "rationale": "Present both downloads together because the zone polygons and flasher points describe the same safety infrastructure at different geographic scales.",
+            "evidence": [
+              "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/receipt.json"
+            ],
+            "form": "grouped_component"
+          },
+          "page_count": 0,
+          "extracted_word_count": 0,
+          "feature_count": 229,
+          "currentness_review_required": true,
+          "currentness_review": {
+            "status": "historical_status_uncertain",
+            "authoritative_sources": [
+              "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/receipt.json",
+              "https://www.cabq.gov/clerk/public-records/public-records"
+            ],
+            "finding": "City GIS metadata was last updated in August 2026. The data have no verified effective date or current coverage guarantee.",
+            "publication_qualification": "The site identifies the August 2026 metadata, cites its City release, and describes the files as a snapshot."
+          }
+        }
+      }
     },
     {
       "id": "src-000279d5c044342f",
@@ -381726,6 +381837,117 @@
           "page_count": 213,
           "extracted_word_count": 65495,
           "measurement_method": "Poppler pdfinfo page count and pdftotext layout word tokens."
+        }
+      }
+    },
+    {
+      "id": "local-school-flashing-beacons-26-14282",
+      "status": "implemented",
+      "source_url": null,
+      "direct_file_url": null,
+      "r2_url": "https://files.abqinfo.com/transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip",
+      "r2_key": "transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip",
+      "r2_etag": "75cd2f2162272d0def634277c09fb626",
+      "r2_last_modified": "2026-12-12T00:35:40+00:00",
+      "agency": "City of Albuquerque",
+      "title": "Albuquerque School Flashing Beacons",
+      "date": null,
+      "file_type": "ZIP",
+      "size_bytes": 468311,
+      "checksum_sha256": "004dfc90eda14815de7c22b33201d9a4ad4f7c49095df7fd828ed7c3a52e8fa4",
+      "page_count": 0,
+      "parent_url": "https://www.cabq.gov/clerk/public-records/public-records",
+      "referring_urls": [
+        "https://www.cabq.gov/clerk/public-records/public-records"
+      ],
+      "discovery_path": [
+        "https://www.cabq.gov/clerk/public-records/public-records",
+        "IPRA request 26-14282"
+      ],
+      "discovery_method": "Owner-supplied files released by the Albuquerque City Clerk in response to IPRA request 26-14282",
+      "crawl_depth": 0,
+      "cited_predecessors": [],
+      "cited_successors": [],
+      "provenance_status": "Clerk release confirmed by the owner. Full public archive bytes verified.",
+      "provenance": {
+        "response_agency_or_request_number": "City of Albuquerque Office of the City Clerk, 26-14282",
+        "release_evidence": "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/receipt.json",
+        "packaging": "Uncompressed ABQInfo ZIP of eight unchanged City shapefile components.",
+        "public_reference": "https://www.cabq.gov/clerk/public-records/public-records"
+      },
+      "proposed_canonical_page": "content/transportation/safety-crash-data.md",
+      "description": "Contains 125 mapped Albuquerque school-flasher locations with street names, intersections, asset type and maintenance responsibility. The layer preserves locations of City-owned flashers in the August 2026 GIS snapshot.",
+      "description_word_count": 28,
+      "processing_notes": [
+        "August 2026 GIS metadata. Effective dates and completeness of the City layers are unverified.",
+        "125 indexed point features matched 125 DBF rows and were rendered in a single overview. All 125 were labeled School Flasher and Existing. DMD credit and August 27, 2026 metadata occur in the broader DMD_Signalized_Intersections layer metadata. Data includes editor-account and internal asset fields as well as site locations; it does not supply activation times."
+      ],
+      "implementation_location": "content/transportation/safety-crash-data.md",
+      "implementation_locations": [
+        "content/transportation/safety-crash-data.md"
+      ],
+      "cross_listing_approved": false,
+      "validation_status": "not run",
+      "exclusion_reason": null,
+      "local_path": null,
+      "discovered_at": "2026-12-11",
+      "updated_at": "2026-12-12T00:37:16.533646Z",
+      "scope_assessment": {
+        "assessed_at": "2026-12-12T00:37:16.533646Z",
+        "geographic_institutional_scope": "City of Albuquerque school transportation safety infrastructure as released by the Albuquerque City Clerk.",
+        "specific_albuquerque_connection": "The points directly identify Albuquerque City-owned and maintained school-flasher locations. They show the distribution of this school safety infrastructure and complement the existing timing PDF.",
+        "abqinfo_public_information_value": "Contains 125 mapped Albuquerque school-flasher locations with street names, intersections, asset type and maintenance responsibility.",
+        "general_context_exclusion_test": "The records identify actual Albuquerque infrastructure at specific mapped locations and provide street-level evidence for a core local public safety topic.",
+        "final_scope_decision": "passes_both_gates",
+        "substantive_rationale": "The two layers show where Albuquerque installed school flashers and which street segments its zone inventory covers. Together they let residents inspect the network and compare boundaries against flasher locations while preserving each City dataset separately."
+      },
+      "quality_assessment": {
+        "visual_inspection": "Reviewed the rendered geometry overview of both layers, and checked feature geometry, attribute row counts, and matching shapefile index entries.",
+        "page_count": 0,
+        "extractable_words": 0,
+        "feature_count": 125,
+        "standalone_public_value": "Shows mapped Albuquerque school safety infrastructure and its spatial distribution independent of the schedule PDF.",
+        "information_density": "Contains 125 mapped Albuquerque school-flasher locations with street names, intersections, asset type and maintenance responsibility.",
+        "series_component_relationships": "One of two companion shapefile datasets, each with eight unchanged component files. The school timing PDF remains a separate published schedule reference.",
+        "intended_publication_form": "Two archived ZIP downloads in a single grouped School Transportation Safety entry.",
+        "substantive_rationale": "The two layers show where Albuquerque installed school flashers and which street segments its zone inventory covers. Together they let residents inspect the network and compare boundaries against flasher locations while preserving each City dataset separately."
+      },
+      "publication_quality_decision": {
+        "decision": "passes",
+        "evidence": [
+          "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/receipt.json"
+        ],
+        "assessment": {
+          "document_function": "A GIS reference for Albuquerque school transportation safety infrastructure.",
+          "substantive_content": "Contains 125 mapped Albuquerque school-flasher locations with street names, intersections, asset type and maintenance responsibility.",
+          "durable_public_usefulness": "The snapshot supports historical comparisons and provides mappable detail about public school-area roadway infrastructure.",
+          "information_density": "Contains 125 mapped Albuquerque school-flasher locations with street names, intersections, asset type and maintenance responsibility.",
+          "unique_information": "This layer supplies structured feature geometries and attributes beyond the existing schedule PDF and school crossing dashboard.",
+          "rationale": "The two layers show where Albuquerque installed school flashers and which street segments its zone inventory covers. Together they let residents inspect the network and compare boundaries against flasher locations while preserving each City dataset separately.",
+          "reviewed_document_content": true,
+          "visual_inspection_completed": true,
+          "publication_form": "grouped_component",
+          "series_relationship": "component",
+          "aggregation_decision": {
+            "rationale": "Present both downloads together because the zone polygons and flasher points describe the same safety infrastructure at different geographic scales.",
+            "evidence": [
+              "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/receipt.json"
+            ],
+            "form": "grouped_component"
+          },
+          "page_count": 0,
+          "extracted_word_count": 0,
+          "feature_count": 125,
+          "currentness_review_required": true,
+          "currentness_review": {
+            "status": "historical_status_uncertain",
+            "authoritative_sources": [
+              "project-state/governance/school-zone-gis-publication-26-14282-2026-12-11/receipt.json",
+              "https://www.cabq.gov/clerk/public-records/public-records"
+            ],
+            "finding": "City GIS metadata was last updated in August 2026. The data have no verified effective date or current coverage guarantee.",
+            "publication_qualification": "The site identifies the August 2026 metadata, cites its City release, and describes the files as a snapshot."
+          }
         }
       }
     },
