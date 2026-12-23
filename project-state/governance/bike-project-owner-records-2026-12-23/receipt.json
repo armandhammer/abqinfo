@@ -459,5 +459,28 @@
       "local-on-street-bike-facilities-gap-closure-scoping-report": []
     },
     "inventory_checksum_matches": []
+  },
+  "official_context_checks": {
+    "MLK project page": "HTTP 200 HEAD",
+    "Buena Vista GAATC update": "HTTP 200 GET (HEAD unsupported)",
+    "2024 Bikeway Plan": "HTTP 200 HEAD; existing appearance retained and associated inventory context recorded."
+  },
+  "publication_pr": {
+    "url": "https://github.com/armandhammer/abqinfo/pull/224",
+    "state": "open draft, manual owner review pending",
+    "verified_content_commit": "18ad58c07bfbb4b70130c2507b6a783889348f8a",
+    "verified_content_preview": "https://a42d1318.abqinfo.pages.dev/transportation/bicycling/projects/",
+    "branch_preview": "https://codex-bike-project-owner-rec.abqinfo.pages.dev/transportation/bicycling/projects/",
+    "checks": "HTTP 200, nine exact archive links once each, previous HTTP links preserved, all three section anchors, unchanged count for existing 2024 plan link."
+  },
+  "validation_summary": {
+    "governance": "34 rules, zero conflicts or unresolved gates; final exact delta passed.",
+    "inventory": "7155 candidates, zero master inventory errors; counts and next pending pointer reconcile.",
+    "quality": "168 passing visible records; 1495 unchanged legacy failures; nine new records pass.",
+    "suite": "All remaining project validation commands completed after targeted correction of the duplicate plan URL and refresh of the empty human-review queue inventory hash. Hugo and rendered checks passed.",
+    "content_style": "Five pre-existing capitalization findings in untouched Area & Sector Plans and Roadway Studies pages. No findings in Bike Projects.",
+    "external_links": "The nine complete public archive downloads and three contextual official links passed focused checks; the optional site-wide external-link scan was omitted.",
+    "local_rendered_page": "Nine archive links exactly once, three section anchors, all pre-existing HTTP links preserved.",
+    "validation_log": "project-state/governance/bike-project-owner-records-2026-12-23/validation.log"
   }
 }
