@@ -200,7 +200,7 @@ title: "Safety & Crash Data"
 
 - **Albuquerque School Zones and Flashing Beacons (Archived GIS data)**
 
-  Maps 229 school-zone polygons and 125 school-flasher locations from two GIS layers released by the Albuquerque City Clerk under public-records request 26-14282. The August 2026 metadata dates the snapshot. Some school-zone attributes are missing or marked unknown.
+  Maps 229 school-zone polygons and 125 school-flasher locations from two GIS layers released by the Albuquerque City Clerk under public-records request 26-14282. City materials include August 2026 metadata, while the layers’ effective dates are unconfirmed. Some school-zone attributes are missing or marked unknown.
 
   [School Zones shapefile (ZIP)](https://files.abqinfo.com/transportation/safety-crash-data/abq-school-zones-ipra-26-14282.zip) · [School Flashing Beacons shapefile (ZIP)](https://files.abqinfo.com/transportation/safety-crash-data/abq-school-flashing-beacons-ipra-26-14282.zip) · [City of Albuquerque Public Records](https://www.cabq.gov/clerk/public-records/public-records)
 
