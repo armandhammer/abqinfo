@@ -32,6 +32,24 @@ Projects dated from 2021 through 2026 are grouped as recent. Projects from 2020 
 
   [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/cabq-mlk-sbl-faq-sheet_spanish_final.pdf)
 
+The following records were supplied directly by the City of Albuquerque.
+
+- [MLK Avenue Separated Bicycle Lane Pilot Engineering Fee Proposal (July 31, 2025 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/mlk-p720700-ntp-21-9.pdf)
+
+  WSP estimates engineering fees of $83,962.94 before applicable gross receipts tax for the pilot, with staff hours, rates, labor multiplier and reimbursables. The document records a fee proposal.
+
+- [MLK Avenue Separated Bicycle Lane Pilot Construction Plans (2025, Engineer-Signed PDF)](https://files.abqinfo.com/transportation/bicycling/projects/mlk-788890-production-signed.pdf)
+
+  Engineer-signed construction drawings for City project 788890 show delineators, protected intersections, bus-stop treatments, striping and signage between Arno Street and Oak Street. The City construction-approval block on the cover is blank.
+
+- [MLK Avenue Phase I Vertical Delineation Contractor Quote (October 7, 2025 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/mlk-vertical-delineation-phase-one-quote.pdf)
+
+  San Bar quotes $12,695.45 for estimated delineation and pavement-marking work between Arno and Edith, including parking stops, flexible markers and thermoplastic markings. The acceptance fields are blank.
+
+- [MLK Avenue Separated Bicycle Lane Pilot Payment Application (November 9, 2026 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/mlk-payment-application-353270.pdf)
+
+  RoadSafe requests $79,871.64 for project 788890 under purchase order P750300. The application includes annotated quantity questions and blank City recommendation and approval fields; whether payment was authorized or made remains unconfirmed.
+
 Questions or comments about this pilot: Valerie Hermanson at DMD, vhermanson@cabq.gov
 
 ### Buena Vista Bike Boulevard
@@ -48,7 +66,33 @@ Questions or comments about this pilot: Valerie Hermanson at DMD, vhermanson@cab
 
   [Official City GAATC Project Update Record](https://onbase.cabq.gov/publicaccess/api/Document/12239706/)
 
+The following design records were supplied directly by the City of Albuquerque.
+
+- [Buena Vista Bike Boulevard 90% Plans (August 2026, Preliminary PDF)](https://files.abqinfo.com/transportation/bicycling/projects/buena-vista-90pct-plans-2026-08-31.pdf)
+
+  The August 24, 2026, 90% submittal, supplied as an August 31 update, documents the preliminary corridor design, including traffic-calming treatments, ADA curb ramps, pavement markings, signing, signal plans, and construction quantities.
+
+- [Buena Vista Bike Boulevard 100% Iteris Detection Coordination (October 2026, Preliminary PDF)](https://files.abqinfo.com/transportation/bicycling/projects/buena-vista-100pct-iteris-detection-coordination.pdf)
+
+  Three preliminary traffic-signal coordination drawings identify proposed bicycle and pedestrian crossings and Iteris Vantage Apex detector and camera positions at Gibson Boulevard, Avenida Cesar Chavez, and Central Avenue. The sheets are marked preliminary.
+
+- [Buena Vista Bike Boulevard 90% Comment Review Matrix (November 17, 2026 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/buena-vista-comment-review-matrix-2026-11-17.pdf)
+
+  Records the responses to review comments on the 90% plans, including irrigation and utility coordination, quantities, pavement treatments, signing, striping, traffic calming, and signal details.
+
+- [Buena Vista Bike Boulevard 100% Plans (Approved November 30, 2026 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/buena-vista-approved-plans-2026-11-30.pdf)
+
+  The November 9, 2026, 100% plan set carries City construction approval dated November 30. It details curb ramps, pavement work, traffic calming, signing, striping, intersection geometry, and traffic-signal modifications along the 1.59-mile corridor.
+
 Questions or comments email Paul Olson at DMD polson@cabq.gov
+
+### On-Street Bicycle Facility Gap Closure
+
+- [Gap Closure for On-Street Bicycle Facilities Scoping Report (May 2023, Final PDF)](https://files.abqinfo.com/transportation/bicycling/projects/on-street-bike-facilities-gap-closure-scoping-report.pdf)
+
+  Evaluates bicycle facility gaps on Osuna Road, Claremont Avenue and San Pedro Drive, documenting existing conditions, survey and right-of-way needs, alternatives, engineering considerations, cost estimates, and supporting scoping materials.
+
+  City-supplied report · [Related Official 2024 Bikeway and Trail Facilities Plan](https://www.cabq.gov/planning/documents/2024-bikeway-and-trail-facilities-plan.pdf)
 
 ### Moon Street Cycletrack / Bike Boulevard
 
