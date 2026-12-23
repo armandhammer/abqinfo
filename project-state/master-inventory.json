@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:09:23.688715Z",
+  "generated_at": "2026-12-23T02:22:39.774579Z",
   "allowed_statuses": [
     "pending review",
     "approved for addition",
@@ -25,11 +25,11 @@
     "parsed": 0,
     "description drafted": 0,
     "placement assigned": 360,
-    "implemented": 232,
-    "validated": 1498,
-    "excluded": 2870,
+    "implemented": 235,
+    "validated": 1497,
+    "excluded": 2871,
     "duplicate": 1602,
-    "superseded": 260,
+    "superseded": 261,
     "blocked": 0,
     "requires human review": 0
   },
@@ -220133,7 +220133,7 @@
     },
     {
       "id": "src-99529b2a4c8db5aa",
-      "status": "validated",
+      "status": "superseded",
       "source_url": "https://onbase.cabq.gov/publicaccess/api/Document/12288706/",
       "direct_file_url": "https://onbase.cabq.gov/publicaccess/api/Document/12288706/",
       "r2_url": null,
@@ -220157,7 +220157,9 @@
       "discovery_method": "OnBase public Boards and Commissions MINUTES query",
       "crawl_depth": 1,
       "cited_predecessors": [],
-      "cited_successors": [],
+      "cited_successors": [
+        "local-gaatc-minutes-2026-08-10"
+      ],
       "provenance_status": "source URL recorded",
       "proposed_canonical_page": "content/transportation/bicycling/_index.md",
       "description": "Official City record of the Greater Albuquerque Active Transportation Committee meeting held on August 10, 2026, retained in the minutes-only history under Bicycling Trail Advisory and Accessibility.",
@@ -220165,18 +220167,18 @@
       "processing_notes": [
         "Added through OnBase public Boards and Commissions MINUTES query from the recorded authoritative source graph.",
         "Downloaded exact size: 1668895 bytes (1.59 MiB); SHA-256 recorded.",
-        "Added to the compact 2024-2026 GAATC minutes history; agendas and cancellation notices deliberately excluded."
+        "Added to the compact 2024-2026 GAATC minutes history; agendas and cancellation notices deliberately excluded.",
+        "Exact former source remains reachable. All 12 pages checked against current final; substantive text and attachments match apart from watermark and two bullet glyphs."
       ],
-      "implementation_location": "content/transportation/bicycling/_index.md",
-      "implementation_locations": [
-        "content/transportation/bicycling/_index.md"
-      ],
+      "implementation_location": null,
+      "implementation_locations": [],
       "cross_listing_approved": false,
-      "validation_status": "passed: authoritative source HTTP 200",
-      "exclusion_reason": null,
+      "validation_status": "superseded by current approved non-draft City minutes",
+      "exclusion_reason": "Prior August 10 OnBase copy has DRAFT watermarks on its three meeting-minute pages. The current official record 12317876 removes the watermark and October minutes record approval. Retained as historical provenance.",
       "local_path": "research/staging/queue/src-99529b2a4c8db5aa.pdf",
       "discovered_at": "2026-09-05T20:39:36.5358958Z",
-      "updated_at": "2026-09-05T20:51:45.9127397Z"
+      "updated_at": "2026-12-23T02:22:39.774579Z",
+      "canonical_candidate_id": "local-gaatc-minutes-2026-08-10"
     },
     {
       "id": "src-995b7fdf05d5fb91",
@@ -370429,6 +370431,456 @@
               "project-state/governance/bike-project-owner-records-2026-12-23/authority.json"
             ]
           }
+        }
+      }
+    },
+    {
+      "id": "local-gaatc-minutes-2026-08-10",
+      "status": "implemented",
+      "source_url": "https://onbase.cabq.gov/publicaccess/api/Document/12317876/",
+      "direct_file_url": "https://onbase.cabq.gov/publicaccess/api/Document/12317876/",
+      "r2_url": "https://files.abqinfo.com/transportation/bicycling/meetings/cabq-gaatc-minutes-2026-08-10.pdf",
+      "r2_key": "transportation/bicycling/meetings/cabq-gaatc-minutes-2026-08-10.pdf",
+      "r2_etag": "89ba22d4ec9a26ccc06a35a3a519484a",
+      "r2_last_modified": "2026-12-22T19:21:25-07:00",
+      "agency": "City of Albuquerque",
+      "title": "Greater Albuquerque Active Transportation Committee Meeting Minutes — August 10, 2026",
+      "date": "2026-08-10",
+      "file_type": "PDF",
+      "size_bytes": 1497019,
+      "checksum_sha256": "0664a36cd72c7baef775fdd88ad3f0deeff444c6c9176345a1cba373eadf1290",
+      "parent_url": "https://onbase.cabq.gov/publicaccess/",
+      "referring_urls": [
+        "https://onbase.cabq.gov/publicaccess/"
+      ],
+      "discovery_path": [
+        "https://onbase.cabq.gov/publicaccess/",
+        "https://onbase.cabq.gov/publicaccess/api/Document/12317876/"
+      ],
+      "discovery_method": "Owner-supplied official OnBase download; exact public Boards and Commissions MINUTES search",
+      "crawl_depth": 1,
+      "cited_predecessors": [
+        "src-99529b2a4c8db5aa"
+      ],
+      "cited_successors": [],
+      "provenance_status": "Official City OnBase source returned exact supplied SHA-256 and byte count. Public R2 download also matches.",
+      "proposed_canonical_page": "content/transportation/bicycling/_index.md",
+      "description": "Records the Buena Vista Bike Boulevard open house, planning-area assessment events, the Girard Streetscape phase-one design presentation and committee discussion. This approved version includes the meeting attachments and replaces the earlier draft.",
+      "description_word_count": 32,
+      "processing_notes": [
+        "All 12 pages visually reviewed and compared with the currently linked official copy 12288706, which has DRAFT watermarks on pages 1-3. The current catalog copy has no watermark and identical substantive text and accompanying slides/flyers; only two bullet glyphs differ in extracted text. October 19 minutes record approval of the August 10 minutes.",
+        "Official OnBase byte match verified."
+      ],
+      "implementation_location": "content/transportation/bicycling/_index.md",
+      "implementation_locations": [
+        "content/transportation/bicycling/_index.md"
+      ],
+      "cross_listing_approved": false,
+      "validation_status": "awaiting manual PR review and production verification",
+      "exclusion_reason": null,
+      "local_path": "research/staging/document-review/Boards & Commissions - GREATER ALBUQUERQUE ACTIVE TRANSPORTATION COMMITTEE MINUTES  8_10_2026.pdf",
+      "discovered_at": "2026-12-23T02:22:39.774579Z",
+      "updated_at": "2026-12-23T02:22:39.774579Z",
+      "scope_assessment": {
+        "assessed_at": "2026-12-23T02:22:39.774579Z",
+        "geographic_institutional_scope": "City of Albuquerque Greater Albuquerque Active Transportation Committee and municipal bicycle, pedestrian and traffic infrastructure.",
+        "specific_albuquerque_connection": "The record concerns the Albuquerque City advisory committee meeting on August 10, 2026, including named local projects and programs.",
+        "abqinfo_public_information_value": "Records the Buena Vista Bike Boulevard open house, planning-area assessment events, the Girard Streetscape phase-one design presentation and committee discussion. This approved version includes the meeting attachments and replaces the earlier draft.",
+        "general_context_exclusion_test": "This official dated local policy and infrastructure discussion directly supports the Albuquerque bicycle and transportation meeting history.",
+        "final_scope_decision": "passes_both_gates",
+        "substantive_rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy."
+      },
+      "quality_assessment": {
+        "document_function": "Official dated Albuquerque active transportation advisory committee meeting record and any attached project material.",
+        "substantive_content": "Three pages of meeting minutes and nine appended flyer and Girard Streetscape presentation pages; the current issued version removes the draft watermark from the earlier record.",
+        "durable_public_usefulness": "Provides a chronological local record of committee deliberations, transportation policy discussion and project design or implementation decisions.",
+        "information_density": "12 pages with 1552 extracted word tokens. Visual check of every page includes maps, slide content and any watermarks.",
+        "unique_information": "Three pages of meeting minutes and nine appended flyer and Girard Streetscape presentation pages; the current issued version removes the draft watermark from the earlier record.",
+        "rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy.",
+        "standalone_public_value": "substantive",
+        "reviewed_document_content": true,
+        "visual_inspection_completed": true,
+        "visual_inspection_notes": "All 12 pages visually reviewed and compared with the currently linked official copy 12288706, which has DRAFT watermarks on pages 1-3. The current catalog copy has no watermark and identical substantive text and accompanying slides/flyers; only two bullet glyphs differ in extracted text. October 19 minutes record approval of the August 10 minutes.",
+        "publication_form": "grouped_component",
+        "series_relationship": "serial",
+        "family_component_review": "Maintain one official issued record per meeting date in the GAATC minutes history. Related presentations remain inside their original meeting packet.",
+        "page_count": 12,
+        "extracted_word_count": 1552,
+        "measurement_method": "Poppler pdfinfo and pdftotext -layout; visual contact sheets for all pages.",
+        "aggregation_decision": {
+          "form": "grouped_component",
+          "rationale": "Retain each complete official PDF within the existing chronological committee minutes index; related materials stay in their original packets.",
+          "evidence": [
+            "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+            "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+          ]
+        }
+      },
+      "publication_quality_decision": {
+        "decision": "passes",
+        "authority": "decision-gaatc-minutes-2026-12-23",
+        "assessed_at": "2026-12-23T02:22:39.774579Z",
+        "evidence": [
+          "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+          "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+        ],
+        "assessment": {
+          "document_function": "Official dated Albuquerque active transportation advisory committee meeting record and any attached project material.",
+          "substantive_content": "Three pages of meeting minutes and nine appended flyer and Girard Streetscape presentation pages; the current issued version removes the draft watermark from the earlier record.",
+          "durable_public_usefulness": "Provides a chronological local record of committee deliberations, transportation policy discussion and project design or implementation decisions.",
+          "information_density": "12 pages with 1552 extracted word tokens. Visual check of every page includes maps, slide content and any watermarks.",
+          "unique_information": "Three pages of meeting minutes and nine appended flyer and Girard Streetscape presentation pages; the current issued version removes the draft watermark from the earlier record.",
+          "rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy.",
+          "standalone_public_value": "substantive",
+          "reviewed_document_content": true,
+          "visual_inspection_completed": true,
+          "visual_inspection_notes": "All 12 pages visually reviewed and compared with the currently linked official copy 12288706, which has DRAFT watermarks on pages 1-3. The current catalog copy has no watermark and identical substantive text and accompanying slides/flyers; only two bullet glyphs differ in extracted text. October 19 minutes record approval of the August 10 minutes.",
+          "publication_form": "grouped_component",
+          "series_relationship": "serial",
+          "family_component_review": "Maintain one official issued record per meeting date in the GAATC minutes history. Related presentations remain inside their original meeting packet.",
+          "page_count": 12,
+          "extracted_word_count": 1552,
+          "measurement_method": "Poppler pdfinfo and pdftotext -layout; visual contact sheets for all pages.",
+          "aggregation_decision": {
+            "form": "grouped_component",
+            "rationale": "Retain each complete official PDF within the existing chronological committee minutes index; related materials stay in their original packets.",
+            "evidence": [
+              "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+              "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "local-gaatc-minutes-2026-10-19",
+      "status": "implemented",
+      "source_url": "https://onbase.cabq.gov/publicaccess/api/Document/12321601/",
+      "direct_file_url": "https://onbase.cabq.gov/publicaccess/api/Document/12321601/",
+      "r2_url": "https://files.abqinfo.com/transportation/bicycling/meetings/cabq-gaatc-minutes-2026-10-19.pdf",
+      "r2_key": "transportation/bicycling/meetings/cabq-gaatc-minutes-2026-10-19.pdf",
+      "r2_etag": "8d3cc76cf298a447e1800a36dd25f9dd",
+      "r2_last_modified": "2026-12-22T19:21:01-07:00",
+      "agency": "City of Albuquerque",
+      "title": "Greater Albuquerque Active Transportation Committee Meeting Minutes — October 19, 2026",
+      "date": "2026-10-19",
+      "file_type": "PDF",
+      "size_bytes": 286384,
+      "checksum_sha256": "2b25d59c22e5bcb19a95be79f30e5a23871c4ab8d280a0d40b0cfe8b797fdad5",
+      "parent_url": "https://onbase.cabq.gov/publicaccess/",
+      "referring_urls": [
+        "https://onbase.cabq.gov/publicaccess/"
+      ],
+      "discovery_path": [
+        "https://onbase.cabq.gov/publicaccess/",
+        "https://onbase.cabq.gov/publicaccess/api/Document/12321601/"
+      ],
+      "discovery_method": "Owner-supplied official OnBase download; exact public Boards and Commissions MINUTES search",
+      "crawl_depth": 1,
+      "cited_predecessors": [],
+      "cited_successors": [],
+      "provenance_status": "Official City OnBase source returned exact supplied SHA-256 and byte count. Public R2 download also matches.",
+      "proposed_canonical_page": "content/transportation/bicycling/_index.md",
+      "description": "Records approval of the August minutes, completion of the MLK separated bicycle lane pilot, public comment on Marquette Avenue, and discussion of road diets and the Complete Streets maintenance program.",
+      "description_word_count": 30,
+      "processing_notes": [
+        "All 3 pages visually checked. City-posted non-draft minutes discuss MLK pilot completion, public comment about a Marquette bicycle boulevard, potential road diets and Complete Streets maintenance. The November 9 minutes record approval of the October minutes. The mentioned Complete Streets presentation is not part of this supplied three-page PDF.",
+        "Official OnBase byte match verified."
+      ],
+      "implementation_location": "content/transportation/bicycling/_index.md",
+      "implementation_locations": [
+        "content/transportation/bicycling/_index.md"
+      ],
+      "cross_listing_approved": false,
+      "validation_status": "awaiting manual PR review and production verification",
+      "exclusion_reason": null,
+      "local_path": "research/staging/document-review/Boards & Commissions - GREATER ALBUQUERQUE ACTIVE TRANSPORTATION COMMITTEE MINUTES  10_19_2026.pdf",
+      "discovered_at": "2026-12-23T02:22:39.774579Z",
+      "updated_at": "2026-12-23T02:22:39.774579Z",
+      "scope_assessment": {
+        "assessed_at": "2026-12-23T02:22:39.774579Z",
+        "geographic_institutional_scope": "City of Albuquerque Greater Albuquerque Active Transportation Committee and municipal bicycle, pedestrian and traffic infrastructure.",
+        "specific_albuquerque_connection": "The record concerns the Albuquerque City advisory committee meeting on October 19, 2026, including named local projects and programs.",
+        "abqinfo_public_information_value": "Records approval of the August minutes, completion of the MLK separated bicycle lane pilot, public comment on Marquette Avenue, and discussion of road diets and the Complete Streets maintenance program.",
+        "general_context_exclusion_test": "This official dated local policy and infrastructure discussion directly supports the Albuquerque bicycle and transportation meeting history.",
+        "final_scope_decision": "passes_both_gates",
+        "substantive_rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy."
+      },
+      "quality_assessment": {
+        "document_function": "Official dated Albuquerque active transportation advisory committee meeting record and any attached project material.",
+        "substantive_content": "Three pages of City-issued minutes documenting the August approval motion, DMD staff reports, named public comment, and annual maintenance presentation discussion.",
+        "durable_public_usefulness": "Provides a chronological local record of committee deliberations, transportation policy discussion and project design or implementation decisions.",
+        "information_density": "3 pages with 872 extracted word tokens. Visual check of every page includes maps, slide content and any watermarks.",
+        "unique_information": "Three pages of City-issued minutes documenting the August approval motion, DMD staff reports, named public comment, and annual maintenance presentation discussion.",
+        "rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy.",
+        "standalone_public_value": "substantive",
+        "reviewed_document_content": true,
+        "visual_inspection_completed": true,
+        "visual_inspection_notes": "All 3 pages visually checked. City-posted non-draft minutes discuss MLK pilot completion, public comment about a Marquette bicycle boulevard, potential road diets and Complete Streets maintenance. The November 9 minutes record approval of the October minutes. The mentioned Complete Streets presentation is not part of this supplied three-page PDF.",
+        "publication_form": "grouped_component",
+        "series_relationship": "serial",
+        "family_component_review": "Maintain one official issued record per meeting date in the GAATC minutes history. Related presentations remain inside their original meeting packet.",
+        "page_count": 3,
+        "extracted_word_count": 872,
+        "measurement_method": "Poppler pdfinfo and pdftotext -layout; visual contact sheets for all pages.",
+        "aggregation_decision": {
+          "form": "grouped_component",
+          "rationale": "Retain each complete official PDF within the existing chronological committee minutes index; related materials stay in their original packets.",
+          "evidence": [
+            "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+            "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+          ]
+        }
+      },
+      "publication_quality_decision": {
+        "decision": "passes",
+        "authority": "decision-gaatc-minutes-2026-12-23",
+        "assessed_at": "2026-12-23T02:22:39.774579Z",
+        "evidence": [
+          "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+          "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+        ],
+        "assessment": {
+          "document_function": "Official dated Albuquerque active transportation advisory committee meeting record and any attached project material.",
+          "substantive_content": "Three pages of City-issued minutes documenting the August approval motion, DMD staff reports, named public comment, and annual maintenance presentation discussion.",
+          "durable_public_usefulness": "Provides a chronological local record of committee deliberations, transportation policy discussion and project design or implementation decisions.",
+          "information_density": "3 pages with 872 extracted word tokens. Visual check of every page includes maps, slide content and any watermarks.",
+          "unique_information": "Three pages of City-issued minutes documenting the August approval motion, DMD staff reports, named public comment, and annual maintenance presentation discussion.",
+          "rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy.",
+          "standalone_public_value": "substantive",
+          "reviewed_document_content": true,
+          "visual_inspection_completed": true,
+          "visual_inspection_notes": "All 3 pages visually checked. City-posted non-draft minutes discuss MLK pilot completion, public comment about a Marquette bicycle boulevard, potential road diets and Complete Streets maintenance. The November 9 minutes record approval of the October minutes. The mentioned Complete Streets presentation is not part of this supplied three-page PDF.",
+          "publication_form": "grouped_component",
+          "series_relationship": "serial",
+          "family_component_review": "Maintain one official issued record per meeting date in the GAATC minutes history. Related presentations remain inside their original meeting packet.",
+          "page_count": 3,
+          "extracted_word_count": 872,
+          "measurement_method": "Poppler pdfinfo and pdftotext -layout; visual contact sheets for all pages.",
+          "aggregation_decision": {
+            "form": "grouped_component",
+            "rationale": "Retain each complete official PDF within the existing chronological committee minutes index; related materials stay in their original packets.",
+            "evidence": [
+              "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+              "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "local-gaatc-minutes-2026-11-09",
+      "status": "implemented",
+      "source_url": "https://onbase.cabq.gov/publicaccess/api/Document/12329845/",
+      "direct_file_url": "https://onbase.cabq.gov/publicaccess/api/Document/12329845/",
+      "r2_url": "https://files.abqinfo.com/transportation/bicycling/meetings/cabq-gaatc-minutes-2026-11-09.pdf",
+      "r2_key": "transportation/bicycling/meetings/cabq-gaatc-minutes-2026-11-09.pdf",
+      "r2_etag": "cdcf209b33d9dcffe2f0a6a98c634d07",
+      "r2_last_modified": "2026-12-22T19:21:13-07:00",
+      "agency": "City of Albuquerque",
+      "title": "Greater Albuquerque Active Transportation Committee Meeting Minutes — November 9, 2026",
+      "date": "2026-11-09",
+      "file_type": "PDF",
+      "size_bytes": 1129463,
+      "checksum_sha256": "ef896ac27b6463f3b3a8a7bc374c509cf85c961109761f773f2942a51fa3eb80",
+      "parent_url": "https://onbase.cabq.gov/publicaccess/",
+      "referring_urls": [
+        "https://onbase.cabq.gov/publicaccess/",
+        "https://onbase.cabq.gov/publicaccess/api/Document/12329073/"
+      ],
+      "discovery_path": [
+        "https://onbase.cabq.gov/publicaccess/",
+        "https://onbase.cabq.gov/publicaccess/api/Document/12329845/",
+        "https://onbase.cabq.gov/publicaccess/api/Document/12329073/"
+      ],
+      "discovery_method": "Owner-supplied official OnBase download; exact public Boards and Commissions MINUTES search",
+      "crawl_depth": 1,
+      "cited_predecessors": [],
+      "cited_successors": [],
+      "provenance_status": "Official City OnBase source returned exact supplied SHA-256 and byte count. Public R2 download also matches.",
+      "proposed_canonical_page": "content/transportation/bicycling/_index.md",
+      "description": "Records committee support for the Broadway Road Diet and ITS project, adoption of the 2027 meeting schedule and Open Meetings Act resolution, and the attached preliminary Broadway design presentation. Formal minutes approval remains unconfirmed.",
+      "description_word_count": 34,
+      "processing_notes": [
+        "All 10 pages visually checked. Non-draft minutes and appended seven-slide Broadway Road Diet/ITS presentation. The two OnBase listings return identical SHA-256 and size. The December draft has a November minutes approval heading but repeats the December agenda motion, leaving the actual November approval wording uncertain.",
+        "Official OnBase byte match verified."
+      ],
+      "implementation_location": "content/transportation/bicycling/_index.md",
+      "implementation_locations": [
+        "content/transportation/bicycling/_index.md"
+      ],
+      "cross_listing_approved": false,
+      "validation_status": "awaiting manual PR review and production verification",
+      "exclusion_reason": null,
+      "local_path": "research/staging/document-review/Boards & Commissions - GREATER ALBUQUERQUE ACTIVE TRANSPORTATION COMMITTEE MINUTES  11_9_2026.pdf",
+      "discovered_at": "2026-12-23T02:22:39.774579Z",
+      "updated_at": "2026-12-23T02:22:39.774579Z",
+      "scope_assessment": {
+        "assessed_at": "2026-12-23T02:22:39.774579Z",
+        "geographic_institutional_scope": "City of Albuquerque Greater Albuquerque Active Transportation Committee and municipal bicycle, pedestrian and traffic infrastructure.",
+        "specific_albuquerque_connection": "The record concerns the Albuquerque City advisory committee meeting on November 9, 2026, including named local projects and programs.",
+        "abqinfo_public_information_value": "Records committee support for the Broadway Road Diet and ITS project, adoption of the 2027 meeting schedule and Open Meetings Act resolution, and the attached preliminary Broadway design presentation. Formal minutes approval remains unconfirmed.",
+        "general_context_exclusion_test": "This official dated local policy and infrastructure discussion directly supports the Albuquerque bicycle and transportation meeting history.",
+        "final_scope_decision": "passes_both_gates",
+        "substantive_rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy."
+      },
+      "quality_assessment": {
+        "document_function": "Official dated Albuquerque active transportation advisory committee meeting record and any attached project material.",
+        "substantive_content": "Three pages of non-draft City-issued minutes plus seven slides covering the Broadway project purpose, design features and three preliminary layouts. December draft motion text leaves November approval uncertain.",
+        "durable_public_usefulness": "Provides a chronological local record of committee deliberations, transportation policy discussion and project design or implementation decisions.",
+        "information_density": "10 pages with 752 extracted word tokens. Visual check of every page includes maps, slide content and any watermarks.",
+        "unique_information": "Three pages of non-draft City-issued minutes plus seven slides covering the Broadway project purpose, design features and three preliminary layouts. December draft motion text leaves November approval uncertain.",
+        "rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy.",
+        "standalone_public_value": "substantive",
+        "reviewed_document_content": true,
+        "visual_inspection_completed": true,
+        "visual_inspection_notes": "All 10 pages visually checked. Non-draft minutes and appended seven-slide Broadway Road Diet/ITS presentation. The two OnBase listings return identical SHA-256 and size. The December draft has a November minutes approval heading but repeats the December agenda motion, leaving the actual November approval wording uncertain.",
+        "publication_form": "grouped_component",
+        "series_relationship": "serial",
+        "family_component_review": "Maintain one official issued record per meeting date in the GAATC minutes history. Related presentations remain inside their original meeting packet.",
+        "page_count": 10,
+        "extracted_word_count": 752,
+        "measurement_method": "Poppler pdfinfo and pdftotext -layout; visual contact sheets for all pages.",
+        "aggregation_decision": {
+          "form": "grouped_component",
+          "rationale": "Retain each complete official PDF within the existing chronological committee minutes index; related materials stay in their original packets.",
+          "evidence": [
+            "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+            "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+          ]
+        }
+      },
+      "publication_quality_decision": {
+        "decision": "passes",
+        "authority": "decision-gaatc-minutes-2026-12-23",
+        "assessed_at": "2026-12-23T02:22:39.774579Z",
+        "evidence": [
+          "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+          "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+        ],
+        "assessment": {
+          "document_function": "Official dated Albuquerque active transportation advisory committee meeting record and any attached project material.",
+          "substantive_content": "Three pages of non-draft City-issued minutes plus seven slides covering the Broadway project purpose, design features and three preliminary layouts. December draft motion text leaves November approval uncertain.",
+          "durable_public_usefulness": "Provides a chronological local record of committee deliberations, transportation policy discussion and project design or implementation decisions.",
+          "information_density": "10 pages with 752 extracted word tokens. Visual check of every page includes maps, slide content and any watermarks.",
+          "unique_information": "Three pages of non-draft City-issued minutes plus seven slides covering the Broadway project purpose, design features and three preliminary layouts. December draft motion text leaves November approval uncertain.",
+          "rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Retain the issued original in its chronological family for public research, with the exact official and archived copy.",
+          "standalone_public_value": "substantive",
+          "reviewed_document_content": true,
+          "visual_inspection_completed": true,
+          "visual_inspection_notes": "All 10 pages visually checked. Non-draft minutes and appended seven-slide Broadway Road Diet/ITS presentation. The two OnBase listings return identical SHA-256 and size. The December draft has a November minutes approval heading but repeats the December agenda motion, leaving the actual November approval wording uncertain.",
+          "publication_form": "grouped_component",
+          "series_relationship": "serial",
+          "family_component_review": "Maintain one official issued record per meeting date in the GAATC minutes history. Related presentations remain inside their original meeting packet.",
+          "page_count": 10,
+          "extracted_word_count": 752,
+          "measurement_method": "Poppler pdfinfo and pdftotext -layout; visual contact sheets for all pages.",
+          "aggregation_decision": {
+            "form": "grouped_component",
+            "rationale": "Retain each complete official PDF within the existing chronological committee minutes index; related materials stay in their original packets.",
+            "evidence": [
+              "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+              "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "local-gaatc-minutes-2026-12-14",
+      "status": "excluded",
+      "source_url": "https://onbase.cabq.gov/publicaccess/api/Document/12329847/",
+      "direct_file_url": "https://onbase.cabq.gov/publicaccess/api/Document/12329847/",
+      "r2_url": null,
+      "r2_key": null,
+      "r2_etag": null,
+      "r2_last_modified": null,
+      "agency": "City of Albuquerque",
+      "title": "Greater Albuquerque Active Transportation Committee Meeting Minutes — December 14, 2026 (Draft)",
+      "date": "2026-12-14",
+      "file_type": "PDF",
+      "size_bytes": 1266374,
+      "checksum_sha256": "0c20c26aa857aa57b02ddb38155a71782da93874004e055897b63dc37970ef87",
+      "parent_url": "https://onbase.cabq.gov/publicaccess/",
+      "referring_urls": [
+        "https://onbase.cabq.gov/publicaccess/"
+      ],
+      "discovery_path": [
+        "https://onbase.cabq.gov/publicaccess/",
+        "https://onbase.cabq.gov/publicaccess/api/Document/12329847/"
+      ],
+      "discovery_method": "Owner-supplied official OnBase download; exact public Boards and Commissions MINUTES search",
+      "crawl_depth": 1,
+      "cited_predecessors": [],
+      "cited_successors": [],
+      "provenance_status": "Official City OnBase source returned exact supplied SHA-256 and byte count. Explicit draft watermark observed.",
+      "proposed_canonical_page": null,
+      "description": "Draft records report discussions of traffic enforcement, automated parking enforcement, candidate road diets, upcoming trail detours and the related presentation materials. The meeting minutes pages bear a draft watermark.",
+      "description_word_count": 29,
+      "processing_notes": [
+        "All 16 pages visually checked, including minutes, county flyer, SafetyStick materials and installation-location maps. Pages 1-3 bear prominent DRAFT watermark; approval of this meeting has not been established. Keep the exact draft outside the minutes history pending issued final version.",
+        "Official OnBase byte match verified."
+      ],
+      "implementation_location": null,
+      "implementation_locations": [],
+      "cross_listing_approved": false,
+      "validation_status": "held: explicit draft version",
+      "exclusion_reason": "Pages 1–3 are watermarked DRAFT. Current family policy retains issued minutes; recover the final approved or issued non-draft copy when available.",
+      "local_path": "research/staging/document-review/Boards & Commissions - GREATER ALBUQUERQUE ACTIVE TRANSPORTATION COMMITTEE MINUTES  12_14_2026.pdf",
+      "discovered_at": "2026-12-23T02:22:39.774579Z",
+      "updated_at": "2026-12-23T02:22:39.774579Z",
+      "scope_assessment": {
+        "assessed_at": "2026-12-23T02:22:39.774579Z",
+        "geographic_institutional_scope": "City of Albuquerque Greater Albuquerque Active Transportation Committee and municipal bicycle, pedestrian and traffic infrastructure.",
+        "specific_albuquerque_connection": "The record concerns the Albuquerque City advisory committee meeting on December 14, 2026, including named local projects and programs.",
+        "abqinfo_public_information_value": "Draft records report discussions of traffic enforcement, automated parking enforcement, candidate road diets, upcoming trail detours and the related presentation materials. The meeting minutes pages bear a draft watermark.",
+        "general_context_exclusion_test": "This official dated local policy and infrastructure discussion directly supports the Albuquerque bicycle and transportation meeting history.",
+        "final_scope_decision": "passes_both_gates",
+        "substantive_rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Its draft status precludes placement in the established minutes history pending a final issued version."
+      },
+      "quality_assessment": {
+        "document_function": "Official dated Albuquerque active transportation advisory committee meeting record and any attached project material.",
+        "substantive_content": "Sixteen-page City-posted draft packet with draft watermarks on the three minutes pages, a county meeting flyer, parking enforcement presentation and location maps.",
+        "durable_public_usefulness": "Provides a chronological local record of committee deliberations, transportation policy discussion and project design or implementation decisions.",
+        "information_density": "16 pages with 1745 extracted word tokens. Visual check of every page includes maps, slide content and any watermarks.",
+        "unique_information": "Sixteen-page City-posted draft packet with draft watermarks on the three minutes pages, a county meeting flyer, parking enforcement presentation and location maps.",
+        "rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Its draft status precludes placement in the established minutes history pending a final issued version.",
+        "standalone_public_value": "substantive",
+        "reviewed_document_content": true,
+        "visual_inspection_completed": true,
+        "visual_inspection_notes": "All 16 pages visually checked, including minutes, county flyer, SafetyStick materials and installation-location maps. Pages 1-3 bear prominent DRAFT watermark; approval of this meeting has not been established. Keep the exact draft outside the minutes history pending issued final version.",
+        "publication_form": "archive_only",
+        "series_relationship": "serial",
+        "family_component_review": "Maintain one official issued record per meeting date in the GAATC minutes history. Related presentations remain inside their original meeting packet.",
+        "page_count": 16,
+        "extracted_word_count": 1745,
+        "measurement_method": "Poppler pdfinfo and pdftotext -layout; visual contact sheets for all pages."
+      },
+      "publication_quality_decision": {
+        "decision": "excluded",
+        "authority": "decision-gaatc-minutes-2026-12-23",
+        "assessed_at": "2026-12-23T02:22:39.774579Z",
+        "evidence": [
+          "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+          "project-state/governance/gaatc-minutes-2026-12-23/authority.json"
+        ],
+        "assessment": {
+          "document_function": "Official dated Albuquerque active transportation advisory committee meeting record and any attached project material.",
+          "substantive_content": "Sixteen-page City-posted draft packet with draft watermarks on the three minutes pages, a county meeting flyer, parking enforcement presentation and location maps.",
+          "durable_public_usefulness": "Provides a chronological local record of committee deliberations, transportation policy discussion and project design or implementation decisions.",
+          "information_density": "16 pages with 1745 extracted word tokens. Visual check of every page includes maps, slide content and any watermarks.",
+          "unique_information": "Sixteen-page City-posted draft packet with draft watermarks on the three minutes pages, a county meeting flyer, parking enforcement presentation and location maps.",
+          "rationale": "This dated record documents the City advisory committee discussion, decisions and project details specific to Albuquerque active transportation. Its draft status precludes placement in the established minutes history pending a final issued version.",
+          "standalone_public_value": "substantive",
+          "reviewed_document_content": true,
+          "visual_inspection_completed": true,
+          "visual_inspection_notes": "All 16 pages visually checked, including minutes, county flyer, SafetyStick materials and installation-location maps. Pages 1-3 bear prominent DRAFT watermark; approval of this meeting has not been established. Keep the exact draft outside the minutes history pending issued final version.",
+          "publication_form": "archive_only",
+          "series_relationship": "serial",
+          "family_component_review": "Maintain one official issued record per meeting date in the GAATC minutes history. Related presentations remain inside their original meeting packet.",
+          "page_count": 16,
+          "extracted_word_count": 1745,
+          "measurement_method": "Poppler pdfinfo and pdftotext -layout; visual contact sheets for all pages."
         }
       }
     },
