@@ -1,6 +1,6 @@
 # Current project state
 
-PR #224 open as draft for manual review. Nine City-supplied Bike Projects PDFs archived and verified byte-identical. [Task receipt](governance/bike-project-owner-records-2026-12-23/receipt.json) · [Review preview](https://codex-bike-project-owner-rec.abqinfo.pages.dev/transportation/bicycling/projects/).
+PR #225 open for manual review. Bicycle committee minutes archived and link format updated; 2014 agenda and 2021 draft held. [Receipt](governance/gaatc-minutes-archive-2026-12-23/receipt.json) · [Preview](https://codex-gaatc-minutes-2026-12.abqinfo.pages.dev/transportation/bicycling/#gaatc-and-gartc-minutes-history).
 
 PR #221 merged at `4324ba12` on October 14, 2026; favicon production closeout complete. All 23 deployed assets match approved bytes, sizes and content types. Homepage and maps-page HTML icon, manifest and browserconfig references verified; manifest metadata matches. Background-only closeout; no asset, inventory or R2 changes. Pre-merge testing and visual checks were not repeated.
 

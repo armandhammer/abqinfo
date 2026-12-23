@@ -1,0 +1,61 @@
+{
+  "owner_invocation": "Check the document-review folder again. I added new GAATC minutes. Review them, then add to the site.",
+  "source_confirmation": "Owner confirmed the four exact files were directly downloaded from City OnBase.",
+  "binding_requirement": "Implement the reviewed exact GAATC minutes intake on the existing Bicycling minutes history. Replace the previously listed August 10 watermarked draft with the current non-draft approved City original and retain prior draft provenance in inventory. Add October 19 and November 9 City-issued minutes with exact official links and archived originals. Identify the November approval wording uncertainty. Exclude the December 14 watermarked draft from the visible minutes history pending a final original. Retain all unrelated meeting entries and leave the content PR unmerged.",
+  "review_evidence": "project-state/governance/gaatc-minutes-2026-12-23/receipt.json",
+  "frozen_identities": [
+    {
+      "candidate_id": "local-gaatc-minutes-2026-10-19",
+      "date": "2026-10-19",
+      "source": [
+        "https://onbase.cabq.gov/publicaccess/api/Document/12321601/"
+      ],
+      "sha256": "2b25d59c22e5bcb19a95be79f30e5a23871c4ab8d280a0d40b0cfe8b797fdad5",
+      "bytes": 286384,
+      "outcome": "add to current minutes history"
+    },
+    {
+      "candidate_id": "local-gaatc-minutes-2026-11-09",
+      "date": "2026-11-09",
+      "source": [
+        "https://onbase.cabq.gov/publicaccess/api/Document/12329845/",
+        "https://onbase.cabq.gov/publicaccess/api/Document/12329073/"
+      ],
+      "sha256": "ef896ac27b6463f3b3a8a7bc374c509cf85c961109761f773f2942a51fa3eb80",
+      "bytes": 1129463,
+      "outcome": "add to current minutes history"
+    },
+    {
+      "candidate_id": "local-gaatc-minutes-2026-12-14",
+      "date": "2026-12-14",
+      "source": [
+        "https://onbase.cabq.gov/publicaccess/api/Document/12329847/"
+      ],
+      "sha256": "0c20c26aa857aa57b02ddb38155a71782da93874004e055897b63dc37970ef87",
+      "bytes": 1266374,
+      "outcome": "held draft"
+    },
+    {
+      "candidate_id": "local-gaatc-minutes-2026-08-10",
+      "date": "2026-08-10",
+      "source": [
+        "https://onbase.cabq.gov/publicaccess/api/Document/12317876/"
+      ],
+      "sha256": "0664a36cd72c7baef775fdd88ad3f0deeff444c6c9176345a1cba373eadf1290",
+      "bytes": 1497019,
+      "outcome": "replace prior draft with final"
+    }
+  ],
+  "old_august_draft": {
+    "candidate_id": "src-99529b2a4c8db5aa",
+    "source_url": "https://onbase.cabq.gov/publicaccess/api/Document/12288706/",
+    "bytes": 1668895,
+    "sha256": "3537b4243870a40a416bc867037a414ab57d4051c44291e2e6c95defba098539",
+    "watermark_pages": [
+      1,
+      2,
+      3
+    ],
+    "comparison": "Old official download matches its existing inventory hash. All 12 page layouts and extracted text agree apart from draft watermark and two bullet glyphs on page 2. Current official source is 12317876, and October records approval."
+  }
+}
