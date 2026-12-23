@@ -92,7 +92,7 @@ Questions or comments email Paul Olson at DMD polson@cabq.gov
 
   Evaluates bicycle facility gaps on Osuna Road, Claremont Avenue and San Pedro Drive, documenting existing conditions, survey and right-of-way needs, alternatives, engineering considerations, cost estimates, and supporting scoping materials.
 
-  City-supplied report · [Related Official 2024 Bikeway and Trail Facilities Plan](https://www.cabq.gov/planning/documents/2024-bikeway-and-trail-facilities-plan.pdf)
+  City-supplied report.
 
 ### Moon Street Cycletrack / Bike Boulevard
 
