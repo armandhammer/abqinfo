@@ -59,11 +59,17 @@ The broader Planned Growth Strategy study is historical planning analysis. These
 
 ## Downtown Neighborhood Area
 
-- [Downtown Neighborhood Area Sector Development Plan Update (Draft, September 17, 2010; multipart)](https://www.cabq.gov/council/documents/dnasdp-documents/dna_sector_plan_-_part_1.pdf)
+- [Downtown Neighborhood Area Sector Development Plan Update, Draft Part 1 (October 2010 Archived PDF)](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-9f4896d1-downtown-neighborhood-area-sector-development-plan-update-epc-draft-october-28-2010-part-1-o.pdf)
 
-  City draft plan for the Downtown Neighborhood Area, covering history, assets, goals, implementation, zoning regulations, a proposed-zoning map, and an action agenda. This four-file draft was published for review and should not be read as an adopted plan.
+  The October 2010 draft for the Downtown Neighborhood Area covers history, goals, zoning regulations, a proposed zoning map, and planned actions. The Environmental Planning Commission recommended approval of the plan, with conditions, in April 2011. This is a draft, not the adopted plan.
 
-  Official City files: [Part 2](https://www.cabq.gov/council/documents/dnasdp-documents/dna_sector_plan_-_part_2.pdf) · [Part 3](https://www.cabq.gov/council/documents/dnasdp-documents/dna_sector_plan_-_part_3.pdf) · [Part 4](https://www.cabq.gov/council/documents/dnasdp-documents/dna_sector_plan_-_part_4.pdf/@@download/file/DNA%20Sector%20Plan%20-%20Part%204.pdf)
+  Continue the draft: [Part 2](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-7231803c-downtown-neighborhood-area-sector-development-plan-update-epc-draft-october-28-2010-part-2-o.pdf) · [Part 3](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-52dc9034-downtown-neighborhood-area-sector-development-plan-update-epc-draft-october-28-2010-part-3-o.pdf) · [Part 4](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-380ac932-downtown-neighborhood-area-sector-development-plan-update-epc-draft-october-28-2010-part-4-o.pdf)
+
+  Related records: [April 2011 Commission Decision](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-7472d7fd-official-notice-of-decision-environmental-planning-commission-recommendation-of-approval-dow.pdf) · [Plan Area and Historic Districts Map](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-3e18d918-downtown-neighborhoods-area-boundary-and-historic-districts-map-september-17-2010.pdf)
+
+  Official City files: [Part 1](https://www.cabq.gov/council/documents/dnasdp-documents/1dna_sector_plan_-_part_1.pdf/view) · [Part 2](https://www.cabq.gov/council/documents/dnasdp-documents/1dna_sector_plan_-_part_2.pdf) · [Part 3](https://www.cabq.gov/council/documents/dnasdp-documents/1dna_sector_plan_-_part_3.pdf) · [Part 4](https://www.cabq.gov/council/documents/dnasdp-documents/1dna_sector_plan_-_part_4.pdf/view)
+
+  Earlier September 2010 draft: [Part 1](https://www.cabq.gov/council/documents/dnasdp-documents/dna_sector_plan_-_part_1.pdf) · [Part 2](https://www.cabq.gov/council/documents/dnasdp-documents/dna_sector_plan_-_part_2.pdf) · [Part 3](https://www.cabq.gov/council/documents/dnasdp-documents/dna_sector_plan_-_part_3.pdf) · [Part 4](https://www.cabq.gov/council/documents/dnasdp-documents/dna_sector_plan_-_part_4.pdf/@@download/file/DNA%20Sector%20Plan%20-%20Part%204.pdf)
 
 ## Central Avenue Station-Area Planning
 
@@ -86,6 +92,14 @@ The broader Planned Growth Strategy study is historical planning analysis. These
   Documents Near Heights land use, transportation, housing, economic conditions, community facilities, public engagement, proposed projects, policy priorities, and performance metrics across the International District, Nob Hill, university area, and surrounding neighborhoods.
 
   [Current City CPA Assessment Page](https://www.cabq.gov/planning/urban-design-development/community-planning-area-assessments/community-planning-areas) · [Internet Archive Capture of Former City PDF](https://web.archive.org/web/20250321070350if_/https://documents.cabq.gov/planning/environmental-planning-commission/Nov10_2022/Agenda%202_NH%20CPA_Assessment_Report-FIN.pdf)
+
+## Trumbull
+
+- [Trumbull Neighborhood Sector Development Plan (With 2003 and 2011 Amendments; Archived PDF)](https://files.abqinfo.com/background-originals/src-0ee0b959ce0e2a95/trumbull-neighborhood-sector-development-plan-with-2003-and-2011-amendments.pdf)
+
+  Contains the Trumbull neighborhood plan from the early 1980s with its adopting resolution, plus the 2003 and 2011 amendments. It covers land use, zoning, housing conditions, parks, social services, and the planned International Marketplace near Central and Louisiana.
+
+  [Official City PDF](https://www.cabq.gov/planning/documents/TrumbullSDPwAmendment0511Legislation.pdf)
 
 ## La Cueva
 
@@ -136,6 +150,32 @@ Related record: [Barelas Neighborhood Commercial Area Revitalization Plan](/deve
   Preserves the jointly adopted Southwest Area Plan covering growth, land use, transportation, infrastructure, community form, environmental resources, public facilities, economic development, implementation, and City and County responsibilities.
 
   [Official City plan library](https://www.cabq.gov/planning/plans-publications/area-sector-development-plans) · [Official City PDF](https://documents.cabq.gov/planning/UDD/UDD-SouthwestAreaPlan-ABQ2002-Bernco2001.pdf)
+
+- [Volcano Heights Sector Development Plan, Part 1: Contents and Purpose (October 2006 Archived PDF)](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-32dd217f-volcano-heights-sector-development-plan-final-october-2006-part-01-of-16-cover-credits-conte.pdf)
+
+  The original plan for 3,532 acres near Petroglyph National Monument covers land use, streets, design, open space, and phasing. It was adopted in 2006 and appealed in court, then divided into the separate Volcano Cliffs, Volcano Heights, and Volcano Trails plans.
+
+  [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/01_a-bi-viii.pdf/view)
+
+  The City published the plan in 16 parts. Continue with:
+
+  2. [Plan Area and Cultural Features](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-cfc70e1d-volcano-heights-sector-development-plan-final-october-2006-part-02-of-16-ix-and-1-8.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/02_ix1-8.pdf/view)
+  3. [Geology and Natural Features](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-7baaf8b0-volcano-heights-sector-development-plan-final-october-2006-part-03-of-16-9-15.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/03_9-15.pdf/view)
+  4. [Zoning, Utilities, and Transportation Conditions](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-f4d73106-volcano-heights-sector-development-plan-final-october-2006-part-04-of-16-16-24.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/04_16-24.pdf/view)
+  5. [Planning Process and Studies](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-61f42195-volcano-heights-sector-development-plan-final-october-2006-part-05-of-16-25-37.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/05_25-37.pdf/view)
+  6. [Fundamental Goals](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-83a16b99-volcano-heights-sector-development-plan-final-october-2006-part-06-of-16-38-43.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/06_38-43.pdf/view)
+  7. [Street Network and Design](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-9c2f60d4-volcano-heights-sector-development-plan-final-october-2006-part-07-of-16-44-57.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/07_44-57.pdf/view)
+  8. [Transit, Crossings, and Bicycle Trails](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-71e61e77-volcano-heights-sector-development-plan-final-october-2006-part-08-of-16-58-64.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/08_58-64.pdf/view)
+  9. [Land Use Plan](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-d17257eb-volcano-heights-sector-development-plan-final-october-2006-part-09-of-16-65-75.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/09_65-75.pdf/view)
+  10. [Permitted Uses and Activity Centers](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-32e7c0fe-volcano-heights-sector-development-plan-final-october-2006-part-10-of-16-76-87.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/10_76-87.pdf/view)
+  11. [Urban Design](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-5347e995-volcano-heights-sector-development-plan-final-october-2006-part-11-of-16-88-103.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/11_88-103.pdf/view)
+  12. [Architecture and Landscape Design](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-5576e148-volcano-heights-sector-development-plan-final-october-2006-part-12-of-16-104-114.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/12_104-114.pdf/view)
+  13. [Open Space, Trails, and Parks](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-e4cc1044-volcano-heights-sector-development-plan-final-october-2006-part-13-of-16-115-128.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/13_115-128.pdf/view)
+  14. [Implementation](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-f278bf4e-volcano-heights-sector-development-plan-final-october-2006-part-14-of-16-129-147.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/14_129-147.pdf/view)
+  15. [Appendices A to F](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-1a310c59-volcano-heights-sector-development-plan-final-october-2006-part-15-of-16-148-161.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/15_148-161.pdf/view)
+  16. [Appendix G](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-34471105-volcano-heights-sector-development-plan-final-october-2006-part-16-of-16-162-182.pdf) · [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/16_162-182.pdf/view)
+
+  Background: [Staff Report to the Environmental Planning Commission (June 2006)](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-90d9a298-environmental-planning-commission-staff-report-on-the-volcano-heights-sector-development-pla.pdf) · [Response to Public Protests (2006)](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-26909d4c-response-to-protests-regarding-the-volcano-heights-sector-development-plan.pdf)
 
 - [Volcano Mesa Plans — Proposed Transportation Text Amendments (2014 Archived PDF)](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-volcano-mesa-transportation-amendments-presentation-2014.pdf)
 
