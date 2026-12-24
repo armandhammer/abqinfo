@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T17:17:11.597664Z",
+  "generated_at": "2026-12-24T17:29:21.645180Z",
   "allowed_statuses": [
     "pending review",
     "approved for addition",
@@ -24,12 +24,12 @@
     "downloaded": 0,
     "parsed": 0,
     "description drafted": 0,
-    "placement assigned": 359,
-    "implemented": 334,
+    "placement assigned": 334,
+    "implemented": 356,
     "validated": 1473,
-    "excluded": 2873,
-    "duplicate": 1603,
-    "superseded": 261,
+    "excluded": 2874,
+    "duplicate": 1604,
+    "superseded": 266,
     "blocked": 0,
     "requires human review": 0
   },
@@ -42788,7 +42788,7 @@
     },
     {
       "id": "src-152abfc8ea1907ae",
-      "status": "placement assigned",
+      "status": "superseded",
       "source_url": "https://www.riometro.org/DocumentCenter/View/3893",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transit/abq-ride/cabq-152abfc8-rio-metro-abq-ride-transit-consolidation-study-board-update-october-17-2025.pdf",
@@ -42832,10 +42832,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Progress slides to the Rio Metro Board. The December 2025 final report on the site covers the scenarios and recommendations.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-152abfc8ea1907ae.pdf",
       "discovered_at": "2026-08-14T23:33:00.1374726Z",
-      "updated_at": "2026-09-26T19:43:47.5961550Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.993753Z",
         "geographic_institutional_scope": "MRCOG",
@@ -42844,6 +42844,12 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The Rio Metro Regional Transit District's Presentation to the Rio Metro Board of Directors, part of the public record of the regional rail and bus service that connects Albuquerque to the wider region. Three dated 2025 board presentations analyze ABQ RIDE/Rio Metro governance, service, funding and consolidation scenarios. Each is an independent stage of a local study, not an adopted consolidation outcome or an alias."
+      },
+      "canonical_candidate_id": "src-efa7bc1d553b325d",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "Progress slides to the Rio Metro Board. The December 2025 final report on the site covers the scenarios and recommendations."
       }
     },
     {
@@ -45676,7 +45682,7 @@
     },
     {
       "id": "src-17429d7a43730037",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/completed-reports-studies/parking.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/city-data/public-safety-data/cabq-17429d7a-city-of-albuquerque-parking-system-review-parking-operations-and-financial-review-october-20.pdf",
@@ -45684,8 +45690,8 @@
       "r2_etag": "04a19388e6d2659ebedcd00351457ab7",
       "r2_last_modified": "2026-09-26T13:19:40.332-06:00",
       "agency": "City of Albuquerque",
-      "title": "City of Albuquerque Parking System Review: Parking Operations and Financial Review, October 2002 (Carl Walker, Inc.)",
-      "date": null,
+      "title": "Downtown Parking Operations and Financial Review (2002 Archived PDF)",
+      "date": "2002-10",
       "file_type": "PDF",
       "size_bytes": 7086702,
       "checksum_sha256": "f50e17cc21b419138f5f19ddfac81ec8cef3b20e27f77254dc2bc748e4d49eab",
@@ -45708,22 +45714,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/city-data/budget-spending.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Reviews Albuquerque’s public parking system as of October 2002, including Downtown supply, occupancy, rates, maintenance, and debt. The survey found 18,592 spaces with about 55 percent occupied, and the consultant compares options for managing and funding the system.",
+      "description_word_count": 38,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-137-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-137-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-17429d7a43730037.pdf",
       "discovered_at": "2026-08-04T15:02:42.5725404Z",
-      "updated_at": "2026-09-26T19:19:42.0305947Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.958852Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -45732,6 +45740,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Complete locally commissioned analytical reports provide measured finances, programme evaluation, compensation/oversight evidence or governmental restructuring analysis specific to Albuquerque. Historical reports are independent dated studies, not automatically superseded by newer material. Complete locally commissioned analytical reports provide measured finances, programme evaluation, compensation/oversight evidence or governmental restructuring analysis specific to Albuquerque. Historical reports are independent dated studies, not automatically superseded by newer material."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Consultant study of the City of Albuquerque parking system",
+        "useful_because": "Documents how full Downtown parking was and why the parking system lost money"
       }
     },
     {
@@ -47684,7 +47699,7 @@
     },
     {
       "id": "src-18d68c05c5230e3e",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-2-documents/CentralAveMonitoringSummaryHandout_v1.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/roadway-projects/studies/cabq-18d68c05-central-avenue-complete-street-performance-monitoring-summary.pdf",
@@ -47692,8 +47707,8 @@
       "r2_etag": "3d6b30670b24ccbb1a92502ce308449c",
       "r2_last_modified": "2026-09-26T14:53:34.538-06:00",
       "agency": "City of Albuquerque",
-      "title": "Central Avenue Complete Street Performance Monitoring Summary",
-      "date": null,
+      "title": "West Central Avenue Lane-Reduction Monitoring Summary (2012 Archived PDF)",
+      "date": "2012",
       "file_type": "PDF",
       "size_bytes": 2043638,
       "checksum_sha256": "bbae6d4390d596d6b63812d5bdb4d6d21dd4586f4721ba1fe46fb25a7906968c",
@@ -47715,22 +47730,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/roadway-projects/studies.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Evaluates the one-year trial that reduced West Central Avenue from five lanes to three, using surveys from March 2011 through May 2012. It reports lower speeds, fewer crashes, and peak travel times averaging 10 percent longer.",
+      "description_word_count": 36,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-120-2026-09-26.json. Background only; no content or publication changes.",
         "Background campaign ordinary-review-large-2026-09-26-third: unchanged original exact-public-byte verified; background archival only. project-state/campaigns/ordinary-review-large-2026-09-26-third/approved-ordinary-second-large-campaign-family-120-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/roadway-projects/studies.md",
+      "implementation_locations": [
+        "content/transportation/roadway-projects/studies.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-18d68c05c5230e3e.pdf",
       "discovered_at": "2026-08-04T14:16:02.4397847Z",
-      "updated_at": "2026-09-26T20:53:34.837435Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.793041Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -47739,6 +47756,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The City handout summarises performance monitoring for the Central Avenue complete street work, setting out the background and previous planning efforts and reporting the measures used to judge whether the redesign performed as intended. Measured local traffic conditions, mapped land-use geography, specific roadway recommendations or a dimensioned City park record drawing provide independent local planning/infrastructure evidence."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Before-and-after results for a lane reduction on West Central Avenue",
+        "useful_because": "Shows the measured safety and travel-time effects of a local lane reduction"
       }
     },
     {
@@ -73031,7 +73055,7 @@
     },
     {
       "id": "src-2aa87993b25de330",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/uptown-documents/uptown_sdp_adopted_plan_2_4_09.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/area-sector-plans/source-2aa87993-uptown-sector-development-plan-adopted-plan-february-2009.pdf",
@@ -73039,8 +73063,8 @@
       "r2_etag": "294325a4017c97e43f0be655d0e59096",
       "r2_last_modified": "2026-09-26T13:24:51.97-06:00",
       "agency": "City of Albuquerque",
-      "title": "Uptown Sector Development Plan, Adopted Plan, February 2009",
-      "date": null,
+      "title": "Uptown Sector Development Plan (2009 Archived PDF)",
+      "date": "2009-02",
       "file_type": "PDF",
       "size_bytes": 4133982,
       "checksum_sha256": "0fba9f3461be3672ac9033c1f78f8ece334d60f3547e87f5689d3782021677d7",
@@ -73063,22 +73087,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/area-sector-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Sets the zoning, building design, open space, parking, and pedestrian standards adopted for Uptown in 2009. This complete early edition does not include later amendments through 2013, and the plan has since been repealed.",
+      "description_word_count": 34,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-294-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-294-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/area-sector-plans.md",
+      "implementation_locations": [
+        "content/development-land-use/area-sector-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-2aa87993b25de330.pdf",
       "discovered_at": "2026-08-04T15:02:43.2024631Z",
-      "updated_at": "2026-09-26T19:24:53.6616661Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.564338Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -73087,6 +73113,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The complete February 2009 adopted-plan original contains local zoning, development standards, mapped districts and infrastructure policy. Preserve the historic date, not an assertion of current legal effect."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Adopted plan for Albuquerque’s Uptown district",
+        "useful_because": "Shows the complete zoning and design rules that shaped Uptown development"
       }
     },
     {
@@ -79236,16 +79269,16 @@
     },
     {
       "id": "src-2f5e70d5a655369e",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/abq_comp_plan.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-2f5e70d5-albuquerque-bernalillo-county-comprehensive-plan-as-adopted-1988-and-amended-through-january.pdf",
       "r2_key": "development-land-use/area-sector-plans/cabq-2f5e70d5-albuquerque-bernalillo-county-comprehensive-plan-as-adopted-1988-and-amended-through-january.pdf",
       "r2_etag": "3a86b10c27977323abcec6302fdaca2b-2",
       "r2_last_modified": "2026-09-26T13:12:59.247-06:00",
-      "agency": "City of Albuquerque",
-      "title": "Albuquerque/Bernalillo County Comprehensive Plan, As Adopted 1988 and Amended Through January 2002",
-      "date": null,
+      "agency": "City of Albuquerque and Bernalillo County",
+      "title": "Albuquerque/Bernalillo County Comprehensive Plan (1988, Amended Through 2002 Archived PDF)",
+      "date": "2002-01",
       "file_type": "PDF",
       "size_bytes": 11872609,
       "checksum_sha256": "344a30caa7a4dc497961386ecfb02ec85f7454459a2ec95482fbad7e6c12e698",
@@ -79268,22 +79301,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/area-sector-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Contains the complete joint City and County plan adopted in 1988, with amendments through January 2002. Its goals and policies guided land use, transportation, environmental protection, and public services before later editions replaced it.",
+      "description_word_count": 34,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-119-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-119-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/area-sector-plans.md",
+      "implementation_locations": [
+        "content/development-land-use/area-sector-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-2f5e70d5a655369e.pdf",
       "discovered_at": "2026-08-04T15:02:43.2180121Z",
-      "updated_at": "2026-09-26T19:13:00.6513101Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.764240Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -79292,6 +79327,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The joint City and County comprehensive plan is the Rank I policy document that governed Albuquerque land use for three decades, consolidated here as adopted in August 1988 and amended through the January 2002 County resolutions. These full original plan components, protest responses and EPC analysis document detailed Albuquerque westside development policy. The sixteen continuous October 2006 final plan deliveries must be curated as one historical family, never sixteen independent plans; final publication is not a new claim of legal adoption."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Joint plan for Albuquerque and Bernalillo County",
+        "useful_because": "Shows the policies behind growth and development decisions in earlier decades"
       }
     },
     {
@@ -92760,7 +92802,7 @@
     },
     {
       "id": "src-39b907a648d42f5e",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/progress/documents/citizensperceptionsurveyapril2014.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/city-data/city-progress-surveys/source-39b907a6-citizens-perception-survey-april-2014.pdf",
@@ -92768,8 +92810,8 @@
       "r2_etag": "b89d250598319506e3b38ab8ae3ac3ac",
       "r2_last_modified": "2026-09-26T13:25:52.013-06:00",
       "agency": "City of Albuquerque",
-      "title": "Citizens Perception Survey, April 2014",
-      "date": null,
+      "title": "2014 Albuquerque Citizens’ Perception Survey (Archived PDF)",
+      "date": "2014-04",
       "file_type": "PDF",
       "size_bytes": 1610029,
       "checksum_sha256": "4db064dc15e3082203c91cd62f4f9705e11df779eca3a58253d0fc295ef2a1af",
@@ -92789,22 +92831,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/city-data/city-progress-surveys.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Reports an April 2014 telephone survey of 416 Albuquerque adults about quality of life, neighborhood and Downtown safety, City services, police, fire response, and future priorities, with some comparisons to 2011 results and the full questionnaire.",
+      "description_word_count": 36,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-298-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-298-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/city-data/city-progress-surveys.md",
+      "implementation_locations": [
+        "content/city-data/city-progress-surveys.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-39b907a648d42f5e.pdf",
       "discovered_at": "2026-08-04T14:45:04.6100544Z",
-      "updated_at": "2026-09-26T19:25:53.9819327Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.577046Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -92813,6 +92857,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The complete April 2014 local survey provides methodology, actual service/quality-of-life responses and district demographics, a distinct historical local public-information dataset."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Survey of adults living within Albuquerque city limits",
+        "useful_because": "Provides an earlier baseline for comparing resident opinions with later surveys"
       }
     },
     {
@@ -136278,16 +136329,16 @@
     },
     {
       "id": "src-5961fb8a4db0fb4e",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/police-oversight-task-force-documents/140410DOJAPDFindingsLetter.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/city-data/public-safety-data/cabq-5961fb8a-united-states-department-of-justice-civil-rights-division-findings-letter-on-the-albuquerque.pdf",
       "r2_key": "city-data/public-safety-data/cabq-5961fb8a-united-states-department-of-justice-civil-rights-division-findings-letter-on-the-albuquerque.pdf",
       "r2_etag": "f86c98c949af8ec50d00da2ad285c268",
       "r2_last_modified": "2026-09-26T13:30:12.987-06:00",
-      "agency": "City of Albuquerque",
-      "title": "United States Department of Justice Civil Rights Division Findings Letter on the Albuquerque Police Department, April 10, 2014",
-      "date": null,
+      "agency": "U.S. Department of Justice",
+      "title": "Justice Department Findings Letter on the Albuquerque Police Department (2014 Archived PDF)",
+      "date": "2014-04-10",
       "file_type": "PDF",
       "size_bytes": 242627,
       "checksum_sha256": "7201110150d377945947aed4006be21fb0f230676dd715004c47f4066fe2d022",
@@ -136310,22 +136361,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/city-data/public-safety-data.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Reports the federal civil-rights investigation that found a pattern of excessive force by Albuquerque police, including deadly force. The April 2014 letter describes problems with oversight, training, and policy, and lists the changes the department was asked to make.",
+      "description_word_count": 39,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-125-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-125-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/city-data/public-safety-data.md",
+      "implementation_locations": [
+        "content/city-data/public-safety-data.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-5961fb8a4db0fb4e.pdf",
       "discovered_at": "2026-08-04T15:02:43.1054643Z",
-      "updated_at": "2026-09-26T19:30:14.5798657Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.847789Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -136334,6 +136387,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The federal findings letter reports reasonable cause to believe the Albuquerque Police Department engages in a pattern or practice of excessive force including deadly force, identifies structural deficiencies in oversight, training, and policy, and sets out remedial measures. Full local oversight reports, substantive task-force proceedings, the DOJ APD findings letter and signed APD collective bargaining instrument explain municipal accountability, service practices and spending commitments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "A federal investigation of the Albuquerque Police Department",
+        "useful_because": "Explains the findings and remedies that led to federal oversight of city police"
       }
     },
     {
@@ -136584,15 +136644,15 @@
     },
     {
       "id": "src-59a9ee7af1987815",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/cruising-task-force-final-report_.pdf",
       "direct_file_url": "https://www.cabq.gov/council/documents/cruising-task-force-final-report_.pdf",
       "r2_url": "https://files.abqinfo.com/transportation/cabq-cruising-task-force-final-report-2018.pdf",
       "r2_key": "transportation/cabq-cruising-task-force-final-report-2018.pdf",
       "r2_etag": "d684a9e90730edb7409137c8984ee965-2",
       "r2_last_modified": "2026-09-26T10:51:54.095-06:00",
-      "agency": "City of Albuquerque",
-      "title": "Cruising Task Force Findings & Recommendations (per R-17-250)",
+      "agency": "Albuquerque City Council",
+      "title": "Cruising Task Force Findings and Recommendations (2018 Archived PDF)",
       "date": "2018-04-02",
       "file_type": "PDF",
       "size_bytes": 9756353,
@@ -136610,8 +136670,8 @@
       "cited_successors": [],
       "provenance_status": "authoritative City URL, exact size, SHA-256, PDF signature, and HTTP 200 recorded in saved research",
       "proposed_canonical_page": "content/transportation/_index.md",
-      "description": "Final findings and recommendations of the Albuquerque City Council Cruising Task Force, created by Resolution R-17-250, on supporting responsible cruising and addressing unsafe driving.",
-      "description_word_count": 24,
+      "description": "Presents the City Council task force’s April 2018 findings on cruising in Albuquerque, including its history and regulation. It recommends repealing the cruising ordinance and addressing unsafe driving through traffic laws, enforcement, public education, and event coordination.",
+      "description_word_count": 37,
       "processing_notes": [
         "Integrated from project-state/discovery/undiscovered-documents-research-2026-09-14.json row und-038.",
         "Saved research verified the authoritative City PDF on 2026-09-14: HTTP 200, PDF signature, complete EOF marker, 9,756,353 bytes, SHA-256 34a6f47262458cfe9ea5d176213f48fbcf525fa43f061073363aded408d567e9.",
@@ -136622,14 +136682,16 @@
         "Mission-scope audit 2026-09-22: passes_both_gates. Saved family research identifies a substantive, standalone City final report with clear public-policy value. Prior proposed placement/archive-preparation evidence is preserved as historical evidence and superseded for any excluded record.",
         "Background campaign 2026-09-26: unchanged authoritative original exact-source staged and public-byte verified at transportation/cabq-cruising-task-force-final-report-2018.pdf; 9756353 bytes / SHA-256 34a6f47262458cfe9ea5d176213f48fbcf525fa43f061073363aded408d567e9. No visitor-visible implementation. Governing campaign evidence: project-state/discovery/approved-backlog-background-archive-campaign-2026-09-26.json."
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "authoritative source and fresh full public R2 GET match exact size and SHA-256; archival complete; no visitor-visible implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/approved-background-campaign-2026-09-26/src-59a9ee7af1987815.pdf",
       "discovered_at": "2026-09-14T13:52:09.759904-06:00",
-      "updated_at": "2026-09-26T16:51:57.8556928Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-22",
         "geographic_institutional_scope": "City Council task-force final report under R-17-250.",
@@ -136638,6 +136700,13 @@
         "general_context_exclusion_test": "It is not retained as generic car-culture or transportation context; the City Council decision and recommendations are the subject.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Saved family research identifies a substantive, standalone City final report with clear public-policy value."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "City Council task force on cruising on Albuquerque streets",
+        "useful_because": "Explains the proposed change from restricting cruising to addressing unsafe driving"
       }
     },
     {
@@ -139917,7 +139986,7 @@
     },
     {
       "id": "src-5bd345e02d3460c9",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/sustainability/documents/city-of-albuquerque-ghg-inventory-3.pdf",
       "direct_file_url": "https://www.cabq.gov/sustainability/documents/city-of-albuquerque-ghg-inventory-3.pdf",
       "r2_url": "https://files.abqinfo.com/city-data/climate-environment/cabq-5bd345e0-city-of-albuquerque-greenhouse-gas-inventory.pdf",
@@ -139925,8 +139994,8 @@
       "r2_etag": "6db6ee361bdafb63bff885f15cb75d31",
       "r2_last_modified": "2026-09-26T13:28:38.36-06:00",
       "agency": "City of Albuquerque",
-      "title": "City of Albuquerque Greenhouse Gas Inventory",
-      "date": null,
+      "title": "City of Albuquerque Greenhouse Gas Inventory (2020 Archived PDF)",
+      "date": "2020",
       "file_type": "PDF",
       "size_bytes": 1267866,
       "checksum_sha256": "edbf504a9b9d66e8e02eb0fc6f69c8827ff467833ad3f7424029aa63fc52b056",
@@ -139946,22 +140015,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/city-data/climate-environment.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Measures emissions within Albuquerque from 2008 through 2017 for buildings, transportation, and waste. It reports about 5.8 million metric tons in 2017, or 10.37 per resident, with little overall change during the period.",
+      "description_word_count": 33,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-122-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-122-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/city-data/climate-environment.md",
+      "implementation_locations": [
+        "content/city-data/climate-environment.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-5bd345e02d3460c9.pdf",
       "discovered_at": "2026-08-04T14:15:59.9073347Z",
-      "updated_at": "2026-09-26T19:28:39.8309246Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.809117Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -139970,6 +140041,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Detailed City-specific inventory, implementation results, community survey, municipal charging optimization, food-policy plan and local recycling revenue/volume presentation explain Albuquerque environmental policy and infrastructure. Independent annual results and translated editions retain their own identity. Detailed City-specific inventory, implementation results, community survey, municipal charging optimization, food-policy plan and local recycling revenue/volume presentation explain Albuquerque environmental policy and infrastructure. Independent annual results and translated editions retain their own identity."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Emissions inventory for the City of Albuquerque itself",
+        "useful_because": "Gives city totals, per-person emissions and the largest sources over ten years"
       }
     },
     {
@@ -153444,7 +153522,7 @@
     },
     {
       "id": "src-64a05134e2061cad",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/parksandrecreation/recreation/documents/2009bikemap.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/bicycling/bike-maps/cabq-64a05134-albuquerque-bike-map-2009.pdf",
@@ -153452,8 +153530,8 @@
       "r2_etag": "79025d283090e6aeda7e8e08f757ecf6-2",
       "r2_last_modified": "2026-09-26T13:45:36.724-06:00",
       "agency": "City of Albuquerque",
-      "title": "Albuquerque Bike Map, 2009",
-      "date": null,
+      "title": "Albuquerque Bike Map (2009 Archived PDF)",
+      "date": "2009",
       "file_type": "PDF",
       "size_bytes": 11114645,
       "checksum_sha256": "6b0cba620dbfd2ec4559cea83575e38b4f6c7d9f7916c8de0ea1f749a17231e7",
@@ -153474,22 +153552,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/bicycling/bike-maps.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Shows Albuquerque’s bicycle lanes, routes, and trails as mapped in 2009, along with safety advice and city bicycle laws of the time. This older edition is useful for comparing how the network has changed, not for planning a ride today.",
+      "description_word_count": 40,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-150-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-150-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/bicycling/bike-maps.md",
+      "implementation_locations": [
+        "content/transportation/bicycling/bike-maps.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-64a05134e2061cad.pdf",
       "discovered_at": "2026-08-04T14:15:59.8447636Z",
-      "updated_at": "2026-09-26T19:45:39.2862703Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:50.012057Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -153498,6 +153578,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Dense mapped City route networks, facilities and trail connections provide usable local infrastructure geography. Preserve the 2009 bike-map edition and the foothills overview as separate dated/undated originals. Dense mapped City route networks, facilities and trail connections provide usable local infrastructure geography. Preserve the 2009 bike-map edition and the foothills overview as separate dated/undated originals."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "City map of the Albuquerque bicycle network in 2009",
+        "useful_because": "Lets residents compare the earlier bicycle network with the current one"
       }
     },
     {
@@ -187369,7 +187456,7 @@
     },
     {
       "id": "src-7d2a00f380fdc8c6",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/completed-reports-studies/pocstudy.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/city-data/public-safety-data/cabq-7d2a00f3-police-oversight-project-city-of-albuquerque-may-2002-richard-jerome-p-c-and-the-police-asse.pdf",
@@ -187377,8 +187464,8 @@
       "r2_etag": "5c3243ebe8a9ecb9e0bf8d3699710cb7",
       "r2_last_modified": "2026-09-26T13:20:17.26-06:00",
       "agency": "City of Albuquerque",
-      "title": "Police Oversight Project, City of Albuquerque, May 2002 (Richard Jerome, P.C., and the Police Assessment Resource Center)",
-      "date": null,
+      "title": "Albuquerque Police Oversight Study (2002 Archived PDF)",
+      "date": "2002-05",
       "file_type": "PDF",
       "size_bytes": 2551015,
       "checksum_sha256": "6dcbbbb2452e19711b8459b60e3243afcbe8c3ef72c07b5d0e65923b127ac056",
@@ -187401,22 +187488,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/city-data/public-safety-data.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Evaluates the police oversight system Albuquerque created in 1998. This independent May 2002 study concludes that outside review improved internal investigations, describes weaknesses in the citizen appeals process, and recommends changes to the oversight commission and review office.",
+      "description_word_count": 38,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-137-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-137-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/city-data/public-safety-data.md",
+      "implementation_locations": [
+        "content/city-data/public-safety-data.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-7d2a00f380fdc8c6.pdf",
       "discovered_at": "2026-08-04T15:02:42.57354Z",
-      "updated_at": "2026-09-26T19:20:18.9958590Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.963441Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -187425,6 +187514,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. An independent assessment of Albuquerque's police oversight system reviews how oversight mechanisms work elsewhere, traces the contested early history of the Police Oversight Commission and Independent Review Officer, and examines how citizen complaints against officers are actually handled. Complete locally commissioned analytical reports provide measured finances, programme evaluation, compensation/oversight evidence or governmental restructuring analysis specific to Albuquerque. Historical reports are independent dated studies, not automatically superseded by newer material."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Independent review of Albuquerque’s 1998 police oversight ordinance",
+        "useful_because": "Shows how well the first civilian oversight system worked and what needed fixing"
       }
     },
     {
@@ -196217,7 +196313,7 @@
     },
     {
       "id": "src-8373d44c39d4baf9",
-      "status": "placement assigned",
+      "status": "superseded",
       "source_url": "https://www.riometro.org/DocumentCenter/View/3891",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transit/abq-ride/source-8373d44c-rio-metro-abq-ride-consolidation-study-existing-conditions.pdf",
@@ -196261,10 +196357,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "June 2025 phase report. The December 2025 final report on the site includes the existing conditions and peer review as appendices.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-8373d44c39d4baf9.pdf",
       "discovered_at": "2026-08-14T23:32:59.5519951Z",
-      "updated_at": "2026-09-26T19:48:23.3776124Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.501193Z",
         "geographic_institutional_scope": "MRCOG",
@@ -196273,6 +196369,12 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The complete separately published June 2025 phase report compares local agency service, staffing, funding stability, governance and peers. Retain this clearly dated component within the consolidation-study family; it is not an adopted consolidation decision."
+      },
+      "canonical_candidate_id": "src-efa7bc1d553b325d",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "June 2025 phase report. The December 2025 final report on the site includes the existing conditions and peer review as appendices."
       }
     },
     {
@@ -231162,7 +231264,7 @@
     },
     {
       "id": "src-9c986d4a009aa558",
-      "status": "placement assigned",
+      "status": "superseded",
       "source_url": "https://www.riometro.org/DocumentCenter/View/3890",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transit/abq-ride/cabq-9c986d4a-rio-metro-abq-ride-transit-consolidation-study-board-update-may-16-2025.pdf",
@@ -231206,10 +231308,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Progress slides to the Rio Metro Board. The December 2025 final report on the site covers the scenarios and recommendations.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-9c986d4a009aa558.pdf",
       "discovered_at": "2026-08-14T23:33:00.3095916Z",
-      "updated_at": "2026-09-26T19:44:06.3412404Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.995765Z",
         "geographic_institutional_scope": "MRCOG",
@@ -231218,6 +231320,12 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The Rio Metro Regional Transit District's Presentation to the Rio Metro Board of Directors, part of the public record of the regional rail and bus service that connects Albuquerque to the wider region. Three dated 2025 board presentations analyze ABQ RIDE/Rio Metro governance, service, funding and consolidation scenarios. Each is an independent stage of a local study, not an adopted consolidation outcome or an alias."
+      },
+      "canonical_candidate_id": "src-efa7bc1d553b325d",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "Progress slides to the Rio Metro Board. The December 2025 final report on the site covers the scenarios and recommendations."
       }
     },
     {
@@ -239376,7 +239484,7 @@
     },
     {
       "id": "src-a3d3af52e6832110",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/12th-and-menaul/HOK_102405_hi.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/roadway-projects/studies/source-a3d3af52-12th-menaul-study-planning-design-and-transportation-recommendations-october-2005-hok-plan.pdf",
@@ -239384,8 +239492,8 @@
       "r2_etag": "9c4ea21f4f11e318ba58b13a503d8e21-8",
       "r2_last_modified": "2026-09-26T14:51:15.872-06:00",
       "agency": "City of Albuquerque",
-      "title": "12th & Menaul Study: Planning, Design, and Transportation Recommendations, October 2005 (HOK Planning Group and Hall Planning & Engineering)",
-      "date": null,
+      "title": "12th and Menaul Study (2005 Archived PDF)",
+      "date": "2005-10",
       "file_type": "PDF",
       "size_bytes": 59048492,
       "checksum_sha256": "9fc9a6c5d446f7180b7ccda2340e22e1dba767f2deca7ffb4fb119fc334548b4",
@@ -239408,22 +239516,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/roadway-projects/studies.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Recommends land uses, public spaces, building design, and street changes around 12th Street and Menaul Boulevard, including the former Indian School site. The October 2005 study tests roundabouts, fewer travel lanes, on-street parking, and better pedestrian and bicycle connections.",
+      "description_word_count": 39,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-291-2026-09-26.json. Background only; no content or publication changes.",
         "Background campaign ordinary-review-large-2026-09-26-third: unchanged original exact-public-byte verified; background archival only. project-state/campaigns/ordinary-review-large-2026-09-26-third/approved-ordinary-second-large-campaign-family-291-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/roadway-projects/studies.md",
+      "implementation_locations": [
+        "content/transportation/roadway-projects/studies.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-a3d3af52e6832110.pdf",
       "discovered_at": "2026-08-04T15:02:42.5323844Z",
-      "updated_at": "2026-09-26T20:51:17.369730Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.557844Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -239432,6 +239542,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The full October 2005 commissioned study contains mapped local development, corridor design and infrastructure recommendations, including the former Indian School site."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "City study of the 12th Street and Menaul Boulevard area",
+        "useful_because": "Shows street and development options considered around the Indian Pueblo Cultural Center"
       }
     },
     {
@@ -244949,7 +245066,7 @@
     },
     {
       "id": "src-a749e1d0ff6a3bd8",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2070/An-Examination-of-VMT-Growth-and-Changing-Traffic-Patterns-Across-Bernalillo-County-and-Rio-Rancho-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/operations-data/source-a749e1d0-an-examination-of-vmt-growth-and-changing-traffic-patterns-across-bernalillo-county-and-ri.pdf",
@@ -244957,8 +245074,8 @@
       "r2_etag": "7884d592b83a1bdd4397531c83cfc0eb",
       "r2_last_modified": "2026-09-26T13:47:30.794-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "An Examination of VMT Growth and Changing Traffic Patterns Across Bernalillo County and Rio Rancho",
-      "date": null,
+      "title": "Traffic Growth and Changing Patterns Across Bernalillo County and Rio Rancho (2015 Archived PDF)",
+      "date": "2015-09",
       "file_type": "PDF",
       "size_bytes": 2884046,
       "checksum_sha256": "4dd320b0ced558949985018f2fbe853493abe0c76b958e4d24ae8a2819517003",
@@ -244978,22 +245095,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/operations-data.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Analyzes traffic by area, river crossing, and major corridor from 2000 through 2012. It finds that nearly all corridors east of the Rio Grande carried less traffic in 2012, except Interstate 40, while west-side corridor volumes were roughly unchanged.",
+      "description_word_count": 39,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-02-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-02-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-a749e1d0ff6a3bd8.pdf",
       "discovered_at": "2026-08-14T23:33:00.1205239Z",
-      "updated_at": "2026-09-26T19:47:34.4718961Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.421720Z",
         "geographic_institutional_scope": "MRCOG",
@@ -245002,6 +245121,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Specific Albuquerque corridor traffic/safety analysis and quantitative metropolitan VMT, bridge volumes, work-from-home and pedestrian-priority maps support understanding local transportation demand and investment."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Traffic changes on named Albuquerque streets, bridges and interstates",
+        "useful_because": "Shows where local traffic rose or fell despite population growth"
       }
     },
     {
@@ -251339,7 +251465,7 @@
     },
     {
       "id": "src-ac5275bcac6d96cd",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2072/Findings-from-Alameda-Boulevard-Adaptive-Traffic-Signal-Study-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/operations-data/source-ac5275bc-findings-from-alameda-boulevard-adaptive-traffic-signal-study.pdf",
@@ -251347,8 +251473,8 @@
       "r2_etag": "59e4c9b21abb6788ea9bac98cb706b73",
       "r2_last_modified": "2026-09-26T13:47:54.55-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "Findings from Alameda Boulevard Adaptive Traffic Signal Study",
-      "date": null,
+      "title": "Alameda Boulevard Adaptive Signal Study Findings (2013 Archived PDF)",
+      "date": "2013-12-06",
       "file_type": "PDF",
       "size_bytes": 1471583,
       "checksum_sha256": "a34e85fde0b2632bc420f58fc3f7a3898adbda1a0bcc1d7207ffc88d8ef973a7",
@@ -251368,22 +251494,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/operations-data.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Compares travel before and after Bernalillo County activated seven adaptive traffic signals on Alameda Boulevard between Loretta Drive and Second Street. Average peak-period travel time fell 10.5 percent, with most improvement in the busiest commuting direction.",
+      "description_word_count": 36,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-02-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-02-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-ac5275bcac6d96cd.pdf",
       "discovered_at": "2026-08-14T23:32:59.4148046Z",
-      "updated_at": "2026-09-26T19:47:58.5055558Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.423452Z",
         "geographic_institutional_scope": "MRCOG",
@@ -251392,6 +251520,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Specific Albuquerque corridor traffic/safety analysis and quantitative metropolitan VMT, bridge volumes, work-from-home and pedestrian-priority maps support understanding local transportation demand and investment."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Measured results on Alameda Boulevard in the Albuquerque area",
+        "useful_because": "Shows how much adaptive signals shortened trips on a busy river crossing corridor"
       }
     },
     {
@@ -256287,16 +256422,16 @@
     },
     {
       "id": "src-af3e21b6afd5f99b",
-      "status": "placement assigned",
-      "source_url": "https://www.cabq.gov/municipaldevelopment/documents/dmd-20190904-executiveorder-vz.pdf/view",
+      "status": "implemented",
+      "source_url": "https://www.cabq.gov/municipaldevelopment/documents/dmd-20190904-executiveorder-vz.pdf",
       "direct_file_url": "https://www.cabq.gov/municipaldevelopment/documents/dmd-20190904-executiveorder-vz.pdf",
       "r2_url": "https://files.abqinfo.com/transportation/safety-crash-data/cabq-af3e21b6afd5f99b-executive-order-vision-zero-pledge-to-end-traffic-fatalities-and-severe-injuries.pdf",
       "r2_key": "transportation/safety-crash-data/cabq-af3e21b6afd5f99b-executive-order-vision-zero-pledge-to-end-traffic-fatalities-and-severe-injuries.pdf",
       "r2_etag": "fdc63641c27447e955459230deacdea0",
       "r2_last_modified": "2026-09-26T13:26:48.116-06:00",
       "agency": "City of Albuquerque",
-      "title": "Executive Order: Vision Zero Pledge to End Traffic Fatalities and Severe Injuries",
-      "date": null,
+      "title": "Vision Zero Executive Order (2019 Archived PDF)",
+      "date": "2019-05-15",
       "file_type": "PDF",
       "size_bytes": 80877,
       "checksum_sha256": "935a7227b0613e0475203421063c2ead02b4ab223fda106a2511b93336c0db88",
@@ -256316,8 +256451,8 @@
       "cited_successors": [],
       "provenance_status": "official City Plone document-library listing and direct item URL recorded",
       "proposed_canonical_page": "content/transportation/safety-crash-data.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Commits Albuquerque to Vision Zero, the goal of ending traffic deaths and severe injuries. The order, signed by the mayor on May 15, 2019, creates a task force and requires a completed action plan by May 18, 2020.",
+      "description_word_count": 38,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/municipaldevelopment/documents.",
         "Exact metadata and relevance remain pending source review.",
@@ -256326,14 +256461,16 @@
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-116-28-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-116-28-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/safety-crash-data.md",
+      "implementation_locations": [
+        "content/transportation/safety-crash-data.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-af3e21b6afd5f99b.pdf",
       "discovered_at": "2026-08-14T20:11:39.5491128Z",
-      "updated_at": "2026-09-26T19:26:49.4634647Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:35:59.553468Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -256342,6 +256479,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Executive Order: Vision Zero Pledge to End Traffic Fatalities and Severe Injuries: Signed May 2019 Albuquerque Vision Zero executive order establishes the City commitment and task-force/action-plan responsibilities to reduce fatal and severe injury crashes. A short legal instrument has independent local policy value."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Signed order establishing Albuquerque’s Vision Zero commitment",
+        "useful_because": "Shows what the City promised and when its safety plan was due"
       }
     },
     {
@@ -267194,7 +267338,7 @@
     },
     {
       "id": "src-b7203e954d4ac16f",
-      "status": "placement assigned",
+      "status": "duplicate",
       "source_url": "https://www.cabq.gov/council/documents/four-hills-speed-hump-studies/fourhillsexecsum.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/roadway-projects/speed-management/cabq-b7203e95-four-hills-speed-hump-evaluation-study-executive-summary-july-2007.pdf",
@@ -267238,10 +267382,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Separate copy of the executive summary, which is included in the full final report.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-b7203e954d4ac16f.pdf",
       "discovered_at": "2026-08-04T15:02:42.9061182Z",
-      "updated_at": "2026-09-26T19:45:14.5630938Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:50.002903Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -267250,6 +267394,12 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The executive summary of the City's Four Hills speed hump evaluation states in brief what the study measured and what it concluded about the humps' effect on speeds and traffic in the neighbourhood. The final July 2007 local evaluation, executive summary and technical appendix contain measured speed, safety and resident survey evidence for specific Albuquerque streets. Preserve the component originals and curate as one study family."
+      },
+      "canonical_candidate_id": "src-d8f7ec08b6b02cf6",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "duplicate",
+        "reason": "Separate copy of the executive summary, which is included in the full final report."
       }
     },
     {
@@ -280925,7 +281075,7 @@
     },
     {
       "id": "src-c0dfb6d54f976ea9",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2069/Regional-Accessibility-Benefits-Associated-with-Implementation-of-the-Albuquerque-Rapid-Transit-on-Central-Avenue-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transit/abq-ride/source-c0dfb6d5-regional-accessibility-benefits-associated-with-implementation-of-the-albuquerque-rapid-tr.pdf",
@@ -280933,8 +281083,8 @@
       "r2_etag": "d8066221b7ee09e0caf5ef6cf25c32cd",
       "r2_last_modified": "2026-09-26T13:47:08.032-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "Regional Accessibility Benefits Associated with Implementation of the Albuquerque Rapid Transit on Central Avenue",
-      "date": null,
+      "title": "Regional Access Benefits of Albuquerque Rapid Transit (2015 Archived PDF)",
+      "date": "2015-12",
       "file_type": "PDF",
       "size_bytes": 1112958,
       "checksum_sha256": "84c4b45b456e0371df8933ce853b611b2bbd2d394e3edb59ea3f9d6387c2c851",
@@ -280954,22 +281104,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transit/abq-ride.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Estimates how many more jobs and residents transit riders could reach after ART opened, using ten starting points across Albuquerque. The December 2015 paper presents modeled results prepared before construction, not measured performance.",
+      "description_word_count": 33,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-01-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-01-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transit/abq-ride.md",
+      "implementation_locations": [
+        "content/transportation/transit/abq-ride.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-c0dfb6d54f976ea9.pdf",
       "discovered_at": "2026-08-14T23:33:00.4212914Z",
-      "updated_at": "2026-09-26T19:47:11.1071482Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.411431Z",
         "geographic_institutional_scope": "MRCOG",
@@ -280978,6 +281130,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Measured or modeled Albuquerque transit access, commuting patterns and dated City fleet/facility performance targets provide substantive local service and infrastructure evidence."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Modeled transit access from ten Albuquerque starting points",
+        "useful_because": "Shows the access benefits predicted for ART in different neighborhoods"
       }
     },
     {
@@ -282617,7 +282776,7 @@
     },
     {
       "id": "src-c1d880c1c76b1720",
-      "status": "placement assigned",
+      "status": "superseded",
       "source_url": "https://www.riometro.org/DocumentCenter/View/3892",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transit/abq-ride/cabq-c1d880c1-rio-metro-abq-ride-transit-consolidation-study-board-update-august-15-2025.pdf",
@@ -282661,10 +282820,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Progress slides to the Rio Metro Board. The December 2025 final report on the site covers the scenarios and recommendations.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-c1d880c1c76b1720.pdf",
       "discovered_at": "2026-08-14T23:33:00.0898116Z",
-      "updated_at": "2026-09-26T19:44:25.8713506Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.997455Z",
         "geographic_institutional_scope": "MRCOG",
@@ -282673,6 +282832,12 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The Rio Metro Regional Transit District's Presentation to the Rio Metro Board of Directors, part of the public record of the regional rail and bus service that connects Albuquerque to the wider region. Three dated 2025 board presentations analyze ABQ RIDE/Rio Metro governance, service, funding and consolidation scenarios. Each is an independent stage of a local study, not an adopted consolidation outcome or an alias."
+      },
+      "canonical_candidate_id": "src-efa7bc1d553b325d",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "Progress slides to the Rio Metro Board. The December 2025 final report on the site covers the scenarios and recommendations."
       }
     },
     {
@@ -307030,7 +307195,7 @@
     },
     {
       "id": "src-d31769eae697e92b",
-      "status": "placement assigned",
+      "status": "superseded",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-2-documents/SPECK_ALB.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/roadway-projects/studies/cabq-d31769ea-downtown-albuquerque-walkability-analysis-and-recommendations-jeff-speck.pdf",
@@ -307072,10 +307237,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Slides for the July 2014 talk. The complete 100-page September 2014 report is already on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-d31769eae697e92b.pdf",
       "discovered_at": "2026-08-04T14:16:02.5456962Z",
-      "updated_at": "2026-09-26T20:20:48.744521Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.801428Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -307084,6 +307249,12 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The consultant walkability study analyses Downtown Albuquerque street by street and recommends changes to make the centre walkable, covering street design, traffic operation, parking, land use, and the sequencing of interventions. Measured local traffic conditions, mapped land-use geography, specific roadway recommendations or a dimensioned City park record drawing provide independent local planning/infrastructure evidence."
+      },
+      "canonical_candidate_id": "src-a61754e9e493cd3c",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "Slides for the July 2014 talk. The complete 100-page September 2014 report is already on the site."
       }
     },
     {
@@ -311017,7 +311188,7 @@
     },
     {
       "id": "src-d64f86a21d781a13",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/sustainability/documents/albuquerque-food-and-agriculture-action-plan.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/city-data/climate-environment/cabq-d64f86a2-albuquerque-food-and-agriculture-action-plan.pdf",
@@ -311059,10 +311230,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Recommendations by an outside foundation on food purchasing and farmers markets. It is not a City plan and is outside the site’s subjects.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-d64f86a21d781a13.pdf",
       "discovered_at": "2026-08-04T14:45:04.8300431Z",
-      "updated_at": "2026-09-26T19:29:37.6048846Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.816561Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -311071,6 +311242,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Detailed City-specific inventory, implementation results, community survey, municipal charging optimization, food-policy plan and local recycling revenue/volume presentation explain Albuquerque environmental policy and infrastructure. Independent annual results and translated editions retain their own identity. Detailed City-specific inventory, implementation results, community survey, municipal charging optimization, food-policy plan and local recycling revenue/volume presentation explain Albuquerque environmental policy and infrastructure. Independent annual results and translated editions retain their own identity."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Recommendations by an outside foundation on food purchasing and farmers markets. It is not a City plan and is outside the site’s subjects."
       }
     },
     {
@@ -314947,16 +315123,16 @@
     },
     {
       "id": "src-d8f7ec08b6b02cf6",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/four-hills-speed-hump-studies/fourhillsreport.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/roadway-projects/speed-management/cabq-d8f7ec08-four-hills-speed-hump-evaluation-study-final-report-july-2007.pdf",
       "r2_key": "transportation/roadway-projects/speed-management/cabq-d8f7ec08-four-hills-speed-hump-evaluation-study-final-report-july-2007.pdf",
       "r2_etag": "a576b8e95af1c5ef1dd5607548b48aa5",
       "r2_last_modified": "2026-09-26T13:23:17.698-06:00",
-      "agency": "City of Albuquerque",
-      "title": "Four Hills Speed Hump Evaluation Study, Final Report, July 2007",
-      "date": null,
+      "agency": "Albuquerque City Council",
+      "title": "Four Hills Speed Hump Evaluation Study (2007 Archived PDF)",
+      "date": "2007-07",
       "file_type": "PDF",
       "size_bytes": 1353905,
       "checksum_sha256": "40cc897841478e6780625c26a51adf567bdda868963c472f5167c11fccd72b44",
@@ -314979,22 +315155,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/roadway-projects/speed-management.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Evaluates speed humps installed in Four Hills in 2004 and 2005, weighing crash reductions against delays to emergency vehicles. The consultant’s July 2007 report recommends removing 12 of 21 humps and using medians, striping, and other traffic-calming measures.",
+      "description_word_count": 38,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-146-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-146-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/roadway-projects/speed-management.md",
+      "implementation_locations": [
+        "content/transportation/roadway-projects/speed-management.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-d8f7ec08b6b02cf6.pdf",
       "discovered_at": "2026-08-04T15:02:42.9071418Z",
-      "updated_at": "2026-09-26T19:23:19.0492704Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:50.004328Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -315003,6 +315181,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The final July 2007 local evaluation, executive summary and technical appendix contain measured speed, safety and resident survey evidence for specific Albuquerque streets. Preserve the component originals and curate as one study family. The final July 2007 local evaluation, executive summary and technical appendix contain measured speed, safety and resident survey evidence for specific Albuquerque streets. Preserve the component originals and curate as one study family."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Study of speed humps in Albuquerque’s Four Hills neighborhood",
+        "useful_because": "Explains the tradeoff between slower traffic and emergency response times"
       }
     },
     {
@@ -341650,7 +341835,7 @@
     },
     {
       "id": "src-eb96077b20226b87",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/form-based-code/lacueva.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-eb96077b-la-cueva-sector-development-plan-june-2000.pdf",
@@ -341658,8 +341843,8 @@
       "r2_etag": "65c63f16abc181850a5ea60588a88d24-2",
       "r2_last_modified": "2026-09-26T13:30:52.293-06:00",
       "agency": "City of Albuquerque",
-      "title": "La Cueva Sector Development Plan, June 2000",
-      "date": null,
+      "title": "La Cueva Sector Development Plan (2000 Archived PDF)",
+      "date": "2000-06",
       "file_type": "PDF",
       "size_bytes": 13004494,
       "checksum_sha256": "48dd2c73983a5774bd14eb3523fdda5b0f2811a2eb39deccee8b646c5a483ad8",
@@ -341682,22 +341867,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/area-sector-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Covers 656 acres in North Albuquerque Acres around La Cueva High School. The plan, approved by City Council in June 2000, addresses zoning, subdivision rules, streets, trails, drainage, utilities, and how to pay for infrastructure.",
+      "description_word_count": 35,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-127-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-127-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/area-sector-plans.md",
+      "implementation_locations": [
+        "content/development-land-use/area-sector-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-eb96077b20226b87.pdf",
       "discovered_at": "2026-08-04T15:02:42.9016073Z",
-      "updated_at": "2026-09-26T19:30:54.2202515Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.868825Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -341706,6 +341893,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The City sector development plan for the La Cueva area in Albuquerque's far Northeast Heights sets the land use, zoning, transportation, and design framework for the foothills neighbourhoods below the Sandia Mountains. The complete June 2000 historical local sector plan contains mapped land uses, development standards and infrastructure policy; preserve its date and original status rather than claiming it governs today."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "Sector plan for the La Cueva area of northeast Albuquerque",
+        "useful_because": "Explains how zoning, streets and drainage were planned as the area developed"
       }
     },
     {
@@ -352133,16 +352327,16 @@
     },
     {
       "id": "src-f4204196f921104e",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/police-oversight-task-force-documents/POTF%20Report_Final%20013114.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/city-data/public-safety-data/cabq-f4204196-report-on-the-activities-of-the-ad-hoc-police-oversight-task-force-prepared-for-the-city-cou.pdf",
       "r2_key": "city-data/public-safety-data/cabq-f4204196-report-on-the-activities-of-the-ad-hoc-police-oversight-task-force-prepared-for-the-city-cou.pdf",
       "r2_etag": "2000ddb8851e6661960253d5b5b8ae2d-3",
       "r2_last_modified": "2026-09-26T13:19:03.881-06:00",
-      "agency": "City of Albuquerque",
-      "title": "Report on the Activities of the Ad Hoc Police Oversight Task Force, Prepared for the City Council in Conformance With Resolution 13-143 (January 31, 2014)",
-      "date": null,
+      "agency": "Albuquerque City Council",
+      "title": "Police Oversight Task Force Report (2014 Archived PDF)",
+      "date": "2014-01-31",
       "file_type": "PDF",
       "size_bytes": 17608309,
       "checksum_sha256": "97f41654add557bd5eb91b3e3f79a1182bb26c31a96fb3f376821ad9d86a945f",
@@ -352165,22 +352359,24 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/city-data/public-safety-data.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Presents the City Council task force’s January 2014 recommendations for a more independent civilian oversight agency, including its funding, staffing, and complaint mediation. Appendices collect the background material and earlier studies the task force considered.",
+      "description_word_count": 35,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-125-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-125-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/city-data/public-safety-data.md",
+      "implementation_locations": [
+        "content/city-data/public-safety-data.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-f4204196f921104e.pdf",
       "discovered_at": "2026-08-04T15:02:43.1154856Z",
-      "updated_at": "2026-09-26T19:19:05.8833442Z",
+      "updated_at": "2026-12-24T17:28:46.066547Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.856839Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -352189,6 +352385,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The task force's complete final report to the Albuquerque City Council sets out its statement of principles, its findings on the civilian police oversight process, and its recommendations for amending the Police Oversight Ordinance, with the supporting record appended. Full local oversight reports, substantive task-force proceedings, the DOJ APD findings letter and signed APD collective bargaining instrument explain municipal accountability, service practices and spending commitments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful, complete record that was archived but not yet on the site.",
+        "about_albuquerque": "City Council task force on Albuquerque police oversight",
+        "useful_because": "Shows why a more independent civilian police oversight agency was proposed"
       }
     },
     {
@@ -382579,6 +382782,138 @@
           }
         }
       }
+    },
+    {
+      "id": "doc-3247a42e7de1becb",
+      "status": "implemented",
+      "title": "State Fairgrounds District Act (2025 Archived PDF)",
+      "agency": "New Mexico Legislature",
+      "date": "2025-04-07",
+      "source_url": "https://www.nmlegis.gov/Legislation/Legislation?Chamber=S&LegNo=481&LegType=B&year=25",
+      "direct_file_url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/SB0481.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/state-fairgrounds-district-act-sb481-2025.pdf",
+      "r2_key": "development-land-use/projects/state-fairgrounds-district-act-sb481-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 83613,
+      "checksum_sha256": "9dcec0aa209b45fd1bc6f72855dc6a9aeb997809eb751df654c15b1c9e161e51",
+      "description": "Creates the district that oversees redevelopment of Albuquerque’s State Fairgrounds. The law, Senate Bill 481, defines its boundaries, governing board, and taxing powers, and authorizes up to $500 million in bonds.",
+      "description_word_count": 31,
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T17:28:46.066547Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Documents a major Albuquerque redevelopment proposal.",
+        "about_albuquerque": "Creates a district over the State Fairgrounds in Albuquerque",
+        "useful_because": "Explains who controls the fairgrounds and how redevelopment can be funded"
+      },
+      "updated_at": "2026-12-24T17:29:21.645180Z"
+    },
+    {
+      "id": "doc-f552785b6b920583",
+      "status": "implemented",
+      "title": "State Fairgrounds District Board Packet and Draft Master Plan (March 2026 Archived PDF)",
+      "agency": "State Fairgrounds District",
+      "date": "2026-03",
+      "source_url": null,
+      "direct_file_url": "https://www.fairgroundsdistrict.nm.gov/wp-content/uploads/2026/10/SFDB-03262026-Package-W_Supplemental-Info-1.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/state-fairgrounds-district-march-2026-board-packet.pdf",
+      "r2_key": "development-land-use/projects/state-fairgrounds-district-march-2026-board-packet.pdf",
+      "file_type": "PDF",
+      "size_bytes": 13167980,
+      "checksum_sha256": "c569b406e70c74c893d2a148681d539e61eef7f1c5e09c23e1e7e31d60506d95",
+      "description": "Contains Stantec’s draft master plan for the fairgrounds, covering site conditions, community feedback, redevelopment concepts, phases, and economic analysis. The packet also includes the March 2026 agenda and draft minutes from December 2025.",
+      "description_word_count": 33,
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T17:28:46.066547Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Documents a major Albuquerque redevelopment proposal.",
+        "about_albuquerque": "Draft master plan for the State Fairgrounds in Albuquerque",
+        "useful_because": "Shows the redevelopment concepts, phasing and public feedback under consideration"
+      },
+      "updated_at": "2026-12-24T17:28:46.066547Z"
+    },
+    {
+      "id": "doc-e351a090a92fab4f",
+      "status": "implemented",
+      "title": "Economic, Fiscal, and Social Impacts of Fairgrounds Redevelopment (2025 Archived PDF)",
+      "agency": "State Fairgrounds District",
+      "date": "2025-08",
+      "source_url": null,
+      "direct_file_url": "https://www.fairgroundsdistrict.nm.gov/wp-content/uploads/2025/11/StateFairPresentation_16August25.pptx.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/state-fairgrounds-economic-fiscal-social-impacts-2025.pdf",
+      "r2_key": "development-land-use/projects/state-fairgrounds-economic-fiscal-social-impacts-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 1755720,
+      "checksum_sha256": "c287f639eed7f16a29455d73e197c653ef7551279a9536ba2b039d5f77982a29",
+      "description": "Summarizes an economist’s preliminary comparison of three scenarios for keeping or moving the State Fair, racetrack, and horse facilities. The nine-page August 2025 presentation compares the effects of housing, stadium, and retail development.",
+      "description_word_count": 33,
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T17:28:46.066547Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Documents a major Albuquerque redevelopment proposal.",
+        "about_albuquerque": "Compares redevelopment choices for the Albuquerque fairgrounds",
+        "useful_because": "Shows the preliminary tradeoffs among housing, stadium and retail uses"
+      },
+      "updated_at": "2026-12-24T17:28:46.066547Z"
+    },
+    {
+      "id": "doc-ea6edde3f5045369",
+      "status": "implemented",
+      "title": "Governor’s State Fair Task Force Final Report (2006 Archived PDF)",
+      "agency": "Governor’s State Fair Task Force",
+      "date": "2006-01-12",
+      "source_url": null,
+      "direct_file_url": "https://www.fairgroundsdistrict.nm.gov/wp-content/uploads/2025/10/Governors_State_Fair_Task_Force_2006.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/governors-state-fair-task-force-report-2006.pdf",
+      "r2_key": "development-land-use/projects/governors-state-fair-task-force-report-2006.pdf",
+      "file_type": "PDF",
+      "size_bytes": 685880,
+      "checksum_sha256": "d7f96db0fdf08250516688e934c141d4d75e4e329424a46428be163cecaf2f08",
+      "description": "Records January 2006 recommendations on the State Fair’s mission, governance, finances, and future at its Albuquerque site. This seven-page scan contains the main recommendations but not the supporting sections it mentions.",
+      "description_word_count": 31,
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T17:28:46.066547Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Documents a major Albuquerque redevelopment proposal.",
+        "about_albuquerque": "Recommendations about the State Fair’s Albuquerque location",
+        "useful_because": "Shows that relocating or rebuilding the fairgrounds was studied two decades ago"
+      },
+      "updated_at": "2026-12-24T17:28:46.066547Z"
     }
   ]
 }

@@ -50,6 +50,12 @@ title: "Safety & Crash Data"
 
   Collects historical Albuquerque metropolitan crash and safety reports, including Bernalillo County pedestrian and bicycle analysis covering crash severity, locations, timing, people involved, and reported contributing factors.
 
+- [Vision Zero Executive Order (2019 Archived PDF)](https://files.abqinfo.com/transportation/safety-crash-data/cabq-af3e21b6afd5f99b-executive-order-vision-zero-pledge-to-end-traffic-fatalities-and-severe-injuries.pdf)
+
+  Commits Albuquerque to Vision Zero, the goal of ending traffic deaths and severe injuries. The order, signed by the mayor on May 15, 2019, creates a task force and requires a completed action plan by May 18, 2020.
+
+  [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/dmd-20190904-executiveorder-vz.pdf)
+
 ## Historical Regional Crash Analysis
 
 - [Bernalillo County Pedestrian and Bicycle Crash Data Analysis, 2010–2014](https://files.abqinfo.com/transportation/bicycling/safety-crash-data/mrmpo-bernalillo-county-pedestrian-bicycle-crash-analysis-2010-2014.pdf)
