@@ -78,7 +78,7 @@ Transportation studies and reports.
 
   [Official Legistar attachment](https://legistar.granicus.com/cabq/attachments/7721c342-134b-428f-b6a5-1fec9471340b.pdf) · [Official R-14-115 matter record](https://cabq.legistar.com/LegislationDetail.aspx?ID=R-14-115&Search=R-14-115) · [Transportation Plans placement](/transportation/transportation-plans/#historical-city-plans-recovered-from-legistar)
 
-- [West Central Avenue Lane-Reduction Monitoring Summary (2012 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/studies/cabq-18d68c05-central-avenue-complete-street-performance-monitoring-summary.pdf)
+- [West Central Avenue Lane-Reduction Monitoring Summary (2012 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/studies/cabq-west-central-lane-reduction-monitoring-2012.pdf)
 
   Evaluates the one-year trial that reduced West Central Avenue from five lanes to three, using surveys from March 2011 through May 2012. It reports lower speeds, fewer crashes, and peak travel times averaging 10 percent longer.
 
@@ -106,7 +106,7 @@ Transportation studies and reports.
 
 ### 12th Street and Menaul Boulevard
 
-- [12th and Menaul Study (2005 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/studies/source-a3d3af52-12th-menaul-study-planning-design-and-transportation-recommendations-october-2005-hok-plan.pdf)
+- [12th and Menaul Study (2005 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/studies/12th-menaul-study-2005.pdf)
 
   Recommends land uses, public spaces, building design, and street changes around 12th Street and Menaul Boulevard, including the former Indian School site. The October 2005 study tests roundabouts, fewer travel lanes, on-street parking, and better pedestrian and bicycle connections.
 

@@ -84,19 +84,19 @@ Maintained public-safety dashboards, police statistics, geographic breakdowns, r
 
 ## Police Oversight and Reform
 
-- [Justice Department Findings Letter on the Albuquerque Police Department (2014 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-5961fb8a-united-states-department-of-justice-civil-rights-division-findings-letter-on-the-albuquerque.pdf)
+- [Justice Department Findings Letter on the Albuquerque Police Department (2014 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/usdoj-albuquerque-police-findings-letter-2014.pdf)
 
   Reports the federal civil-rights investigation that found a pattern of excessive force by Albuquerque police, including deadly force. The April 2014 letter describes problems with oversight, training, and policy, and lists the changes the department was asked to make.
 
   [Official City Record](https://www.cabq.gov/council/documents/police-oversight-task-force-documents/140410DOJAPDFindingsLetter.pdf/view)
 
-- [Police Oversight Task Force Report (2014 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-f4204196-report-on-the-activities-of-the-ad-hoc-police-oversight-task-force-prepared-for-the-city-cou.pdf)
+- [Police Oversight Task Force Report (2014 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-police-oversight-task-force-report-2014.pdf)
 
   Presents the City Council task force’s January 2014 recommendations for a more independent civilian oversight agency, including its funding, staffing, and complaint mediation. Appendices collect the background material and earlier studies the task force considered.
 
   [Official City Record](https://www.cabq.gov/council/documents/police-oversight-task-force-documents/POTF%20Report_Final%20013114.pdf/view)
 
-- [Albuquerque Police Oversight Study (2002 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-7d2a00f3-police-oversight-project-city-of-albuquerque-may-2002-richard-jerome-p-c-and-the-police-asse.pdf)
+- [Albuquerque Police Oversight Study (2002 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-police-oversight-study-2002.pdf)
 
   Evaluates the police oversight system Albuquerque created in 1998. This independent May 2002 study concludes that outside review improved internal investigations, describes weaknesses in the citizen appeals process, and recommends changes to the oversight commission and review office.
 

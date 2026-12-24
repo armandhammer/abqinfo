@@ -30,6 +30,8 @@ If it is useful, continue. If it is a clear duplicate, record it and tell Ben. I
 
 `./scripts/upload-r2-document.ps1 -SourcePath "<file>" -ObjectKey "<section>/<page>/<agency>-<short-title>-<year>.pdf"`
 
+Name the file for a reader: `neighborhood-traffic-management-program-2020.pdf`, not `source-8331f1d0-neighborhood-traffic-management-program-program-document.pdf`. Leave out codes, database numbers, filler such as "program-document" or "undated", and words cut off mid-name. The upload script and the check reject codes. Many files that are archived but not on the site still have names like this, so give each one a clear name before adding it: upload it again under the new name with `-Renaming`, then run `python scripts/abqinfo.py rename <json>` with a `{"old path": "new path"}` list. The old copy stays, so existing links keep working.
+
 A request to add a specific document covers this one upload. The script refuses to overwrite a file, upload an exact duplicate or pass the storage limit. Never delete or replace archived files without asking. Files over 100 MB need Ben's approval. Live maps, dashboards and web pages are linked, not archived.
 
 **5. Write the entry.** Follow the format of the entries around it:

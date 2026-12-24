@@ -18,13 +18,19 @@ param(
   [Int64]$MaxObjectBytes = 100000000,
 
   [ValidateRange(1, [Int64]::MaxValue)]
-  [Int64]$MaxProjectedStorageBytes = 13000000000
+  [Int64]$MaxProjectedStorageBytes = 13000000000,
+
+  # Use only to give an archived file a clearer name. Skips the duplicate check.
+  [switch]$Renaming
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
-if (-not $WhatIfPreference) {
+& python "$PSScriptRoot/abqinfo.py" name $ObjectKey
+if ($LASTEXITCODE) { throw 'Upload cancelled: choose a clearer file name.' }
+
+if (-not $WhatIfPreference -and -not $Renaming) {
   & python "$PSScriptRoot/abqinfo.py" find $SourcePath --require-new | Out-Null
   if ($LASTEXITCODE) { throw 'Upload cancelled: this exact file is already archived, or the duplicate check failed. Run abqinfo.py find to see why.' }
 }

@@ -18,7 +18,7 @@ Traffic calming and speed management initiatives.
 
   Provides the maintained program overview for addressing speeding and cut-through traffic on residential streets, including eligibility, request procedures, current meetings, completed studies, policy documents, and emergency-route constraints.
 
-- [Neighborhood Traffic Management Program Manual (October 2020 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/speed-management/source-8331f1d0-neighborhood-traffic-management-program-program-document.pdf)
+- [Neighborhood Traffic Management Program Manual (October 2020 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/speed-management/neighborhood-traffic-management-program-2020.pdf)
 
   Explains how residents can request traffic calming on Albuquerque's local and collector streets, including eligibility, petitions, qualifying thresholds and funding priority. A toolbox describes each measure's benefits and costs. This edition updates the 2015 manual.
 
@@ -90,7 +90,7 @@ Traffic calming and speed management initiatives.
 
   [Official City PDF](https://www.cabq.gov/council/documents/ntmp-rancho-sereno-public-meeting-2-slides.pdf)
 
-- [Four Hills Speed Hump Evaluation Study (2007 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/speed-management/cabq-d8f7ec08-four-hills-speed-hump-evaluation-study-final-report-july-2007.pdf)
+- [Four Hills Speed Hump Evaluation Study (2007 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/speed-management/cabq-four-hills-speed-hump-evaluation-2007.pdf)
 
   Evaluates speed humps installed in Four Hills in 2004 and 2005, weighing crash reductions against delays to emergency vehicles. The consultant’s July 2007 report recommends removing 12 of 21 humps and using medians, striping, and other traffic-calming measures.
 

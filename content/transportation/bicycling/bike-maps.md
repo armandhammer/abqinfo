@@ -30,7 +30,7 @@ Multi-use trails and paths in Albuquerque.
 
   Maps existing Albuquerque bikeways and trails by facility type, with layer and path-type controls. The maintained City map complements the static conditions used for the 2024 facilities plan.
 
-- [Albuquerque Bike Map (2009 Archived PDF)](https://files.abqinfo.com/transportation/bicycling/bike-maps/cabq-64a05134-albuquerque-bike-map-2009.pdf)
+- [Albuquerque Bike Map (2009 Archived PDF)](https://files.abqinfo.com/transportation/bicycling/bike-maps/cabq-bike-map-2009.pdf)
 
   Shows Albuquerque’s bicycle lanes, routes, and trails as mapped in 2009, along with safety advice and city bicycle laws of the time. This older edition is useful for comparing how the network has changed, not for planning a ride today.
 
