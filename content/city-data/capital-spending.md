@@ -48,6 +48,12 @@ Capital improvement spending and projects.
 
 ## 2027–2036 Planning Cycle
 
+- [2027–2036 Bond Program Instruction Book (2026 Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-2027-2036-bond-program-instruction-book.pdf)
+
+  Explains how City departments must propose projects for the $165 million 2027 bond program. It includes the scoring criteria, funding targets by department, deadlines for public review, and rules for neighborhood projects chosen by City Council members.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/2027-g-o-instructions-book-electronic-version.pdf/view)
+
 - [2027–2036 Decade Plan Funding Allocation Chart (archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-2027-2036-decade-plan-funding-allocation-chart.pdf)
 
   Shows preliminary department allocations and plan submissions for the 2027–2036 decade plan across four bond cycles, including streets, drainage, parks, transit, housing, public safety, community facilities, and mandated set-asides.
@@ -57,6 +63,18 @@ Capital improvement spending and projects.
 ## Historical Capital Programs
 
 ### Selected Program and Project Records
+
+- [Gross Receipts Tax Bond Ordinance O-2024-011 (2024 Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-gross-receipts-tax-bond-ordinance-o-2024-011.pdf)
+
+  Authorizes up to $22.5 million in bonds repaid from gross receipts taxes for the Southwest Public Safety Center, youth shelters, Cibola Loop center, Gibson Health Hub, Westside shelter, Rail Yards, and a police helicopter.
+
+  [Official City Record](https://cabq.legistar.com/LegislationDetail.aspx?GUID=F2C67555-AC44-4709-8D22-08CA437545C4&ID=6572423&Options=ID%7CText%7CAttachments%7C&Search=o-24-10)
+
+- [Daytona Transit Facility Solar Shade Structure Proposal (March 2019 Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-daytona-transit-solar-shade-proposal-2019.pdf)
+
+  Proposes solar shade structures at the City’s Daytona Transit Facility, with an estimated system cost of about $936,000. It lists the equipment, financing, expected power output, and projected electric bill savings over 30 years. This is a contractor proposal, not an approved project.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/city-of-albuquerque-daytona-transit.pdf/view)
 
 - [City of Albuquerque Selection Advisory Committee Rules and Regulations (2023 Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-selection-advisory-committee-rules-2023.pdf)
 
@@ -536,3 +554,20 @@ Department component: [2013 DMD Capital Facilities and Parking scope](https://fi
   The City summary lists holders of Albuquerque impact fee credits by service area code, naming each developer or company, the outstanding credit balance, and closed accounts.
 
   [Official City PDF](https://documents.cabq.gov/planning/DevelopmentReviewServices/DRS-ImpactFees-CreditHolders-2-18-2020.pdf)
+
+- [Impact Fee Service Areas and Sample Charges (March 2005 Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-impact-fee-map-examples-2005.pdf)
+
+  A one-page city map shows the first impact fee service areas and sample charges for new homes, stores, offices, and industrial buildings. The studies and comments below explain how the 2004 fees were calculated and what the advisory committee disputed.
+
+  [Official City Record](https://www.cabq.gov/council/documents/if/impfeemap.pdf/view)
+
+  Studies and committee comments:
+
+  - [Summary of How the Fees Were Calculated (October 2004)](https://files.abqinfo.com/city-data/capital-spending/cabq-impact-fee-methods-summary-2004.pdf) · [City record](https://www.cabq.gov/council/documents/if/IFMethodology.pdf/view)
+  - [Drainage Impact Fee Study (Amended November 2004)](https://files.abqinfo.com/city-data/capital-spending/cabq-drainage-impact-fee-study-2004.pdf) · [City record](https://www.cabq.gov/council/documents/if/AmendedDrainageImpactFeeFinalReport9.10.pdf/view)
+  - [Parks, Trails, and Open Space Impact Fee Study (Amended November 2004)](https://files.abqinfo.com/city-data/capital-spending/cabq-parks-open-space-impact-fee-study-2004.pdf) · [City record](https://www.cabq.gov/council/documents/if/AmendedParksImpactFeeReport11-12-04R.pdf/view)
+  - [Public Safety Impact Fee Study (Amended November 2004)](https://files.abqinfo.com/city-data/capital-spending/cabq-public-safety-impact-fee-study-2004.pdf) · [City record](https://www.cabq.gov/council/documents/if/AmendedPublicSafetyImpactFeeReport8.31.04Final.pdf/view)
+  - [Committee Comments on Roadway Fees (September 2004)](https://files.abqinfo.com/city-data/capital-spending/cabq-impact-fee-committee-roadway-comments-2004.pdf) · [City record](https://www.cabq.gov/council/documents/if/IFCCommentsROADWAYFACILITIES9.29.ssj.pdf/view)
+  - [Committee Comments on Parks and Open Space Fees (October 2004)](https://files.abqinfo.com/city-data/capital-spending/cabq-impact-fee-committee-parks-comments-2004.pdf) · [City record](https://www.cabq.gov/council/documents/if/IFCCommentsPARKS10.05.ssj.pdf/view)
+  - [Committee Comments on Public Safety Fees (October 2004)](https://files.abqinfo.com/city-data/capital-spending/cabq-impact-fee-committee-public-safety-comments-2004.pdf) · [City record](https://www.cabq.gov/council/documents/if/IFCCommentsPublicSafety10.18.04.pdf/view)
+  - [Committee Comments on the Impact Fee Project List (March 2005)](https://files.abqinfo.com/city-data/capital-spending/cabq-impact-fee-committee-project-list-comments-2005.pdf) · [City record](https://www.cabq.gov/council/documents/if/epcccipmemo.pdf/view)

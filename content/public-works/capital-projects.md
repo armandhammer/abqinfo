@@ -46,7 +46,19 @@ Public works capital improvement projects.
 
   Maps active and completed Municipal Development projects by phase, category, district, and location, with searchable descriptions covering transportation, traffic engineering, drainage, facilities, and other special projects.
 
+- [Fire Station 11 Remodel Questions and Answers (August 2025 Archived PDF)](https://files.abqinfo.com/public-works/capital-projects/cabq-fire-station-11-remodel-questions-answers-2025.pdf)
+
+  The Fire Chief explains why the 1956 station needs a major renovation, how it would make room for a medic unit, and the tentative construction timeline as of August 2025.
+
+  [Official City Record](https://www.cabq.gov/council/documents/admin-q-a-response-attachments/station-11-q-a.pdf)
+
 ## Historical Project Snapshots
+
+- [ABQ the Plan: Investing in Our Future (June 2014 Archived PDF)](https://files.abqinfo.com/public-works/capital-projects/cabq-abq-the-plan-2014.pdf)
+
+  Mayor Richard Berry’s long-range list of large city projects, with background, funding ideas, and a timeline. It covers bus rapid transit, the 50-Mile Activity Loop, the Paseo del Norte interchange, Convention Center, Rail Yards, river improvements, and Route 66.
+
+  The City’s original link no longer works. This is the copy saved from the City website.
 
 - [2017-2026 Decade Plan and 2017 General Obligation Bond Program: Mayor's Recommendation (Official Program Book, Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-2017-2026-decade-plan-mayors-recommendation-2017.pdf)
 
