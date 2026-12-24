@@ -52,6 +52,14 @@ Parks and recreation facilities and programs.
 
   Preserves a user-supplied 13-sheet 99%-for-review Phase 2 set for irrigation, planting, native seed, trees, shrubs, mulch, and landscape details. It is a review set, not final issued construction documents. [City project announcement](https://www.cabq.gov/parksandrecreation/news/work-begins-on-geneivas-arroyo-greenway) · [January 2022 public-meeting video](https://www.youtube.com/watch?v=mEd-DiOKheI)
 
+### Harwood Lateral Trail and Dog Park
+
+- [Harwood Lateral Trail and Dog Park](https://www.cabq.gov/parksandrecreation/featured-projects/harwood-lateral-trail-dog-park)
+
+  Compares two designs for a 10-foot-wide trail, fenced dog area, and new trees along the Harwood Lateral ditch between San Lorenzo and Aztec in the Near North Valley. One path is straight, and the other curves to slow bicycles.
+
+  [Concept 1: Straight Path (Archived Image)](https://files.abqinfo.com/public-works/parks-recreation/cabq-harwood-lateral-trail-dog-park-concept-1.jpg) · [Concept 2: Curved Path (Archived Image)](https://files.abqinfo.com/public-works/parks-recreation/cabq-harwood-lateral-trail-dog-park-concept-2.jpg)
+
 ### Tom Bolack Urban Forest Trail Improvements
 
 - [Tom Bolack Urban Forest Trail Improvements](https://www.cabq.gov/council/find-your-councilor/district-7/district-7-projects/park-improvements/tom-bolack-urban-forest-trail-extension)
@@ -81,6 +89,23 @@ Parks and recreation facilities and programs.
   Sets a comprehensive vision for the Zoo, Aquarium, Botanic Garden, and Tingley Beach, covering visitor experience, animals, circulation, parking, utilities, sustainability, operations, capacity, facilities, and phased capital improvements.
 
   [Official City BioPark page](https://www.cabq.gov/artsculture/biopark/about-the-biopark) · [Official City PDF](https://documents.cabq.gov/planning/UDD/BioParkMasterPlan.pdf)
+
+- [BioPark Children’s Fantasy Garden Repair List (2021 Archived PDF)](https://files.abqinfo.com/public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-repair-list-2021.pdf)
+
+  Lists problems found throughout the Botanic Garden’s Children’s Fantasy Garden, including paths that do not meet accessibility rules, broken irrigation, and clogged drains. It compares low-, medium-, and high-cost fixes ahead of a planned $5 million renovation.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/cfg-deficiency-list_2021-12-09-6353-93.pdf/view)
+
+  Related records:
+
+  - [Path Slope Measurements (2021 Archived PDF)](https://files.abqinfo.com/public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-path-slopes-2021.pdf) · [City Record](https://www.cabq.gov/municipaldevelopment/documents/cfg-survey-markup_2021-11-03-6353-93.pdf/view)
+  - [Budget and Designer Questions (2024 Archived PDF)](https://files.abqinfo.com/public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-design-questions-2024.pdf) · [City Record](https://www.cabq.gov/municipaldevelopment/documents/qa-children-fantasy-garden-06-06-2024-6353-93.pdf/view)
+
+- [North Domingo Baca Park Master Development Plan (2005 Archived PDF)](https://files.abqinfo.com/public-works/parks-recreation/cabq-north-domingo-baca-park-master-plan-2005.pdf)
+
+  Sets out the plan for a 32-acre community park in North Albuquerque Acres, with sports fields, a community center, library, and pool. Includes design standards, drainage, phasing, and early cost estimates of $32 million to $40 million or more.
+
+  [Official City Record](https://www.cabq.gov/council/documents/councilor-district-4-documents/ndbp_master_plan.pdf/view)
 
 ## Historical Capital Programming
 
@@ -171,6 +196,12 @@ Parks and recreation facilities and programs.
   Provides the detailed management framework for Tijeras Arroyo Open Space and adjacent lands, addressing natural and cultural resources, recreation, trails, education, restoration, access, partnerships, priorities, and implementation.
 
   [Official City Tijeras Cultural Corridor page](https://www.cabq.gov/parksandrecreation/open-space/lands/tijeras-cultural-corridor) · [Official City PDF](https://www.cabq.gov/parksandrecreation/documents/r-82-resource-mgmt-plan-for-tijeras-arroyo-final.pdf)
+
+- [Tijeras Arroyo Bio-Zone Planning Commission Record (2014 Archived PDF)](https://files.abqinfo.com/public-works/parks-recreation/cabq-tijeras-arroyo-bio-zone-planning-commission-record-2014.pdf)
+
+  Contains the staff report, decision, and minutes behind the Environmental Planning Commission’s 9–0 vote to recommend the Tijeras Arroyo plan above. Covers land ownership, wildlife, agency comments, and how the plan fits with other City policies.
+
+  [Official City Record](https://www.cabq.gov/council/documents/councilor-district-9-documents/R82EPCRecord.pdf/view)
 
 - [Tijeras Bio-Zone Education Center Proposed Site Plan Presentation (2024; Updated 2025)](https://files.abqinfo.com/public-works/parks-recreation/cabq-tijeras-bio-zone-education-center-site-plan-2024-2025.pdf)
 

@@ -52,6 +52,28 @@ Selected major development activity and the plans and datasets needed to underst
 
   [Official City PDF](https://www.cabq.gov/council/documents/1uli_final_report.abq_rail_yards_advisory_services_panel.pdf)
 
+- [Rail Yards Developer Selection and Advisory Board Minutes (2009–2012 Archived PDFs)](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-developer-selection-minutes-2010-12-14.pdf)
+
+  Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.
+
+  [Official City Record](https://www.cabq.gov/council/documents/rail-yard/12-14-10%20RYAB%20Selection%20Committee%20Minutes.pdf/view)
+
+  Other meetings:
+
+  - [November 9, 2009: Early Goals for the Site](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2009-11-09.pdf) · [City Record](https://www.cabq.gov/council/documents/rail-yard/11-9-09%20RYAB%20Minutes.pdf/view)
+  - [December 14, 2009: Housing Needs and Market Data](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2009-12-14.pdf) · [City Record](https://www.cabq.gov/council/documents/rail-yard/12-14-09%20RYAB%20Minutes.pdf/view)
+  - [January 11, 2010: How Much Housing to Require](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-notes-2010-01-11.pdf) · [City Record](https://www.cabq.gov/council/documents/rail-yard/1-11-10_RYAB_Facilitated%20Meeting%20Notes.pdf/view)
+  - [October 19, 2010: Two of Three Teams Chosen for Interviews](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-developer-selection-minutes-2010-10-19.pdf) · [City Record](https://www.cabq.gov/council/documents/rail-yard/10-19-10%20RYAB%20Selection%20Committee%20Minutes.pdf/view)
+  - [November 14, 2011: Samitaur’s $3 Million Planning Request](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2011-11-14.pdf) · [City Record](https://www.cabq.gov/council/documents/rail-yard/11-14-11%20RYAB%20Minutes.pdf/view)
+  - [March 14, 2012: Revised Agreement and On-Site Housing](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2012-03-14.pdf) · [City Record](https://www.cabq.gov/council/documents/rail-yard/3-14-12%20RYAB%20Minutes.pdf/view)
+  - [October 8, 2012: Master Plan Progress and Temporary Uses](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2012-10-08.pdf) · [City Record](https://www.cabq.gov/council/documents/rail-yard/10-8-12%20RYAB%20Minutes.pdf/view)
+
+- [Rail Yards Master Plan Questions and Answers (December 2012 Archived PDF)](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-master-plan-questions-answers-2012.pdf)
+
+  Answers common questions from the 2012 planning process for the Rail Yards, including who would develop the site, how phasing and approvals would work, and why the plan was needed. It reflects early concepts, before the 2014 plan was adopted.
+
+  [Official City Record](https://www.cabq.gov/council/documents/rail-yard/FAQs_Rail%20Yards%20Master%20Plan_Dec%202012.pdf/view)
+
 - [Rail Yards Blacksmith Shop Feasibility Study (2012 Archived PDF)](https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-blacksmith-shop-feasibility-study-2012.pdf)
 
   Evaluates adaptive reuse of the historic Rail Yards Blacksmith Shop, documenting building history and condition, code requirements, rehabilitation constraints, programming, public-event concepts, accessibility, preservation standards, cost considerations, and conceptual drawings.

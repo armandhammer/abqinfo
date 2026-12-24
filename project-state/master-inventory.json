@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:50:17.100866Z",
+  "generated_at": "2026-12-24T19:57:25.248978Z",
   "allowed_statuses": [
     "pending review",
     "approved for addition",
@@ -24,10 +24,10 @@
     "downloaded": 0,
     "parsed": 0,
     "description drafted": 0,
-    "placement assigned": 143,
-    "implemented": 474,
+    "placement assigned": 111,
+    "implemented": 492,
     "validated": 1469,
-    "excluded": 2928,
+    "excluded": 2942,
     "duplicate": 1604,
     "superseded": 299,
     "blocked": 0,
@@ -30316,15 +30316,15 @@
     },
     {
       "id": "src-0c3d3f1258a3ead5",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://storymaps.arcgis.com/stories/2c46bc459dd0427cbe60afc090999981",
       "direct_file_url": "https://storymaps.arcgis.com/stories/2c46bc459dd0427cbe60afc090999981",
       "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-geneivas-arroyo-greenway-phase-1-construction-documents-2026.pdf",
       "r2_key": "public-works/parks-recreation/cabq-geneivas-arroyo-greenway-phase-1-construction-documents-2026.pdf",
       "r2_etag": "663c515393ddf3a6fe41f8c992f7f866-2",
       "r2_last_modified": "2026-09-08T18:08:06-06:00",
-      "agency": "City of Albuquerque (contributed construction set)",
-      "title": "Geneiva's Arroyo Greenway Phase 1 Construction Documents",
+      "agency": "City of Albuquerque",
+      "title": "Geneiva's Arroyo Greenway Phase 1 Construction Documents (2026 Contributed Archived PDF)",
       "date": "2026-04-03",
       "file_type": "PDF",
       "size_bytes": 16146213,
@@ -30343,20 +30343,29 @@
       "cited_successors": [],
       "provenance_status": "user-supplied City construction set; project context verified through the City's announcement and StoryMap",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": "Preserves the user-supplied 22-sheet City Parks and Recreation Phase 1 construction set for Geneiva's Arroyo Greenway, covering demolition, grading, drainage, fencing, electrical work, and the paved multiuse trail.",
-      "description_word_count": 28,
+      "description": "Preserves a user-supplied 22-sheet City Parks and Recreation Phase 1 construction set covering demolition, grading, drainage, fencing, electrical work, and the paved multiuse trail.",
+      "description_word_count": 24,
       "processing_notes": [
         "Contributed file preserved without modification; no direct City-hosted file URL is currently recorded.",
         "Original source file uploaded without modification; R2 object verified by HEAD."
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "passed: public R2 download is byte-identical to the reviewed local source; authoritative provenance is evaluated separately",
       "exclusion_reason": null,
       "local_path": "research/staging/document-review/260402 GENEIVA'S ARROYO PH1 100_CD.pdf",
       "discovered_at": "2026-09-09T00:06:48.4566125Z",
-      "updated_at": "2026-09-09T00:12:53.3120622Z"
+      "updated_at": "2026-12-24T19:57:25.248978Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Already on the site. The archive list had not been updated.",
+        "about_albuquerque": "Construction of a new Albuquerque greenway trail",
+        "useful_because": "Shows in detail what is being built"
+      }
     },
     {
       "id": "src-0c3f301bdc30c6c7",
@@ -50677,7 +50686,7 @@
     },
     {
       "id": "src-1b34668e04121332",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-8-documents/Academy%20Hills%20Park%20Plan.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-1b34668e-academy-hills-park-improvements-detailed-plan-scope-funding-and-schedule.pdf",
@@ -50721,10 +50730,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Single drawing of an older neighborhood park project, with little explanation.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-1b34668e04121332.pdf",
       "discovered_at": "2026-08-04T15:02:42.8031429Z",
-      "updated_at": "2026-09-26T21:13:29.939809Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.980532Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -50733,6 +50742,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The dense one-sheet plan records exact facilities, local funding, improvement locations and project schedule, providing useful City infrastructure evidence despite no text layer. The dense one-sheet plan records exact facilities, local funding, improvement locations and project schedule, providing useful City infrastructure evidence despite no text layer."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Single drawing of an older neighborhood park project, with little explanation."
       }
     },
     {
@@ -51738,7 +51752,7 @@
     },
     {
       "id": "src-1c09de804a8080ee",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/4-12-10%20RYAB%20Facilitated%20Meeting%20Notes.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-1c09de80-rail-yards-advisory-board-facilitated-meeting-notes-april-12-2010.pdf",
@@ -51782,10 +51796,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Edits to bid wording and purchasing steps. The final choice of developer is covered by other minutes on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-1c09de804a8080ee.pdf",
       "discovered_at": "2026-08-04T15:02:43.1319117Z",
-      "updated_at": "2026-09-26T20:08:32.872867Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.729335Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -51794,6 +51808,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The board works line by line through a draft solicitation document, with members debating how much neighborhood history to include, how the Urban Land Institute report should be referenced, and which state incentives to list. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Edits to bid wording and purchasing steps. The final choice of developer is covered by other minutes on the site."
       }
     },
     {
@@ -53724,7 +53743,7 @@
     },
     {
       "id": "src-1d8383220acdfcbd",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-9-documents/MHLLMP814.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-1d838322-mile-high-little-league-schematic-master-plan-june-2014.pdf",
@@ -53768,10 +53787,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Single drawing of an older neighborhood park project, with little explanation.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-1d8383220acdfcbd.pdf",
       "discovered_at": "2026-08-04T15:02:42.8185873Z",
-      "updated_at": "2026-09-26T19:17:50.8747208Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.822481Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -53780,6 +53799,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The City Parks and Recreation schematic master plan for the Mile High Little League site off Juan Tabo Boulevard keys sixteen proposed works, including reoriented fields, relocated batting cages, shade structures over bleachers, parking, and a drainage swale. Dense local facility plans, an enacted municipal service-eligibility instrument or complete EPC policy findings provide substantive evidence of City facilities and decisions; recommended EPC findings are not mislabeled final Council adoption."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Single drawing of an older neighborhood park project, with little explanation."
       }
     },
     {
@@ -57458,16 +57482,16 @@
     },
     {
       "id": "src-1ff81de0bfe295ef",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/10-8-12%20RYAB%20Minutes.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-1ff81de0-rail-yards-advisory-board-minutes-october-8-2012.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-1ff81de0-rail-yards-advisory-board-minutes-october-8-2012.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2012-10-08.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2012-10-08.pdf",
       "r2_etag": "c6eaeb25e1bc1b9444ebeaf61dd00693",
       "r2_last_modified": "2026-09-26T14:08:49.945-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Advisory Board Minutes, October 8, 2012",
-      "date": null,
+      "title": "Rail Yards Advisory Board, October 8, 2012: Master plan progress and temporary uses (Archived PDF)",
+      "date": "2012-10-08",
       "file_type": "PDF",
       "size_bytes": 108400,
       "checksum_sha256": "115cc64e9d2460acc48c95f96934d2dbf91472e9d085c596003d1bf2d1c5e511",
@@ -57490,22 +57514,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-1ff81de0-rail-yards-advisory-board-minutes-october-8-2012.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-1ff81de0bfe295ef.pdf",
       "discovered_at": "2026-08-04T15:02:43.1210461Z",
-      "updated_at": "2026-09-26T20:08:50.768170Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.733422Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -57514,6 +57541,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Staff report on the Rail Yards master planning process, which opened with three public meetings attended by more than two hundred people and continued through small-group sessions with a dozen key stakeholders before Samitaur's first draft plan. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Planning meetings for the Albuquerque Rail Yards",
+        "useful_because": "Explains the goals and disputes that shaped the project"
       }
     },
     {
@@ -60346,16 +60380,16 @@
     },
     {
       "id": "src-2235f2459a6f25f5",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/11-9-09%20RYAB%20Minutes.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-2235f245-rail-yards-advisory-board-minutes-november-9-2009.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-2235f245-rail-yards-advisory-board-minutes-november-9-2009.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2009-11-09.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2009-11-09.pdf",
       "r2_etag": "0212c10a6e3983f91b906260bc2a5a22",
       "r2_last_modified": "2026-09-26T14:09:07.955-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Advisory Board Minutes, November 9, 2009",
-      "date": null,
+      "title": "Rail Yards Advisory Board, November 9, 2009: Early goals for the site (Archived PDF)",
+      "date": "2009-11-09",
       "file_type": "PDF",
       "size_bytes": 110667,
       "checksum_sha256": "67d528521f56f0a343578a55e5795fa66a995062c088cf37fb159a49a15a1fac",
@@ -60378,22 +60412,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-2235f245-rail-yards-advisory-board-minutes-november-9-2009.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-2235f2459a6f25f5.pdf",
       "discovered_at": "2026-08-04T15:02:43.1270705Z",
-      "updated_at": "2026-09-26T20:09:08.621111Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.735204Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -60402,6 +60439,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The board works on designing a vision for the Albuquerque Rail Yards and sets its own agenda through mid-2010, shaping the sequence of work that led to the master developer request for proposals. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Planning meetings for the Albuquerque Rail Yards",
+        "useful_because": "Explains the goals and disputes that shaped the project"
       }
     },
     {
@@ -69811,16 +69855,16 @@
     },
     {
       "id": "src-280c30eafa8548d7",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/10-19-10%20RYAB%20Selection%20Committee%20Minutes.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-280c30ea-rail-yards-advisory-board-rfp-selection-committee-minutes-october-19-2010.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-280c30ea-rail-yards-advisory-board-rfp-selection-committee-minutes-october-19-2010.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-developer-selection-minutes-2010-10-19.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-developer-selection-minutes-2010-10-19.pdf",
       "r2_etag": "c55f5ff965d7643f2fb0a1a979bdc98f",
       "r2_last_modified": "2026-09-26T14:09:25.109-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Advisory Board RFP Selection Committee Minutes, October 19, 2010",
-      "date": null,
+      "title": "Rail Yards Advisory Board, October 19, 2010: Two of three teams chosen for interviews (Archived PDF)",
+      "date": "2010-10-19",
       "file_type": "PDF",
       "size_bytes": 64891,
       "checksum_sha256": "d6c22f5b05d6f4a8a43d508a793f73ac17455c11ddf8fb6072317009d16f1457",
@@ -69843,22 +69887,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-280c30ea-rail-yards-advisory-board-rfp-selection-committee-minutes-october-19-2010.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-280c30eafa8548d7.pdf",
       "discovered_at": "2026-08-04T15:02:43.1210461Z",
-      "updated_at": "2026-09-26T20:09:26.112995Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.736472Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -69867,6 +69914,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The committee shortlists the Rail Yards master developer field, voting unanimously to interview the Samitaur and City View/Paradigm teams and voting nine to one to reject the Albuquerque Station Consortium proposal as non-responsive to the request for proposals. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Planning meetings for the Albuquerque Rail Yards",
+        "useful_because": "Explains the goals and disputes that shaped the project"
       }
     },
     {
@@ -70950,7 +71004,7 @@
     },
     {
       "id": "src-28d44d49f4e5bb96",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/9-15-09%20RYAB%20Minutes.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-28d44d49-rail-yards-advisory-board-minutes-september-15-2009.pdf",
@@ -70994,10 +71048,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Mostly a presentation about the Santa Fe rail yard, not Albuquerque.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-28d44d49f4e5bb96.pdf",
       "discovered_at": "2026-08-04T15:02:43.1346457Z",
-      "updated_at": "2026-09-26T20:17:41.683231Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.737566Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -71006,6 +71060,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The board takes an update from Rail Yards Coordinator Lawrence Kline and a presentation from Leba Freed, president of the WHEELS Museum, on the museum's role and interests at the Albuquerque Rail Yards site. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Mostly a presentation about the Santa Fe rail yard, not Albuquerque."
       }
     },
     {
@@ -74288,15 +74347,15 @@
     },
     {
       "id": "src-2b48e417331d33b3",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.youtube.com/watch?v=mEd-DiOKheI",
       "direct_file_url": "https://www.youtube.com/watch?v=mEd-DiOKheI",
       "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-geneivas-arroyo-greenway-phase-2-99-percent-review-2026.pdf",
       "r2_key": "public-works/parks-recreation/cabq-geneivas-arroyo-greenway-phase-2-99-percent-review-2026.pdf",
       "r2_etag": "dc326b83e0e48d54e9a5764a12813f57-2",
       "r2_last_modified": "2026-09-08T18:08:18-06:00",
-      "agency": "City of Albuquerque (contributed review set)",
-      "title": "Geneiva's Arroyo Greenway Phase 2 Construction Documents (99% Review)",
+      "agency": "City of Albuquerque",
+      "title": "Geneiva's Arroyo Greenway Phase 2 Construction Documents (99% Review; 2026 Contributed Archived PDF)",
       "date": "2026-06-17",
       "file_type": "PDF",
       "size_bytes": 14655645,
@@ -74315,20 +74374,29 @@
       "cited_successors": [],
       "provenance_status": "user-supplied City review set; project context verified through the City's announcement and public-meeting video",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": "Preserves the user-supplied 13-sheet 99%-for-review Phase 2 set for Geneiva's Arroyo Greenway, documenting proposed irrigation, planting, native seed, trees, shrubs, mulch, and landscape details; it is not a final issued set.",
-      "description_word_count": 31,
+      "description": "Preserves a user-supplied 13-sheet 99%-for-review Phase 2 set for irrigation, planting, native seed, trees, shrubs, mulch, and landscape details. It is a review set, not final documents.",
+      "description_word_count": 27,
       "processing_notes": [
         "Contributed review file preserved without modification and explicitly labeled as a 99%-for-review document; no direct City-hosted file URL is currently recorded.",
         "Original source file uploaded without modification; R2 object verified by HEAD."
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "passed: public R2 download is byte-identical to the reviewed local source; authoritative provenance is evaluated separately",
       "exclusion_reason": null,
       "local_path": "research/staging/document-review/260616 GENEIVA'S ARROYO PH2 99% FOR REVIEW.pdf",
       "discovered_at": "2026-09-09T00:06:51.1321643Z",
-      "updated_at": "2026-09-09T00:13:03.8226181Z"
+      "updated_at": "2026-12-24T19:57:25.248978Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Already on the site. The archive list had not been updated.",
+        "about_albuquerque": "Construction of a new Albuquerque greenway trail",
+        "useful_because": "Shows in detail what is being built"
+      }
     },
     {
       "id": "src-2b6496d87630ce61",
@@ -81310,7 +81378,7 @@
     },
     {
       "id": "src-30a65e69acc80582",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/5-4-11%20RYAB%20Agenda.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-30a65e69-rail-yards-advisory-board-agenda-may-4-2011-approved-minutes-not-located.pdf",
@@ -81354,10 +81422,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "One-page meeting agenda with no decisions.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-30a65e69acc80582.pdf",
       "discovered_at": "2026-08-04T15:02:43.1336163Z",
-      "updated_at": "2026-09-26T20:17:56.840727Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.738671Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -81366,6 +81434,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The board's published agenda sets out discussion of the draft predevelopment agreement, a WHEELS Museum presentation on its Blacksmith Shop proposal, and next steps covering continued agreement negotiations and City legal review. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label. Recorded exhaustive official-source minutes review retained in the prior family artifact; retain exact agenda label and meeting date, never substitute it for minutes."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "One-page meeting agenda with no decisions."
       }
     },
     {
@@ -83514,7 +83587,7 @@
     },
     {
       "id": "src-31f04c0a05ce9464",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/7-23-09%20RYAB%20Minutes.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-31f04c0a-rail-yards-advisory-board-minutes-july-23-2009.pdf",
@@ -83558,10 +83631,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Mostly a presentation about the Santa Fe rail yard, not Albuquerque.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-31f04c0a05ce9464.pdf",
       "discovered_at": "2026-08-04T15:02:43.1346457Z",
-      "updated_at": "2026-09-26T20:18:12.534820Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.739788Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -83570,6 +83643,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The board's first recorded meeting takes a presentation on the Santa Fe Railyard redevelopment from Richard Czoski, then reviews tax increment development districts, public improvement districts, and New Market Tax Credits as financing tools for the Albuquerque Rail Yards site. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Mostly a presentation about the Santa Fe rail yard, not Albuquerque."
       }
     },
     {
@@ -101237,16 +101315,16 @@
     },
     {
       "id": "src-3f3ee8935635a62f",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/municipaldevelopment/documents/cfg-deficiency-list_2021-12-09-6353-93.pdf/view",
       "direct_file_url": "https://www.cabq.gov/municipaldevelopment/documents/cfg-deficiency-list_2021-12-09-6353-93.pdf",
-      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-3f3ee8935635a62f-children-s-fantasy-garden-deficiency-list-december-9-2021.pdf",
-      "r2_key": "public-works/parks-recreation/cabq-3f3ee8935635a62f-children-s-fantasy-garden-deficiency-list-december-9-2021.pdf",
+      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-repair-list-2021.pdf",
+      "r2_key": "public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-repair-list-2021.pdf",
       "r2_etag": "943493a396d2eee325b36fef5414c084",
       "r2_last_modified": "2026-09-26T14:51:33.677-06:00",
       "agency": "City of Albuquerque",
-      "title": "Children's Fantasy Garden Deficiency List, December 9, 2021",
-      "date": null,
+      "title": "BioPark Children’s Fantasy Garden Repair List (2021 Archived PDF)",
+      "date": "2021-12-09",
       "file_type": "PDF",
       "size_bytes": 456174,
       "checksum_sha256": "652113794ca490cf2b1a80875ccb6bbe4b83579003f683b883c8b911e9b1f7e7",
@@ -101267,24 +101345,27 @@
       "cited_successors": [],
       "provenance_status": "official City Plone document-library listing and direct item URL recorded",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Lists problems found throughout the Botanic Garden’s Children’s Fantasy Garden, including paths that do not meet accessibility rules, broken irrigation, and clogged drains. It compares low-, medium-, and high-cost fixes ahead of a planned $5 million renovation.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/municipaldevelopment/documents.",
         "Exact metadata and relevance remain pending source review.",
         "Enumerated without a relevance-name filter from the Municipal Development document library.",
         "Exact authoritative-source size: 456174 bytes.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-116-13-2026-09-26.json. Background only; no content or publication changes.",
-        "Background campaign ordinary-review-large-2026-09-26-third: unchanged original exact-public-byte verified; background archival only. project-state/campaigns/ordinary-review-large-2026-09-26-third/approved-ordinary-second-large-campaign-family-116-13-2026-09-26.json"
+        "Background campaign ordinary-review-large-2026-09-26-third: unchanged original exact-public-byte verified; background archival only. project-state/campaigns/ordinary-review-large-2026-09-26-third/approved-ordinary-second-large-campaign-family-116-13-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/public-works/parks-recreation/cabq-3f3ee8935635a62f-children-s-fantasy-garden-deficiency-list-december-9-2021.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-3f3ee8935635a62f.pdf",
       "discovered_at": "2026-08-14T20:11:37.9173513Z",
-      "updated_at": "2026-09-26T20:51:33.856198Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:35:59.518896Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -101293,6 +101374,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Children's Fantasy Garden Deficiency List, December 9, 2021: Fantasy Garden renovation evidence identifies specific accessibility/condition deficiencies, remediation options, project scope and budget at the Albuquerque BioPark. Preserve dated design/procurement context rather than presenting proposals as built works."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Condition of a garden at the ABQ BioPark",
+        "useful_because": "Explains why the garden needs work and the budget"
       }
     },
     {
@@ -141801,7 +141889,7 @@
     },
     {
       "id": "src-5cdf0511f8cc1c98",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-9-documents/FourHillsVillageParkPlan.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-5cdf0511-four-hills-village-park-design-plan-july-25-2013.pdf",
@@ -141845,10 +141933,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Single drawing of an older neighborhood park project, with little explanation.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-5cdf0511f8cc1c98.pdf",
       "discovered_at": "2026-08-04T15:02:42.8095463Z",
-      "updated_at": "2026-09-26T19:18:10.2676080Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.824320Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -141857,6 +141945,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The City park design plan for Four Hills Village Park keys the proposed layout, marking play areas, a half basketball court, walking paths, a bridge, exercise stations, shade structures, fencing, and pedestrian and vehicular entries. Dense local facility plans, an enacted municipal service-eligibility instrument or complete EPC policy findings provide substantive evidence of City facilities and decisions; recommended EPC findings are not mislabeled final Council adoption."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Single drawing of an older neighborhood park project, with little explanation."
       }
     },
     {
@@ -148252,16 +148345,16 @@
     },
     {
       "id": "src-60a000a59cfbbaaf",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-4-documents/ndbp_master_plan.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-60a000a5-north-domingo-baca-park-master-development-plan-february-3-2005.pdf",
-      "r2_key": "public-works/parks-recreation/cabq-60a000a5-north-domingo-baca-park-master-development-plan-february-3-2005.pdf",
+      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-north-domingo-baca-park-master-plan-2005.pdf",
+      "r2_key": "public-works/parks-recreation/cabq-north-domingo-baca-park-master-plan-2005.pdf",
       "r2_etag": "55200dd189a831469bbbef9cd26497fd",
       "r2_last_modified": "2026-09-26T14:56:02.537-06:00",
       "agency": "City of Albuquerque",
-      "title": "North Domingo Baca Park Master Development Plan, February 3, 2005",
-      "date": null,
+      "title": "North Domingo Baca Park Master Development Plan (2005 Archived PDF)",
+      "date": "2005-02-03",
       "file_type": "PDF",
       "size_bytes": 2991248,
       "checksum_sha256": "5d96a9733d0160b944e3cc02a89cb97bd4cb2ea4ad6486468528e8dcccda15b9",
@@ -148284,22 +148377,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Sets out the plan for a 32-acre community park in North Albuquerque Acres, with sports fields, a community center, library, and pool. Includes design standards, drainage, phasing, and early cost estimates of $32 million to $40 million or more.",
+      "description_word_count": 39,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-126-2026-09-26.json. Background only; no content or publication changes.",
-        "Background campaign ordinary-review-large-2026-09-26-third: unchanged original exact-public-byte verified; background archival only. project-state/campaigns/ordinary-review-large-2026-09-26-third/approved-ordinary-second-large-campaign-family-126-2026-09-26.json"
+        "Background campaign ordinary-review-large-2026-09-26-third: unchanged original exact-public-byte verified; background archival only. project-state/campaigns/ordinary-review-large-2026-09-26-third/approved-ordinary-second-large-campaign-family-126-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/public-works/parks-recreation/cabq-60a000a5-north-domingo-baca-park-master-development-plan-february-3-2005.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-60a000a59cfbbaaf.pdf",
       "discovered_at": "2026-08-04T15:02:42.7280625Z",
-      "updated_at": "2026-09-26T20:56:02.873340Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.863354Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -148308,6 +148404,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The complete dated master development plan contains site constraints, proposed facilities, engineering and implementation guidance for a specific Albuquerque public park. The complete dated master development plan contains site constraints, proposed facilities, engineering and implementation guidance for a specific Albuquerque public park."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "A large City park in northeast Albuquerque",
+        "useful_because": "Shows what was planned, the phases, and expected costs"
       }
     },
     {
@@ -150699,7 +150802,7 @@
     },
     {
       "id": "src-6228d26224c6e19f",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-2-documents/HighlandParkRenderedPlan.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/roadway-projects/studies/cabq-6228d262-highland-park-renovation-record-drawing-city-project-644294-sheet-lp101.pdf",
@@ -150741,10 +150844,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Single drawing of an older neighborhood park project, with little explanation.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-6228d26224c6e19f.pdf",
       "discovered_at": "2026-08-04T14:16:02.4864097Z",
-      "updated_at": "2026-09-26T20:54:09.685856Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.800066Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -150753,6 +150856,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The City landscape architecture record drawing for the Highland Park renovation keys eight numbered interventions across the park block, covering an accessible pedestrian walk, accessible parking, landscape buffers, play areas, and turf replacing removed parking. Measured local traffic conditions, mapped land-use geography, specific roadway recommendations or a dimensioned City park record drawing provide independent local planning/infrastructure evidence."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Single drawing of an older neighborhood park project, with little explanation."
       }
     },
     {
@@ -151241,16 +151349,16 @@
     },
     {
       "id": "src-629bcb5615c018f0",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/1-11-10_RYAB_Facilitated%20Meeting%20Notes.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-629bcb56-rail-yards-advisory-board-facilitated-meeting-notes-january-11-2010.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-629bcb56-rail-yards-advisory-board-facilitated-meeting-notes-january-11-2010.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-notes-2010-01-11.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-advisory-board-notes-2010-01-11.pdf",
       "r2_etag": "7d3b8d7e6027662ab575229cba23a095",
       "r2_last_modified": "2026-09-26T14:18:27.357-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Advisory Board Facilitated Meeting Notes, January 11, 2010",
-      "date": null,
+      "title": "Rail Yards Advisory Board, January 11, 2010: How much housing to require (Archived PDF)",
+      "date": "2010-01-11",
       "file_type": "PDF",
       "size_bytes": 103161,
       "checksum_sha256": "cd7efab1cf57e837e203d88d29149dc7264c6501038729345e48e91c8c61229d",
@@ -151273,22 +151381,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-629bcb56-rail-yards-advisory-board-facilitated-meeting-notes-january-11-2010.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-629bcb5615c018f0.pdf",
       "discovered_at": "2026-08-04T15:02:43.1229859Z",
-      "updated_at": "2026-09-26T20:18:27.515421Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.741027Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -151297,6 +151408,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The facilitator reframes the board's charge, which is at minimum to develop a request for qualifications for a master developer of the Rail Yards, and the board works through the competing demands built into the authorizing legislation. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Planning meetings for the Albuquerque Rail Yards",
+        "useful_because": "Explains the goals and disputes that shaped the project"
       }
     },
     {
@@ -186431,7 +186549,7 @@
     },
     {
       "id": "src-7bf7341bebf83fe6",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-9-documents/R31Enacted.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-7bf7341b-enacted-resolution-r-2014-012-amending-resolution-r-13-189-on-albuquerque-adoption-appreciat.pdf",
@@ -186475,10 +186593,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Resolution about free passes for adoptive and foster families. It has little to do with parks planning.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-7bf7341bebf83fe6.pdf",
       "discovered_at": "2026-08-04T15:02:42.8241035Z",
-      "updated_at": "2026-09-26T19:18:27.4207538Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.825915Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -186487,6 +186605,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The enacted City resolution widens an earlier one so that annual Zoo, Biopark and Explora passes go to families of all children adopted or placed in foster care in Bernalillo County, removing the sixty-day claim window and the CYFD-only limit. Dense local facility plans, an enacted municipal service-eligibility instrument or complete EPC policy findings provide substantive evidence of City facilities and decisions; recommended EPC findings are not mislabeled final Council adoption."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Resolution about free passes for adoptive and foster families. It has little to do with parks planning."
       }
     },
     {
@@ -190058,16 +190181,16 @@
     },
     {
       "id": "src-7e42cac096e8fc1f",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/11-14-11%20RYAB%20Minutes.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-7e42cac0-rail-yards-advisory-board-minutes-november-14-2011.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-7e42cac0-rail-yards-advisory-board-minutes-november-14-2011.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2011-11-14.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2011-11-14.pdf",
       "r2_etag": "c3e49c1684632683634cce5f0c40c124",
       "r2_last_modified": "2026-09-26T14:18:42.623-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Advisory Board Minutes, November 14, 2011",
-      "date": null,
+      "title": "Rail Yards Advisory Board, November 14, 2011: Samitaur’s $3 million planning request (Archived PDF)",
+      "date": "2011-11-14",
       "file_type": "PDF",
       "size_bytes": 86116,
       "checksum_sha256": "d5b4ad384d1f1bec566814d9a0b887fb3d7fd517f362a0b685039bfbb2967ee4",
@@ -190090,22 +190213,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-7e42cac0-rail-yards-advisory-board-minutes-november-14-2011.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-7e42cac096e8fc1f.pdf",
       "discovered_at": "2026-08-04T15:02:43.1245566Z",
-      "updated_at": "2026-09-26T20:18:42.594714Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.742437Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -190114,6 +190240,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. City staff report that master development agreement negotiations with Samitaur Constructs have stalled over a requested three million dollar loan to fund master planning and over how fair value of parcels would be defined, and ask the board for direction. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Planning meetings for the Albuquerque Rail Yards",
+        "useful_because": "Explains the goals and disputes that shaped the project"
       }
     },
     {
@@ -203638,16 +203771,16 @@
     },
     {
       "id": "src-87bcd16c28c3bf01",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/12-14-10%20RYAB%20Selection%20Committee%20Minutes.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-87bcd16c-rail-yards-advisory-board-rfp-selection-committee-minutes-december-14-2010.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-87bcd16c-rail-yards-advisory-board-rfp-selection-committee-minutes-december-14-2010.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-developer-selection-minutes-2010-12-14.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-developer-selection-minutes-2010-12-14.pdf",
       "r2_etag": "19201e49a8cdc1efb2ab0b0936ab4577",
       "r2_last_modified": "2026-09-26T14:18:57.634-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Advisory Board RFP Selection Committee Minutes, December 14, 2010",
-      "date": null,
+      "title": "Rail Yards Developer Selection and Advisory Board Minutes (2009–2012 Archived PDFs)",
+      "date": "2010-12-14",
       "file_type": "PDF",
       "size_bytes": 80362,
       "checksum_sha256": "79cc78ac0e40d52f140fcdae188ed46d76366f61a7345c0fae2b52ed0f297719",
@@ -203670,22 +203803,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-87bcd16c-rail-yards-advisory-board-rfp-selection-committee-minutes-december-14-2010.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-87bcd16c28c3bf01.pdf",
       "discovered_at": "2026-08-04T15:02:43.1290757Z",
-      "updated_at": "2026-09-26T20:18:57.597663Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.743778Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -203694,6 +203830,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. At the selection committee's final meeting the members score the two remaining Rail Yards master developer proposals and debate each team's financing capacity, with Samitaur's banking relationships and ability to carry upfront costs weighed against uncertainty over City View's funding. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Choosing the developer of the Albuquerque Rail Yards",
+        "useful_because": "Shows why the City picked this developer over the others"
       }
     },
     {
@@ -217231,7 +217374,7 @@
     },
     {
       "id": "src-912c7bc4e5bd5a67",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/3-8-10_RYAB_Facilitated%20Meeting%20Notes.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-912c7bc4-rail-yards-advisory-board-facilitated-meeting-notes-march-8-2010.pdf",
@@ -217275,10 +217418,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Edits to bid wording and purchasing steps. The final choice of developer is covered by other minutes on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-912c7bc4e5bd5a67.pdf",
       "discovered_at": "2026-08-04T15:02:43.1300749Z",
-      "updated_at": "2026-09-26T20:19:12.526578Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.745365Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -217287,6 +217430,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. With the City purchasing officer and purchasing attorney present, the board works through what a master developer solicitation should ask for and what minimum commitments proposers should be required to return. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Edits to bid wording and purchasing steps. The final choice of developer is covered by other minutes on the site."
       }
     },
     {
@@ -233433,16 +233581,16 @@
     },
     {
       "id": "src-9df858c530430f8e",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/municipaldevelopment/documents/qa-children-fantasy-garden-06-06-2024-6353-93.pdf/view",
       "direct_file_url": "https://www.cabq.gov/municipaldevelopment/documents/qa-children-fantasy-garden-06-06-2024-6353-93.pdf",
-      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-9df858c530430f8e-questions-and-answers-abq-biopark-children-s-fantasy-garden-renovation.pdf",
-      "r2_key": "public-works/parks-recreation/cabq-9df858c530430f8e-questions-and-answers-abq-biopark-children-s-fantasy-garden-renovation.pdf",
+      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-design-questions-2024.pdf",
+      "r2_key": "public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-design-questions-2024.pdf",
       "r2_etag": "987a75e58bc1477e5dcf97c7655606cc",
       "r2_last_modified": "2026-09-26T14:51:52.427-06:00",
       "agency": "City of Albuquerque",
-      "title": "Questions and Answers: ABQ BioPark Children's Fantasy Garden Renovation",
-      "date": null,
+      "title": "BioPark Children’s Fantasy Garden Budget and Designer Questions (2024 Archived PDF)",
+      "date": "2024-06-17",
       "file_type": "PDF",
       "size_bytes": 84469,
       "checksum_sha256": "4eadead86e7d94a45b63d9e7ed14f33e3ca02d1c9b1d67eea97c57a621037d02",
@@ -233463,24 +233611,27 @@
       "cited_successors": [],
       "provenance_status": "official City Plone document-library listing and direct item URL recorded",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Lists problems found throughout the Botanic Garden’s Children’s Fantasy Garden, including paths that do not meet accessibility rules, broken irrigation, and clogged drains. It compares low-, medium-, and high-cost fixes ahead of a planned $5 million renovation.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/municipaldevelopment/documents.",
         "Exact metadata and relevance remain pending source review.",
         "Enumerated without a relevance-name filter from the Municipal Development document library.",
         "Exact authoritative-source size: 84469 bytes.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-116-13-2026-09-26.json. Background only; no content or publication changes.",
-        "Background campaign ordinary-review-large-2026-09-26-third: unchanged original exact-public-byte verified; background archival only. project-state/campaigns/ordinary-review-large-2026-09-26-third/approved-ordinary-second-large-campaign-family-116-13-2026-09-26.json"
+        "Background campaign ordinary-review-large-2026-09-26-third: unchanged original exact-public-byte verified; background archival only. project-state/campaigns/ordinary-review-large-2026-09-26-third/approved-ordinary-second-large-campaign-family-116-13-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/public-works/parks-recreation/cabq-9df858c530430f8e-questions-and-answers-abq-biopark-children-s-fantasy-garden-renovation.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-9df858c530430f8e.pdf",
       "discovered_at": "2026-08-14T20:11:40.0265086Z",
-      "updated_at": "2026-09-26T20:51:52.488775Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:35:59.520152Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -233489,6 +233640,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Questions and Answers: ABQ BioPark Children's Fantasy Garden Renovation: Fantasy Garden renovation evidence identifies specific accessibility/condition deficiencies, remediation options, project scope and budget at the Albuquerque BioPark. Preserve dated design/procurement context rather than presenting proposals as built works."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Condition of a garden at the ABQ BioPark",
+        "useful_because": "Explains why the garden needs work and the budget"
       }
     },
     {
@@ -233949,16 +234107,16 @@
     },
     {
       "id": "src-9e487819a23af012",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/12-14-09%20RYAB%20Minutes.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-9e487819-rail-yards-advisory-board-minutes-december-14-2009.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-9e487819-rail-yards-advisory-board-minutes-december-14-2009.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2009-12-14.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2009-12-14.pdf",
       "r2_etag": "4311b8965b0f60e4fe7d75bc72b84ca5",
       "r2_last_modified": "2026-09-26T14:19:27.247-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Advisory Board Minutes, December 14, 2009",
-      "date": null,
+      "title": "Rail Yards Advisory Board, December 14, 2009: Housing needs and market data (Archived PDF)",
+      "date": "2009-12-14",
       "file_type": "PDF",
       "size_bytes": 118900,
       "checksum_sha256": "f3ff37434973e41df70572f8624282bf2caaf6118714842b66b5fbfc407e5424",
@@ -233981,22 +234139,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-9e487819-rail-yards-advisory-board-minutes-december-14-2009.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-9e487819a23af012.pdf",
       "discovered_at": "2026-08-04T15:02:43.1280924Z",
-      "updated_at": "2026-09-26T20:19:27.677333Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.746823Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -234005,6 +234166,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The board hears workforce housing data from Marti Luick and market housing data from Todd Clarke, discusses perspectives on housing within a future Rail Yards development, and takes up advisory board ground rules as new business. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Planning meetings for the Albuquerque Rail Yards",
+        "useful_because": "Explains the goals and disputes that shaped the project"
       }
     },
     {
@@ -241257,7 +241425,7 @@
     },
     {
       "id": "src-a4873560a2bfda21",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/6-20-11%20RYAB%20Agenda.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-a4873560-rail-yards-advisory-board-agenda-june-20-2011-approved-minutes-not-located.pdf",
@@ -241301,10 +241469,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "One-page meeting agenda with no decisions.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-a4873560a2bfda21.pdf",
       "discovered_at": "2026-08-04T15:02:43.1346457Z",
-      "updated_at": "2026-09-26T20:19:42.928938Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.748312Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -241313,6 +241481,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The board's published agenda sets out a welcome and overview followed by discussion of the draft predevelopment agreement, covering issues requiring board guidance, other issues of note, and questions and comments before adjournment. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label. Recorded exhaustive official-source minutes review retained in the prior family artifact; retain exact agenda label and meeting date, never substitute it for minutes."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "One-page meeting agenda with no decisions."
       }
     },
     {
@@ -245210,16 +245383,16 @@
     },
     {
       "id": "src-a6cabf80272f6d7d",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/municipaldevelopment/documents/cfg-survey-markup_2021-11-03-6353-93.pdf/view",
       "direct_file_url": "https://www.cabq.gov/municipaldevelopment/documents/cfg-survey-markup_2021-11-03-6353-93.pdf",
-      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-a6cabf80272f6d7d-children-s-fantasy-garden-accessibility-survey-markup-november-3-2021.pdf",
-      "r2_key": "public-works/parks-recreation/cabq-a6cabf80272f6d7d-children-s-fantasy-garden-accessibility-survey-markup-november-3-2021.pdf",
+      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-path-slopes-2021.pdf",
+      "r2_key": "public-works/parks-recreation/cabq-biopark-childrens-fantasy-garden-path-slopes-2021.pdf",
       "r2_etag": "56cb29e6210bc4d9d482edc7790ee919",
       "r2_last_modified": "2026-09-26T14:00:01.357-06:00",
       "agency": "City of Albuquerque",
-      "title": "Children's Fantasy Garden Accessibility Survey Markup, November 3, 2021",
-      "date": null,
+      "title": "BioPark Children’s Fantasy Garden Path Slope Measurements (2021 Archived PDF)",
+      "date": "2021-11-03",
       "file_type": "PDF",
       "size_bytes": 741873,
       "checksum_sha256": "93615111e0b63a02b4880d472f8ca28c539b5afdaeb140dd96120531fbf1f038",
@@ -245240,24 +245413,27 @@
       "cited_successors": [],
       "provenance_status": "official City Plone document-library listing and direct item URL recorded",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Lists problems found throughout the Botanic Garden’s Children’s Fantasy Garden, including paths that do not meet accessibility rules, broken irrigation, and clogged drains. It compares low-, medium-, and high-cost fixes ahead of a planned $5 million renovation.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/municipaldevelopment/documents.",
         "Exact metadata and relevance remain pending source review.",
         "Enumerated without a relevance-name filter from the Municipal Development document library.",
         "Exact authoritative-source size: 741873 bytes.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-116-13-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-116-13-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-116-13-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/public-works/parks-recreation/cabq-a6cabf80272f6d7d-children-s-fantasy-garden-accessibility-survey-markup-november-3-2021.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-a6cabf80272f6d7d.pdf",
       "discovered_at": "2026-08-14T20:11:37.9203367Z",
-      "updated_at": "2026-09-26T20:00:06.4315956Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:35:59.521447Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -245266,6 +245442,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Children's Fantasy Garden Accessibility Survey Markup, November 3, 2021: Fantasy Garden renovation evidence identifies specific accessibility/condition deficiencies, remediation options, project scope and budget at the Albuquerque BioPark. Preserve dated design/procurement context rather than presenting proposals as built works."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Condition of a garden at the ABQ BioPark",
+        "useful_because": "Explains why the garden needs work and the budget"
       }
     },
     {
@@ -245417,7 +245600,7 @@
     },
     {
       "id": "src-a6e79304cfd046df",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/5-10-10%20RYAB%20Facilitated%20Meeting%20Notes.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-a6e79304-rail-yards-advisory-board-facilitated-meeting-notes-may-10-2010.pdf",
@@ -245461,10 +245644,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Edits to bid wording and purchasing steps. The final choice of developer is covered by other minutes on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-a6e79304cfd046df.pdf",
       "discovered_at": "2026-08-04T15:02:43.1326162Z",
-      "updated_at": "2026-09-26T20:19:58.861887Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.749431Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -245473,6 +245656,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Described by the facilitator as the final meeting before the request for proposals is issued, the board settles remaining details and Councilor Benton frames the selection as the start of an ongoing interactive process with whichever master developer is chosen. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Edits to bid wording and purchasing steps. The final choice of developer is covered by other minutes on the site."
       }
     },
     {
@@ -246805,16 +246993,16 @@
     },
     {
       "id": "src-a817856a169fdddb",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/3-14-12%20RYAB%20Minutes.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-a817856a-rail-yards-advisory-board-minutes-march-14-2012.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-a817856a-rail-yards-advisory-board-minutes-march-14-2012.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2012-03-14.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-advisory-board-minutes-2012-03-14.pdf",
       "r2_etag": "02f8bab27642c3b5e0decfefb320bc23",
       "r2_last_modified": "2026-09-26T14:20:14.043-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Advisory Board Minutes, March 14, 2012",
-      "date": null,
+      "title": "Rail Yards Advisory Board, March 14, 2012: Revised agreement and on-site housing (Archived PDF)",
+      "date": "2012-03-14",
       "file_type": "PDF",
       "size_bytes": 125374,
       "checksum_sha256": "fc6aa9bf47b6197deb39464cecb0e8a0500a1c6bfd665e0c5ed94364d4e25f6e",
@@ -246837,22 +247025,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Records how a City advisory board chose Samitaur Constructs as master developer of the Rail Yards, with final scores for the three proposals. The meetings below cover early goals, housing, contract talks, and plans for temporary uses.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-a817856a-rail-yards-advisory-board-minutes-march-14-2012.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-a817856a169fdddb.pdf",
       "discovered_at": "2026-08-04T15:02:43.1300749Z",
-      "updated_at": "2026-09-26T20:20:14.064321Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.750489Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -246861,6 +247052,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The Council chief finance officer tells the board that the thirty required workforce housing units cannot be built off site, quoting Council bill R-07-332 on the creation of affordable housing on the railyard property, and members question Samitaur's capacity to deliver permanently affordable housing. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Planning meetings for the Albuquerque Rail Yards",
+        "useful_because": "Explains the goals and disputes that shaped the project"
       }
     },
     {
@@ -259735,17 +259933,17 @@
     },
     {
       "id": "src-b0b554535a0bc18a",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/parksandrecreation/featured-projects/harwood-lateral-trail-dog-park/resolveuid/aa36e5b6cc754d46a28209454486a25f",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/harwood-lateral-concept-2-b0b55453.jpg",
-      "r2_key": "public-works/parks-recreation/harwood-lateral-concept-2-b0b55453.jpg",
+      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-harwood-lateral-trail-dog-park-concept-2.jpg",
+      "r2_key": "public-works/parks-recreation/cabq-harwood-lateral-trail-dog-park-concept-2.jpg",
       "r2_etag": "4c95926ec4b33392dbfeb335da96b2d1",
       "r2_last_modified": "2026-09-26T13:37:29.685-06:00",
       "agency": "City of Albuquerque",
-      "title": "Harwood Lateral Trail and Dog Play Area: Concept 2 (undated)",
+      "title": "Harwood Lateral Trail and Dog Park Concept 2: Curved Path (Archived Image)",
       "date": null,
-      "file_type": "JPEG",
+      "file_type": "JPG",
       "size_bytes": 1120138,
       "checksum_sha256": "38011d3ed97834836a781830cb586d46c8ca0a0013d77afee5cb299d0344e842",
       "parent_url": "https://www.cabq.gov/parksandrecreation/featured-projects/harwood-lateral-trail-dog-park",
@@ -259764,22 +259962,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Compares two designs for a 10-foot-wide trail, fenced dog area, and new trees along the Harwood Lateral ditch between San Lorenzo and Aztec in the Near North Valley. One path is straight, and the other curves to slow bicycles.",
+      "description_word_count": 39,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-095-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-095-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-095-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/public-works/parks-recreation/harwood-lateral-concept-2-b0b55453.jpg"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-b0b554535a0bc18a.jpg",
       "discovered_at": "2026-08-04T14:15:58.9980435Z",
-      "updated_at": "2026-09-26T19:37:31.0282357Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T19:20:53.771392Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -259788,6 +259989,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Dense proposed design board documents alignment, dimensions, landscaping, enrichment areas and dog-area configuration. Concept 1 is a straight 1184-foot path; Concept 2 a curved 1221-foot path. Preserve both as one alternatives family; neither is presented as built or adopted. Mapped Albuquerque Harwood acequia corridor between Aztec, Headingly, Cherokee and San Lorenzo shows a specific trail and recreation-facility alternative."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "A planned trail in Albuquerque’s Near North Valley",
+        "useful_because": "Lets residents compare the two designs being considered"
       }
     },
     {
@@ -270041,7 +270249,7 @@
     },
     {
       "id": "src-b838ec4d5a8d4527",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/south-yale-sector-plan/SyaleMapBnd.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-b838ec4d-proposed-south-yale-metropolitan-redevelopment-area-and-sector-development-plan-boundaries-m.pdf",
@@ -270085,10 +270293,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Map of proposed boundaries for a 2009 plan, with no explanation or decision.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-b838ec4d5a8d4527.pdf",
       "discovered_at": "2026-08-04T15:02:43.1886931Z",
-      "updated_at": "2026-09-26T21:13:50.573661Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:50.007184Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -270097,6 +270305,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The City map draws the proposed South Yale metropolitan redevelopment area and sector development plan boundaries over the existing parcel zoning, labelling each parcel's R-1, R-2, R-3 or SU-2 designation across the corridor. Dense parcel map identifies the actual proposed metropolitan redevelopment and sector-plan boundaries; useful local planning geography must retain proposed status."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Map of proposed boundaries for a 2009 plan, with no explanation or decision."
       }
     },
     {
@@ -296756,7 +296969,7 @@
     },
     {
       "id": "src-cb1c03423c8c69eb",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/9-21-10%20Rail%20Yards%20Advisory%20Board%20Selection%20Cmte.pdf/view",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-cb1c0342-rail-yards-advisory-board-rfp-selection-committee-minutes-september-21-2010.pdf",
@@ -296800,10 +297013,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Edits to bid wording and purchasing steps. The final choice of developer is covered by other minutes on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-cb1c03423c8c69eb.pdf",
       "discovered_at": "2026-08-04T15:02:43.1361559Z",
-      "updated_at": "2026-09-26T20:20:29.749528Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.751621Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -296812,6 +297025,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The selection committee receives the three proposals submitted for the Rail Yards master developer contract and is briefed by purchasing staff on confidentiality, non-disclosure forms, and the ten-day protest period after which evaluation score sheets become public record. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Edits to bid wording and purchasing steps. The final choice of developer is covered by other minutes on the site."
       }
     },
     {
@@ -345117,16 +345335,16 @@
     },
     {
       "id": "src-ed3a4d379473def8",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/councilor-district-9-documents/R82EPCRecord.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-ed3a4d37-environmental-planning-commission-record-recommending-adoption-of-a-rank-ii-facility-plan-fo.pdf",
-      "r2_key": "public-works/parks-recreation/cabq-ed3a4d37-environmental-planning-commission-record-recommending-adoption-of-a-rank-ii-facility-plan-fo.pdf",
+      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-tijeras-arroyo-bio-zone-planning-commission-record-2014.pdf",
+      "r2_key": "public-works/parks-recreation/cabq-tijeras-arroyo-bio-zone-planning-commission-record-2014.pdf",
       "r2_etag": "a5bebc8f79b23c6a7d5cb76bafc0016d",
       "r2_last_modified": "2026-09-26T13:18:44.277-06:00",
       "agency": "City of Albuquerque",
-      "title": "Environmental Planning Commission Record Recommending Adoption of a Rank II Facility Plan for the Tijeras Arroyo Bio-Zone Preserve (Project 1009983, 14EPC-40013)",
-      "date": null,
+      "title": "Tijeras Arroyo Bio-Zone Planning Commission Record (2014 Archived PDF)",
+      "date": "2014-05-08",
       "file_type": "PDF",
       "size_bytes": 5787947,
       "checksum_sha256": "8df3e853280186aea5b87ea295d50bfd32947de93a0fce6e93334b874f2ffe63",
@@ -345149,22 +345367,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Contains the staff report, decision, and minutes behind the Environmental Planning Commission’s 9–0 vote to recommend the Tijeras Arroyo plan above. Covers land ownership, wildlife, agency comments, and how the plan fits with other City policies.",
+      "description_word_count": 36,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-123-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-123-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-123-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/public-works/parks-recreation/cabq-ed3a4d37-environmental-planning-commission-record-recommending-adoption-of-a-rank-ii-facility-plan-fo.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-ed3a4d379473def8.pdf",
       "discovered_at": "2026-08-04T15:02:42.826615Z",
-      "updated_at": "2026-09-26T19:18:46.0020820Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.827152Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -345173,6 +345394,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The Environmental Planning Commission forwards its recommendation of approval to the City Council for adopting a Rank II facility plan over roughly 684 acres of the Tijeras Arroyo Bio-Zone Preserve, with the full staff record behind it. Dense local facility plans, an enacted municipal service-eligibility instrument or complete EPC policy findings provide substantive evidence of City facilities and decisions; recommended EPC findings are not mislabeled final Council adoption."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "City review of the Tijeras Arroyo open space plan",
+        "useful_because": "Records the reasons and the vote behind the plan"
       }
     },
     {
@@ -348389,16 +348617,16 @@
     },
     {
       "id": "src-ef81b015dafabc60",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/council/documents/rail-yard/FAQs_Rail%20Yards%20Master%20Plan_Dec%202012.pdf/view",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-ef81b015-rail-yards-master-plan-frequently-asked-questions-december-1-2012.pdf",
-      "r2_key": "development-land-use/redevelopment-plans/cabq-ef81b015-rail-yards-master-plan-frequently-asked-questions-december-1-2012.pdf",
+      "r2_url": "https://files.abqinfo.com/development-land-use/projects/cabq-rail-yards-master-plan-questions-answers-2012.pdf",
+      "r2_key": "development-land-use/projects/cabq-rail-yards-master-plan-questions-answers-2012.pdf",
       "r2_etag": "2e9ea60e63220dd27e78570d55d22121",
       "r2_last_modified": "2026-09-26T13:27:24.68-06:00",
       "agency": "City of Albuquerque",
-      "title": "Rail Yards Master Plan Frequently Asked Questions, December 1, 2012",
-      "date": null,
+      "title": "Rail Yards Master Plan Questions and Answers (December 2012 Archived PDF)",
+      "date": "2012-12-01",
       "file_type": "PDF",
       "size_bytes": 212512,
       "checksum_sha256": "ebe710fbbdefe3d737edea78c55688c977827ec8c00060a0ec8870687c6584be",
@@ -348421,22 +348649,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/development-land-use/redevelopment-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Answers common questions from the 2012 planning process for the Rail Yards, including who would develop the site, how phasing and approvals would work, and why the plan was needed. It reflects early concepts, before the 2014 plan was adopted.",
+      "description_word_count": 40,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-118-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/development-land-use/redevelopment-plans/cabq-ef81b015-rail-yards-master-plan-frequently-asked-questions-december-1-2012.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/development-land-use/projects.md",
+      "implementation_locations": [
+        "content/development-land-use/projects.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-ef81b015dafabc60.pdf",
       "discovered_at": "2026-08-04T15:02:43.1371627Z",
-      "updated_at": "2026-09-26T19:27:26.0683650Z",
+      "updated_at": "2026-12-24T19:55:31.858682Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:49:49.752745Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -348445,6 +348676,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The City question-and-answer document explains the Rail Yards master planning process to the public, covering the site's history and ownership, the role of the master developer, the planning timeline, and how residents could take part. Substantive dated proceedings explain the redevelopment choices, housing commitments, financing negotiations and municipal selection decisions for the City-owned Rail Yards. Facilitated notes remain notes; agendas retain the missing-minutes label."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "Questions about the Albuquerque Rail Yards plan",
+        "useful_because": "Explains the planning process and early ideas in plain terms"
       }
     },
     {
@@ -354477,17 +354715,17 @@
     },
     {
       "id": "src-f484332b2153bff2",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.cabq.gov/parksandrecreation/featured-projects/harwood-lateral-trail-dog-park/resolveuid/cb6defcfbcab4255a0b8af6c23cb04b3",
       "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/harwood-lateral-concept-1-f484332b.jpg",
-      "r2_key": "public-works/parks-recreation/harwood-lateral-concept-1-f484332b.jpg",
+      "r2_url": "https://files.abqinfo.com/public-works/parks-recreation/cabq-harwood-lateral-trail-dog-park-concept-1.jpg",
+      "r2_key": "public-works/parks-recreation/cabq-harwood-lateral-trail-dog-park-concept-1.jpg",
       "r2_etag": "9058daa373ac4cf0f3f898cc99a005f9",
       "r2_last_modified": "2026-09-26T13:37:47.705-06:00",
       "agency": "City of Albuquerque",
-      "title": "Harwood Lateral Trail and Dog Play Area: Concept 1 (undated)",
+      "title": "Harwood Lateral Trail and Dog Park Concept 1: Straight Path (Archived Image)",
       "date": null,
-      "file_type": "JPEG",
+      "file_type": "JPG",
       "size_bytes": 1124668,
       "checksum_sha256": "4d7e83768848579461dca245fac9c4bb3c0d2f4f92d131273d861f8bbd219e86",
       "parent_url": "https://www.cabq.gov/parksandrecreation/featured-projects/harwood-lateral-trail-dog-park",
@@ -354506,22 +354744,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/public-works/parks-recreation.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Compares two designs for a 10-foot-wide trail, fenced dog area, and new trees along the Harwood Lateral ditch between San Lorenzo and Aztec in the Near North Valley. One path is straight, and the other curves to slow bicycles.",
+      "description_word_count": 39,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/bikes/biking-in-abq.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-095-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-095-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-095-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/public-works/parks-recreation/harwood-lateral-concept-1-f484332b.jpg"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/public-works/parks-recreation.md",
+      "implementation_locations": [
+        "content/public-works/parks-recreation.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-f484332b2153bff2.jpg",
       "discovered_at": "2026-08-04T14:15:59.0000421Z",
-      "updated_at": "2026-09-26T19:37:49.3783553Z",
+      "updated_at": "2026-12-24T19:57:25.248978Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T19:20:53.773189Z",
         "geographic_institutional_scope": "City of Albuquerque",
@@ -354530,6 +354771,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Dense proposed design board documents alignment, dimensions, landscaping, enrichment areas and dog-area configuration. Concept 1 is a straight 1184-foot path; Concept 2 a curved 1221-foot path. Preserve both as one alternatives family; neither is presented as built or adopted. Mapped Albuquerque Harwood acequia corridor between Aztec, Headingly, Cherokee and San Lorenzo shows a specific trail and recreation-facility alternative."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record that was archived but not yet on the site.",
+        "about_albuquerque": "A planned trail in Albuquerque’s Near North Valley",
+        "useful_because": "Lets residents compare the two designs being considered"
       }
     },
     {
