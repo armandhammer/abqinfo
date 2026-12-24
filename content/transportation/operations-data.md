@@ -42,11 +42,25 @@ Regional roadway operations, traffic analysis, incident management, and intellig
 
   Displays weekly updated operational status for City streetlights using vendor data, helping users examine working and non-working assets while the City expands integration with PNM work-order information.
 
+- [Albuquerque Street Lighting: Operation and Maintenance (December 2014 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/cabq-street-lighting-operation-maintenance-2014.pdf)
+
+  Explains who owned and maintained Albuquerque’s streetlights in 2014, how new lights were requested, and what they cost. The City reported no dedicated streetlight crew or equipment and outlined two ways to fund one.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/copy_of_ALBUQUERQUESTREETLIGHTING.pdf)
+
 - [Downtown Parking Operations and Financial Review (2002 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-downtown-parking-operations-financial-review-2002.pdf)
 
   Reviews Albuquerque’s public parking system as of October 2002, including Downtown supply, occupancy, rates, maintenance, and debt. The survey found 18,592 spaces with about 55 percent occupied, and the consultant compares options for managing and funding the system.
 
   [Official City Record](https://www.cabq.gov/council/documents/completed-reports-studies/parking.pdf/view)
+
+- [Residential Parking Permit Rules (October 2022 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/cabq-residential-parking-permit-rules-2022.pdf)
+
+  Sets the process for creating new permit parking areas on Albuquerque streets. Residents of 67 percent of abutting properties must sign a petition, and a City study must show heavy nonresident parking. It also covers permit limits and applications.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/residential-parking-regulation.pdf/view)
+
+  Related record: [Permit Parking Streets and Blocks by Zone (2020)](https://files.abqinfo.com/transportation/operations-data/cabq-residential-parking-permit-streets-2020.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/on-street-parking-permit-parking-zones-1.pdf/view)
 
 - [Cruising Task Force Findings and Recommendations (2018 Archived PDF)](https://files.abqinfo.com/transportation/cabq-cruising-task-force-final-report-2018.pdf)
 
@@ -177,6 +191,25 @@ Regional roadway operations, traffic analysis, incident management, and intellig
 - [Congestion Management Process Archives](https://www.mrcog-nm.gov/575/CMP-Archives)
 
   Preserves regional corridor rankings, congestion profiles, strategy matrices, network maps, commuting studies, transit travel-time analysis, adaptive-signal findings, and related Albuquerque-area congestion-management work dating to 2008.
+
+- [Most Congested Corridors in the Albuquerque Area (2016 Data, Published June 2019 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/mrcog-most-congested-corridors-2016.pdf)
+
+  Profiles the region’s 30 most congested road corridors, ranked by traffic volume, travel speed, and crashes. Alameda Boulevard ranked first, followed by Isleta and Bridge boulevards. Earlier editions below show how rankings and methods changed from 2008.
+
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/3925/Profiles-in-Congestion-2016-PDF)
+
+  Earlier editions:
+
+  - [2014 Corridor Rankings: Findings and Methods](https://files.abqinfo.com/transportation/operations-data/mrcog-congested-corridor-rankings-methods-2014.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2063/2014-Corridor-Rankings---Findings-and-Methodology-PDF)
+  - [2012 Corridor Profiles](https://files.abqinfo.com/transportation/operations-data/mrcog-most-congested-corridors-2012.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2065/A-Profile-in-Congestion-2012---The-30-Most-Congested-Corridors-in-the-Albuquerque-Metropolitan-Planning-Area-PDF)
+  - [2010 Corridor Profiles](https://files.abqinfo.com/transportation/operations-data/mrcog-most-congested-corridors-2010.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2057/2010-CMP-Profiles-PDF)
+  - [2008 Corridor Rankings](https://files.abqinfo.com/transportation/operations-data/mrcog-congested-corridor-rankings-2008.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2055/2008-CMP-Corridor-Rankings-PDF)
+
+- [Congestion Strategies by Corridor (2018 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/mrcog-congestion-strategies-by-corridor-2018.pdf)
+
+  A one-page chart rates 21 possible traffic strategies for each of 31 congested Albuquerque-area corridors as high, medium, low, or not appropriate. Strategies include signal timing, transit lanes, bikeways, turn lanes, and new travel lanes.
+
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6646/2018-Strategies-Matrix-PDF)
 
 - [Traffic Growth and Changing Patterns Across Bernalillo County and Rio Rancho (2015 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/mrcog-traffic-growth-changing-patterns-2015.pdf)
 
