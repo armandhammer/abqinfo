@@ -138,6 +138,25 @@ Ballot component: [November 2, 2004 question](https://files.abqinfo.com/city-dat
 
 The City published this capital program as separate tables rather than one downloadable book. ABQInfo preserves the policy framework and the most useful citywide, departmental, district, enterprise-fund, and impact-fee components together. [Browse the official City collection](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-decade-plan).
 
+- [2007 General Obligation Bond Ballot Questions (Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-b55b2e3b-2007-general-obligation-bond-election-questions.pdf)
+
+  Gives the wording and amount of the ten bond questions placed before Albuquerque voters on October 2, 2007, totaling about $160 million. The project lists below show what each question was meant to pay for.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-bond-documents/bond-election-questions.pdf/view)
+
+  Related 2007 records:
+
+  - [Voter Questions and Answers, With 2001–2005 Results](https://files.abqinfo.com/city-data/capital-spending/cabq-3d99f4ee-frequently-asked-questions-and-answers-2007-general-obligation-bond-programme.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-election-documents/2007-faq.pdf/view)
+  - [How the 2007 Projects Were Selected](https://files.abqinfo.com/city-data/capital-spending/cabq-959009fa-summary-of-the-planning-process-capital-implementation-program.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-bond-documents/summary-planning-process.pdf/view)
+  - [Bond Sales and Balances by Project](https://files.abqinfo.com/city-data/capital-spending/cabq-1ecfc670-2007-general-obligation-bond-issue-taxable-and-non-taxable-balance-table.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-go-bonds.pdf/view)
+  - [Public Safety Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-a9913e4b-2007-public-safety-bonds.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-election-documents/public-safety-bonds.pdf/view)
+  - [Senior, Family, and Community Center Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-eb26d8bc-2007-senior-family-community-center-and-community-enhancement-project-bonds.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-election-documents/senior-family-community.pdf/view)
+  - [Parks and Recreation Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-8933cccc-2007-parks-and-recreation-bonds.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-election-documents/parks-recreation-bonds.pdf/view)
+  - [Energy, Public Facilities, and Systems Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-9b4cd97f-2007-energy-conservation-public-facilities-and-system-modernization-bonds.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-election-documents/energy-conservation-modernization.pdf/view)
+  - [Public Transportation Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-51d8d424-2007-public-transportation-bonds.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-election-documents/public-transportation-bonds.pdf/view)
+  - [Zoo, BioPark, Museum, and Cultural Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-d3efe770-2007-zoo-biological-park-museum-and-cultural-facility-bonds.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-election-documents/zoo-biopark-museum.pdf/view)
+  - [Affordable Housing Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-1ef3942c-2007-affordable-housing-bonds.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2007-election-documents/affordable-housing-bonds.pdf/view)
+
 - [Capital Improvements Plan Priorities and Scoring Resolution R-2006-089 (Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-capital-improvements-priorities-resolution-r-2006-089.pdf)
 
   Adopts Albuquerque priorities, criteria, weights, and funding allocations for evaluating the 2007 capital program, including infrastructure rehabilitation, adopted plans, public safety, growth, neighborhood needs, and operating-budget effects.
@@ -373,6 +392,25 @@ This six-record sequence preserves the official City scope tables for successive
 
   [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/2013G.O.Summary.pdf/view) · [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/2013G.O.Summary.pdf)
 
+- [2011 General Obligation Bond Voter Questions and Answers (Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-6e1fadf4-frequently-asked-questions-and-answers-general-obligation-bonds-undated-set.pdf)
+
+  Explains the $164 million bond program on the October 4, 2011 city ballot, including the amount of each question, the property tax effect, and voter approval of earlier bond questions from 2003 through 2009.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/frequently_asked_questions_and_answers.pdf/view)
+
+  Project lists by ballot question:
+
+  - [Street Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-189ef27f-street-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/street_bonds.pdf/view)
+  - [Parks and Recreation Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-7f2c021e-parks-and-recreation-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/parks_and_recreation_bonds.pdf/view)
+  - [Storm Sewer Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-45b2bd55-storm-sewer-system-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/storm_sewer_system_bonds.pdf/view)
+  - [Senior, Family, and Community Center Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-fbea5911-senior-family-community-center-and-community-enhancement-project-bonds-general-obligation-bo.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/senior_family_community_center_and_community_enhancement_project_bonds.pdf/view)
+  - [Public Safety Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-5d250f83-public-safety-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/public_safety_bonds.pdf/view)
+  - [Affordable Housing Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-f87c2b7e-affordable-housing-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/affordable_housing_bonds.pdf/view)
+  - [Library Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-cf8de7cd-library-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/library_bonds.pdf/view)
+  - [Public Transportation Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-b115ed6f-public-transportation-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/public_transportation_bonds.pdf/view)
+  - [Museum and Cultural Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-454e7b63-museum-and-cultural-facility-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/museum_and_cultural_facility_bonds.pdf/view)
+  - [Zoo and Biological Park Projects](https://files.abqinfo.com/city-data/capital-spending/cabq-72def9da-zoo-and-biological-park-bonds-general-obligation-bond-project-scopes-undated-set.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/zoo_and_biological_park_bonds.pdf/view)
+
 ### 2011–2019 Department Schedules
 
 The two historical compilations below preserve the distinct preliminary collection and the published-directory collection, including their department schedules. Their contents distinguish scope proposals from multi-cycle funding allocations.
@@ -413,6 +451,34 @@ Comparison component: [separate 2013 summary table; approval stage unestablished
 
 Department component: [2013 DMD Capital Facilities and Parking scope](https://files.abqinfo.com/city-data/capital-spending/cabq-dmd-capital-facilities-parking-scope-2013.pdf) · [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/DMDCIPFacParkingScope.pdf) — preserves the separate City scope sheet for the $1.3 million department program. The substantive projects also appear in the EPC book; neither that overlap nor differing pagination establishes byte identity or finality.
 
+- [2013 Streets Bond Project Descriptions (Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-aff479cb6f3aa48b-2013-general-obligation-bond-project-scopes-municipal-development-streets.pdf)
+
+  Describes $34.1 million in street projects proposed for the 2013 bond program. This sheet and those below list different amounts or later-year projects than the 2012 program book above, including added energy conservation, senior center, and fire station funding.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/DMDStreetsScope.pdf/view)
+
+  Other 2013 sheets that differ from the program book:
+
+  - [Streets Funding Schedule, 2013–2021](https://files.abqinfo.com/city-data/capital-spending/cabq-cfeece40051e3c10-2013-2021-general-obligation-bond-summary-municipal-development-streets.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/DMDStreetsSummary.pdf/view)
+  - [Finance and Administrative Services Project Descriptions](https://files.abqinfo.com/city-data/capital-spending/cabq-e5203c1b21dd5586-2013-general-obligation-bond-project-scopes-finance-and-administrative-services.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/FinanceAdministrationScope.pdf/view)
+  - [Finance and Administrative Services Funding Schedule, 2013–2021](https://files.abqinfo.com/city-data/capital-spending/cabq-29dee2cb778c89b1-2013-2021-general-obligation-bond-summary-finance-and-administrative-services.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/FinanceAdministrationSummary.pdf/view)
+  - [Senior Affairs Project Descriptions](https://files.abqinfo.com/city-data/capital-spending/cabq-779c3b6f2ae03b2c-2013-general-obligation-bond-project-scopes-senior-affairs.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/copy_of_SeniorAffairsScope.pdf/view)
+  - [Fire Funding Schedule, 2013–2021](https://files.abqinfo.com/city-data/capital-spending/cabq-8256ecce04528f9e-2013-2021-general-obligation-bond-summary-fire.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/PublicSafetyFireSummary.pdf/view)
+
+### 2015 General Obligation Bond Program
+
+- [2015 General Obligation Bond Voter Questions and Answers (Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-c0b19c51ada746cb-general-obligation-bonds-frequently-asked-questions-and-answers.pdf)
+
+  Explains the $119 million bond program on the October 6, 2015 city ballot, including the amount of each question, how projects were chosen, the property tax effect, and voter support in earlier elections.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/frequently-asked-questions-answers.pdf/view)
+
+  Related 2015 records:
+
+  - [2015 Ballot Questions](https://files.abqinfo.com/city-data/capital-spending/cabq-1bd6e0aa7b78c29c-election-bond-questions-12-900-000-public-safety-programme.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/election-questions.pdf/view)
+  - [Department Funding Schedule, 2015–2023](https://files.abqinfo.com/city-data/capital-spending/cabq-f17b0733dab9b327-2015-2023-general-obligation-bond-summary-totals-by-department-and-division.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/2015-g-o-summary.pdf/view)
+  - [Metropolitan Redevelopment Projects](https://files.abqinfo.com/background-originals/src-0d56a1f406d5c7fd/2015-metropolitan-redevelopment-general-obligation-bond-scopes.pdf) · [City record](https://www.cabq.gov/municipaldevelopment/documents/metropolitan-redevelopment-bonds.pdf/view)
+
 ### Complete Program Books
 
 - [2017-2026 Decade Plan and 2017 General Obligation Bond Program: Mayor's Recommendation (Official Program Book, Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-2017-2026-decade-plan-mayors-recommendation-2017.pdf)
@@ -420,6 +486,12 @@ Department component: [2013 DMD Capital Facilities and Parking scope](https://fi
   The City's comprehensive 2017 volume combines the bond-program introduction, departmental scopes and 2017-2025 funding schedules, mandated programs, summary tables, planning process, operating impacts, EPC record, maps, and governing legislation. It replaces 30 sparse standalone component listings; their original archives remain preserved.
 
   [Official City record](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2017-go-program/2017-mayors-recommendation-to-city-council.pdf/view) · [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2017-go-program/2017-mayors-recommendation-to-city-council.pdf) · [Official component library](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/2017-go-program)
+
+- [2017 General Obligation Bond Ballot Questions (Archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-724000b87a9f5e1b-election-bond-questions-16-271-000-public-safety-programme.pdf)
+
+  Gives the wording and amount of the eleven bond questions prepared for the 2017 city election, totaling $125 million for public safety, streets, parks, libraries, transit, storm drainage, housing, redevelopment, and other city facilities.
+
+  [Official City Record](https://www.cabq.gov/municipaldevelopment/documents/election-questions-1.pdf/view)
 
 - [2019 General Obligation Bond Program Book (archived PDF)](https://files.abqinfo.com/city-data/capital-spending/cabq-2019-go-bond-program-book.pdf)
 
