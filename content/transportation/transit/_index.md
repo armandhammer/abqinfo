@@ -94,6 +94,24 @@ Use the service pages for current rider information and the Transportation Plans
 
   [Official NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/f46e1ed8-7bfa-49bd-88b8-44fc38f868e0/FY%202022%20FTA%20Section%205310%205311%205339%20CARES%20Act%20and%20ARP%20Act%20Budget%20Awards.pdf) · [Current Transit Bureau Page](https://www.dot.nm.gov/planning-research-multimodal-and-safety/modal/transit-rail/transit-bureau/)
 
+- [FY 2021 Transit Budget Awards (Archived PDF)](https://files.abqinfo.com/transportation/transit/nmdot-fy2021-transit-budget-awards.pdf)
+
+  Lists the state’s recommended federal transit awards for fiscal year 2021, including vans and buses for Albuquerque groups serving older adults and people with disabilities. Earlier years below allow comparison of requests, vehicles, and funding back to 2012.
+
+  [Official NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/4970cd47-9eda-4012-819f-990e12eb997a/FY%202021%20FTA%20Section%205310%205311%205311%20CARES%20Act%20and%205339%20Budget%20Awards.pdf)
+
+  Earlier years:
+
+  - [FY 2020 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2020-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/ad439750-9a8b-4c50-9e02-c07c1bfca99b/FY%202020%20FTA%20Section%205310%20and%205311%20Budget%20Awards.pdf)
+  - [FY 2019 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2019-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/afbaba9e-3ef6-4cc7-b5b4-8c8182f02ccc/FY%202019%20FTA%20Section%205310%20and%205311%20Budget%20Awards.pdf)
+  - [FY 2018 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2018-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/2f8b5ead-1606-4c07-a929-1075154e4cea/FY%202018%20FTA%20Section%205310%20and%205311%20Budget%20Awards.pdf)
+  - [FY 2017 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2017-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/45fe8263-7275-485e-a8a3-8d6a9b4a4b92/FY%202017%20FTA%20Section%205310%20and%205311%20Budget%20Awards.pdf)
+  - [FY 2016 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2016-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/4aedc9d3-eeb6-49a2-a572-053d78b9ad72/FY%202016%20FTA%20Section%205310%20and%205311%20Budget%20Awards.pdf)
+  - [FY 2015 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2015-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/b98cce86-d877-47e5-9bcf-5c7d358b1331/FY%202015%20FTA%20Section%205310%20and%205311%20Budget%20Awards.pdf)
+  - [FY 2014 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2014-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/d60cb88d-660e-4e14-b8d1-ea9238677fc0/FY%202014%20FTA%20Section%205310%20and%205311%20Budget%20Awards.pdf)
+  - [FY 2013 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2013-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/45074063-b7b4-428d-8002-3c11b9acc89b/FY%202013%20FTA%20Section%205310%205311%205316%205317%20Budget%20Awards.pdf)
+  - [FY 2012 Transit Budget Awards](https://files.abqinfo.com/transportation/transit/nmdot-fy2012-transit-budget-awards.pdf) · [NMDOT PDF](https://api.realfile.rtsclients.com/PublicFiles/f260a66b364d453e91ff9b3fedd494dc/a3b05794-0c10-46eb-87c9-9149917f396b/FY%202012%20FTA%20Section%205310%205311%205316%205317%20Budget%20Awards.pdf)
+
 ## Safety and Asset Management
 
 - [City of Albuquerque Public Transportation Agency Safety Plan (2025 Archived PDF)](https://files.abqinfo.com/transportation/transit/cabq-public-transportation-agency-safety-plan-2025.pdf)
