@@ -112,6 +112,12 @@ Regional plans, long-range plans, and other system-level transportation planning
 
   Maps the Albuquerque metropolitan area's adopted long-range pedestrian network, identifying existing and proposed pedestrian-priority facilities that support regional planning, project development, and implementation beyond the 2045 planning horizon.
 
+- [Pedestrian Composite Index Map (April 2020 Archived PDF)](https://files.abqinfo.com/transportation/transportation-plans/mrcog-pedestrian-composite-index-map-2020.pdf)
+
+  Rates street segments across the Albuquerque area by expected walking activity, using factors such as nearby schools, bus stops, parks, and community centers. Planners use it to choose where better sidewalks and crossings matter most.
+
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/4874/PCI-Poster-20210706-PDF)
+
 - [Roadway System Map](https://files.abqinfo.com/transportation/transportation-plans/mrmpo-long-range-roadway-system-map-2026.pdf)
 
   Maps the adopted long-range roadway network for the Albuquerque metropolitan planning area, including existing and proposed major facilities used to coordinate growth, investment, project development, and regional connectivity.
