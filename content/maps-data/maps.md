@@ -219,17 +219,23 @@ These are dated field references. For current routes, access, closures and restr
 
 ## Regional Traffic-Volume Maps
 
-- [Albuquerque Metropolitan Planning Area Daily Vehicle-Miles Traveled per Capita, 1970–2024 (Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-ampa-vmt-per-capita-1970-2024.pdf)
+- [Albuquerque Metropolitan Planning Area Daily Vehicle-Miles Traveled per Capita, 1970–2025 (Archived Image)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-vmt-per-capita-1970-2025.png)
 
-  Charts daily vehicle-miles traveled per person across the Albuquerque metropolitan planning area from 1970 through 2024, preserving the long-run rise, post-2007 decline, pandemic disruption, and recent recovery. [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6380/Historic-to-Current-AMPA-Daily-per-Capita-VMT-chart-2024-PDF?bidId=)
+  Charts daily miles driven per person in the Albuquerque area from 1970 through 2025. It shows the long rise, the sharp drop in 2020, the recovery that followed, and a decline in 2025.
 
-- [Albuquerque Metropolitan Planning Area Daily and Per-Capita Vehicle-Miles Traveled, 1970–2024 (Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-ampa-vmt-history-1970-2024.pdf)
+  [Official MRCOG Image](https://www.mrcog-nm.gov/DocumentCenter/View/7815/AMPA25VMTperCap_trendLINE) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
 
-  Tabulates Albuquerque metropolitan population, total daily vehicle-miles traveled, and per-capita travel from 1970 through 2024, providing the numerical record behind regional traffic trends. [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6376/AMPA-VMT-Historic-to-Current--Daily-and-Per-Capita-Information-2024-PDF?bidId=)
+- [Albuquerque Metropolitan Planning Area Population and Daily Vehicle-Miles Traveled, 1970–2025 (Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-vmt-history-1970-2025.pdf)
 
-- [Albuquerque River-Crossing Traffic Volumes, 1970–2024 (Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-river-crossing-volumes-1970-2024.pdf)
+  Lists population, miles of roadway, and daily miles driven in the Albuquerque area for each year from 1970 through 2025. Daily driving fell 4.4 percent in 2025, to about 20.8 million miles.
 
-  Tracks average weekday traffic across Albuquerque-area Rio Grande bridges from 1970 through 2024, showing individual crossing volumes, combined totals, network changes, and long-term cross-river travel. [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6377/River-Crossing-Volumes-Historic-to-Current-2024-PDF?bidId=)
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/7817/AMPAVMTHisttoCurrentDailyPerCap_to25TABLE) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
+
+- [Albuquerque River-Crossing Traffic by Bridge, 1984–2025 (Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-river-crossing-volumes-by-bridge-1984-2025.pdf)
+
+  Charts average weekday traffic on each Albuquerque-area Rio Grande crossing from 1984 through 2025, including Interstate 40, Paseo del Norte, Alameda, Montaño, Central, Bridge, and Rio Bravo. Stacked bars also show the combined total.
+
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/7823/RiverCrossings_Indiv_Vols_to25-Histo) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
 
 - [Greater Albuquerque Area and Rio Rancho Traffic-Flow Map Archive, 1968–2023](https://www.mrcog-nm.gov/DocumentCenter/Index/166)
 
@@ -239,37 +245,41 @@ These are dated field references. For current routes, access, closures and restr
 
   Collects MRCOG's historical traffic-flow maps for rural Bernalillo County, supporting comparisons of roadway volumes and development patterns across the regional transportation system.
 
-- [Albuquerque Metropolitan Planning Area Summary Statistics (2024 Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-ampa-summary-statistics-2024.pdf)
+- [Albuquerque Metropolitan Planning Area Summary Statistics (2025 Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-summary-statistics-2025.pdf)
 
-  Summarizes 2024 roadway mileage, vehicle-miles traveled, and vehicle-hours traveled across the Albuquerque metropolitan planning area, organized by functional classification and urban or rural location. [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6384/2024-AMPA-Summary-Statistics-Mileage-VMT-and-VHT-PDF?bidId=)
+  Totals 2025 roadway miles, weekday miles driven, hours of travel, and average speeds in the Albuquerque area. Figures are broken out by road type, from interstates to local streets, for urban and rural areas.
 
-- [Albuquerque Metropolitan Area Top 75 Busiest Intersections (2024 Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-top-75-busiest-intersections-2024.pdf)
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/7813/2025AMPA_SummStatsMileageVMT-VHTadj) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti) · [2024 Edition](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-ampa-summary-statistics-2024.pdf)
 
-  Ranks the Albuquerque metropolitan area's 75 busiest intersections using 2024 approach volumes and preserves each location's earlier rankings and counts for comparison with traffic patterns from 2017 through 2023. [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6385/2024-Top-75-Busiest-Intersections-With-Past-Rankings-PDF?bidId=)
+- [Albuquerque Metropolitan Area Top 75 Busiest Intersections (2025 Archived PDF)](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-top-75-busiest-intersections-2025.pdf)
 
-- [Greater Albuquerque Area Traffic Flows (2024 Archived PDF)](https://files.abqinfo.com/maps/mrmpo-greater-albuquerque-traffic-flows-2024.pdf)
+  Ranks the area’s 75 busiest intersections by 2025 weekday traffic and gives each one’s rank and count back to 2019. Montgomery and San Mateo ranked first, with about 79,000 vehicles a day.
 
-  Maps 2024 average annual weekday traffic across Albuquerque and adjoining communities, with roadway-segment counts, volume categories, Uptown and Downtown insets, and a 2019-2024 metropolitan vehicle-miles-traveled trend.
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/7820/BusiestInts_2019_2025_Top75_v03_TABLEWebPage) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti) · [2024 Edition](https://files.abqinfo.com/transportation/traffic-operations/mrmpo-top-75-busiest-intersections-2024.pdf)
 
-  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6723/2024-Traffic-Flow-Map-for-Greater-Albuquerque-Area-PDF) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
+- [Greater Albuquerque Area Traffic Flows (2025 Archived PDF)](https://files.abqinfo.com/maps/mrmpo-greater-albuquerque-traffic-flows-2025.pdf)
 
-- [East Mountains Traffic Flows (2024 Archived PDF)](https://files.abqinfo.com/maps/mrmpo-east-mountains-traffic-flows-2024.pdf)
+  Maps 2025 average weekday traffic on major streets across Albuquerque and nearby communities, with a count for each road segment, Uptown and Downtown insets, and a chart of area driving from 2019 through 2025.
 
-  Maps 2024 average annual weekday traffic on I-40, NM 14, NM 333, NM 337, NM 344, Frost Road, and local routes across eastern Bernalillo County, with a six-year vehicle-miles-traveled trend.
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/7810/2025-TFM-Greater-ABQ) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti) · [2024 Edition](https://files.abqinfo.com/maps/mrmpo-greater-albuquerque-traffic-flows-2024.pdf)
 
-  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6724/2024-Traffic-Flow-Map-for-Rural-Bernalillo-County-PDF) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
+- [East Mountains Traffic Flows (2025 Archived PDF)](https://files.abqinfo.com/maps/mrmpo-east-mountains-traffic-flows-2025.pdf)
 
-- [Albuquerque Metropolitan Area's 25 Busiest Intersections (2024 Archived PDF)](https://files.abqinfo.com/maps/mrmpo-busiest-intersections-2024.pdf)
+  Maps 2025 average weekday traffic on Interstate 40, NM 14, NM 333, NM 337, NM 344, Frost Road, and other roads east of Albuquerque, with a chart of area driving in recent years.
 
-  Maps and ranks the region's 25 highest approach-volume intersections, reports 2024 counts, and compares each location's rank and volume with 2019-2023 data to show changing traffic patterns.
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/7812/2025-TFM-BernCounty-East) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti) · [2024 Edition](https://files.abqinfo.com/maps/mrmpo-east-mountains-traffic-flows-2024.pdf)
 
-  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6386/2023-Top-25-Busiest-Intersections-PDF) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
+- [Albuquerque Metropolitan Area’s 25 Busiest Intersections (2025 Archived PDF)](https://files.abqinfo.com/maps/mrmpo-busiest-intersections-2025.pdf)
 
-- [Big I Approach Volumes, 1980-2024 (Archived PDF)](https://files.abqinfo.com/maps/mrmpo-big-i-approach-volumes-1980-2024.pdf)
+  Maps and lists the area’s 25 busiest intersections by 2025 weekday traffic. Several are clustered along Montgomery Boulevard, Paseo del Norte, and Coors Boulevard. The top 75 table has earlier years for comparison.
 
-  Charts observed average weekday traffic approaching Albuquerque's Big I from 1980 through 2024, showing long-term growth, year-to-year variation, pandemic-era decline, recent recovery, and the fitted historical trend.
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/7824/25-Busiest-Intersections-AMPA-2025) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti) · [2024 Edition](https://files.abqinfo.com/maps/mrmpo-busiest-intersections-2024.pdf)
 
-  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6378/Big-I-Approach-Volumes-Historic-to-Current-2023-PDF) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
+- [Big I Approach Volumes, 1980–2025 (Archived Image)](https://files.abqinfo.com/maps/mrmpo-big-i-approach-volumes-1980-2025.png)
+
+  Charts average weekday traffic entering Albuquerque’s Big I interchange from 1980 through 2025. It shows long-term growth to a 2019 peak, a drop in 2020, and a slight decline in 2025 after several years of recovery.
+
+  [Official MRCOG Image](https://www.mrcog-nm.gov/DocumentCenter/View/7818/BigI_Trnd8025HISTO) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
 
 - [Potential Road Diet Candidates Map (2025 Archived PDF)](https://files.abqinfo.com/maps/mrmpo-potential-road-diet-candidates-2025.pdf)
 

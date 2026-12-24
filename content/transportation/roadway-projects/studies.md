@@ -546,11 +546,11 @@ Transportation studies and reports.
 
   NMDOT’s Big I study page describes work at the I-25/I-40 interchange and links to the project’s interactive material. It belongs under studies until a defined implementation project and status are established.
 
-- [Big I Approach Volumes, 1980-2024 (Archived PDF)](https://files.abqinfo.com/maps/mrmpo-big-i-approach-volumes-1980-2024.pdf)
+- [Big I Approach Volumes, 1980–2025 (Archived Image)](https://files.abqinfo.com/maps/mrmpo-big-i-approach-volumes-1980-2025.png)
 
-  Charts observed average weekday traffic approaching Albuquerque's Big I from 1980 through 2024, providing a long-term traffic baseline for interpreting the current operations study and future interchange alternatives.
+  Charts average weekday traffic entering Albuquerque’s Big I interchange from 1980 through 2025. It shows long-term growth to a 2019 peak, a drop in 2020, and a slight decline in 2025 after several years of recovery.
 
-  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6378/Big-I-Approach-Volumes-Historic-to-Current-2023-PDF) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
+  [Official MRCOG Image](https://www.mrcog-nm.gov/DocumentCenter/View/7818/BigI_Trnd8025HISTO) · [Current Traffic-Flow Map Library](https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti)
 
 - [I-25 S-Curve Area Study](https://www.i25scurve.com/)
 
