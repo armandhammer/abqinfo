@@ -12,7 +12,7 @@
   ],
   "precedence_rule": "No newest-artifact precedence. Active until explicit authorized supersession.",
   "audit_artifact": "project-state/governance/audit-2026-09-27/artifact-audit.json",
-  "audit_sha256": "18c469789a68bec48a705eaf05b529749ac2ce1be9d76fc9be2e04d6969f6908",
+  "audit_sha256": "30ea782cdbac709bb40f044882a53f801fef377c4552bef84a226ba1531135eb",
   "entries": [
     {
       "governance_id": "authorization-profile-ordinary-review-large",
@@ -36913,6 +36913,39 @@
       "settled_decisions": [],
       "unresolved_gates": [],
       "implementation_status": "Exact two-object authorization; operational receipts are separate."
+    },
+    {
+      "governance_id": "owner-mcduffie-design-sheets-2026-12-24",
+      "category": "active owner decision",
+      "title": "City-supplied McDuffie design sheets",
+      "scope": {
+        "task_ids": [
+          "mcduffie-design-sheets-2026-12-24"
+        ],
+        "candidate_ids": [
+          "local-mcduffie-design-overview-sheets-2025"
+        ]
+      },
+      "authority": "Owner request and City source confirmation on 2026-12-24",
+      "decision_date": "2026-12-24",
+      "effective_date": "2026-12-24",
+      "state": "active",
+      "controlling_artifacts": [
+        {
+          "path": "project-state/governance/mcduffie-design-sheets-2026-12-24/authority.json",
+          "sha256": "027dd3c89699bc8b2b026bc3a4c50e8d449e7f22b34a5f6215861f49ad2d28b9",
+          "binding_pointers": [
+            "/"
+          ]
+        }
+      ],
+      "binding_requirement": "Add the exact City-provided McDuffie design sheets to the McDuffie-Twin Parks entry on Roadway Projects. Resolve the governance blocker. Do not review the rest of the site. Prepare an unmerged content PR for manual review.",
+      "required_actions": [],
+      "prohibited_actions": [],
+      "constraints": [],
+      "settled_decisions": [],
+      "unresolved_gates": [],
+      "implementation_status": "in_progress"
     }
   ]
 }

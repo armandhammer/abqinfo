@@ -40,6 +40,10 @@ Separate [Studies]({{< relref "studies.md" >}}) and [Speed Management]({{< relre
 
   Tracks neighborhood traffic-calming construction between Carlisle, Washington, Constitution, and Lomas. Work at Washington's Sunningdale and Constitution intersections finished in June 2026, with additional fully funded safety measures expected later in 2026.
 
+  [McDuffie-Twin Parks Design Overview Sheets (2025 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/current/cabq-mcduffie-twin-parks-design-overview-sheets-2025.pdf)
+
+  Five City-provided signing and striping sheets show traffic-calming layouts, pavement markings, signs, and crossings on Constitution Avenue and Washington Street. The sheets carry a May 2025 City Engineer and Design Review Committee approval.
+
 - [La Corrida Speed Cushions](https://www.cabq.gov/council/find-your-councilor/district-7/district-7-projects/traffic-street-improvements/la-corrida-traffic-calming-study)
 
   Records the completed traffic-calming project on La Corrida between Comanche and San Pedro. Speed cushions were installed in 2024 after an NTMP study documented speeding and cut-through traffic; final painting and striping followed in 2025.
