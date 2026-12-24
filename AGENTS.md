@@ -1,93 +1,91 @@
-# ABQInfo Codex Instructions
+# ABQInfo rulebook
 
-## Workflow Roles
+ABQInfo is a curated library of Albuquerque transportation, development, public works, map and city data records. It helps residents find useful official information that is hard to find elsewhere. A smaller, better collection beats a complete one.
 
-- ChatGPT is the project lead and handles planning, stage sequencing, and continuation prompts.
-- Codex is the implementation worker.
+These rules apply to any assistant working here (ChatGPT, Codex or Claude). When Ben's current request differs from them, follow the request.
 
-## Durable Project State
+## Adding a document or link
 
-- Mandatory governance for every substantive review, disposition, quality assessment, consolidation, archive, content/removal, placement/cross-listing or visitor-visible task: inspect repository state; freeze exact task population; resolve the complete active `project-state/governance-registry.json` with `scripts/project/Resolve-TaskGovernance.py`; review/implement under its immutable contract; freshness-check immediately before mutation; validate against that same contract at completion. Follow `project-state/governance-workflow.md`. CURRENT, memory, historical searches and relevance judgment cannot substitute for exhaustive registry resolution. Register new binding decisions in the same change. Active authority requires explicit authorized supersession; no chronology-based precedence. Pause before any conflicting implementation.
+Work only on the item you were asked about. Do not survey the rest of the source, build new scripts or write reports.
 
-- At the start of a task, inspect the current Git branch and working-tree state and read `project-state/CURRENT.md` when present. Read `project-state/checkpoint.json` and `project-state/active-run.json` only when they are relevant to the task.
-- `project-state/master-inventory.json` is authoritative project state, but do not read it wholesale by default. Use the repository's deterministic scripts or targeted parsing to retrieve only the candidate records or fields needed for the task. Load the full inventory only when a task explicitly requires full-inventory validation, regeneration, or another operation that inherently needs the complete file.
-- Do not pull, rebase, merge, or otherwise reconcile with `origin/main` merely as startup housekeeping. Compare with `origin/main` when needed for the task and preserve the current worktree and branch state.
-- Use the repository's deterministic PowerShell and Python scripts for crawling, downloading, hashing, extraction, deduplication, inventory updates, link checks, and Hugo validation whenever possible.
-- Treat Legistar attachments as versioned delivery wrappers, not automatically distinct documents: compare hashes and extracted/rendered substantive content with existing City-source copies. A Legistar copy may prepend only Council bill, enactment, routing, signature, or agenda pages to an otherwise identical underlying document; retain one canonical original and document the wrapper relationship rather than archiving both.
-- Missing-minutes agenda policy: after a recorded exhaustive official-source review finds no approved minutes for a meeting, ABQInfo may preserve a verified original official agenda. Label it “Agenda (approved minutes not located)” or equivalent, link the official source, preserve the meeting date, and never present it as minutes or a substitute. Do not archive agendas for officially cancelled or no-quorum meetings, or when an approved-minutes original is available.
-- Save inventory status changes immediately and checkpoint meaningful progress throughout a batch so an interrupted task can resume without reconstructing prior work.
-- Preserve unrelated user files and changes, including the untracked `backups/` directory.
+**1. Look for duplicates.** Run `python scripts/abqinfo.py find "<file or URL>"`. It compares the exact file, the link and the title with everything already reviewed, and shows earlier decisions.
 
-## Batch and Pull Request Expectations
+- Same file or link already on the site: stop and tell Ben where it is.
+- Same file already archived but not on the site: reuse the archived copy and its record `id`. Do not upload it again.
+- Similar titles: open the likely ones. Watch for another edition, a draft of a final, a chapter of a complete report, or a City Council (Legistar) copy that only adds cover pages. Keep the best complete version. Keep an older edition only if it is useful as history, and label it.
+- Skipped before: tell Ben the earlier reason.
 
-- When the owner explicitly requests adding an identified map, document or link and supplies its exact URL or file, editorial inclusion is already approved. Follow [the owner-approved addition procedure](project-state/owner-supplied-document-workflow.md): determine placement, close cross-references and a neutral description; perform targeted identity, usability and provenance checks; prepare an OPEN UNMERGED content PR. This exact population satisfies batch size. Within this class only, do not independently re-adjudicate mission-worthiness, information density, standalone value or admission, require exhaustive PDF/entire-family review beyond factual need, or send the settled inclusion question back for review. Complete required scope/quality schemas with concise factual evidence and the explicit owner authorization, accurately identifying checks performed. The registered scoped supersessions are in [the October 14 authority](project-state/governance/owner-approved-addition-workflow-2026-10-14/authority.json). All other rules below remain binding; a specific conflict with a settled exclusion/canonical-family decision requires explicit handling before mutation. Requests to find, evaluate, review or decide whether to add retain ordinary editorial gates. Owner-supplied review-only 1–3-document intake retains the existing bounded procedure.
+**2. Decide whether it is useful.** Open the document and read enough to describe it accurately. Look at the pages when there is little text. It needs a yes to both questions:
 
-- Mission scope is a mandatory prerequisite to approval, archive preparation, backlog ranking, or any visible/static addition. An approved record must carry a structured `scope_assessment` that records: geographic/institutional scope; a specific, material Albuquerque connection; ABQInfo public-information value; an explicit exclusion test explaining why general context is insufficient; a final scope decision; and a substantive rationale. Provenance, authenticity, quality, family coherence, archive readiness, or a plausible page may not substitute for this determination.
-- The positive scope gate also applies to `downloading`, `downloaded`, `parsed`, `description drafted`, `placement assigned`, `implemented`, and `validated`; a newly reviewed or changed record cannot enter or remain in any of these states without `final_scope_decision = passes_both_gates` and the complete assessment. The exact 2026-09-23 frozen legacy registry allows only unchanged historical `placement assigned`, `implemented`, and `validated` rows with their original status and update timestamp to validate without retrospective assessments. It is not a route for new review or state transitions; any change to one of those rows requires positive scope first.
-- Apply two independent gates before approval: (1) the record must substantially concern Albuquerque, a City entity/service/project/facility/policy/expenditure/regulation/decision, or a regional/state/federal matter with a specific and material Albuquerque component; and (2) it must materially help a reader understand a core ABQInfo public-information subject. Statewide applicability, agency jurisdiction, an interstate passing through Albuquerque, incidental references/maps/statistics, or generic contextual usefulness do not satisfy the first gate. Geographic connection alone, peripheral technical-operational material, transactional paperwork, generic templates, or trivial material do not satisfy the second gate.
-- Ask whether a reasonable ABQInfo user gains meaningful Albuquerque public-policy or infrastructure information here beyond what is naturally available from the originating agency. If the answer is not substantive, exclude the record or require human review. Backlog ranking begins only after a positive scope decision; archive readiness ranks eligible work and never establishes eligibility.
-- Mission-scope review has exactly three outcomes: `passes_both_gates`; a definitive scope exclusion; or `requires_human_scope_review`. Use the last outcome only for a genuine borderline: a specific material Albuquerque connection and credible public-information value exist, but usefulness/significance is close enough that editorial judgment should control. Clearly irrelevant, generic, statewide, transactional, trivial, or merely contextual material must be excluded directly, not sent to human scope review.
-- A borderline record must use inventory status `requires human review`, `review_reason = mission_scope_borderline`, and a structured scope assessment with title, publisher, date, geographic/institutional scope, specific Albuquerque connection, potential public-information value, why it does not confidently pass, why it does not clearly fail, proposed page/section if admitted, recommended default disposition, and substantive rationale. It cannot advance to an eligible publication state until a human disposition is durably applied.
-- Maintain `project-state/discovery/mission-scope-borderline-human-review-queue.json` as the exclusive queue for unresolved `mission_scope_borderline` records. Do not mix privacy, provenance, version/finality, legal-status, source-recovery, or other human-review reasons. Continue ordinary work below 20 unresolved cases; at 20, stop adding scope-borderline cases and make that 20-record review batch the next user-facing decision task. Surface a smaller batch only when it resolves the active family or no other productive ungated work remains.
-- Provenance, authenticity, successful parsing, archival verification, and a well-written description are necessary but do not establish that a document deserves a separate public-facing entry. Before any static document is approved for visible publication, record and validate a `quality_assessment` covering visual inspection, measured page/text content, standalone public value, information density, series/component relationships, intended publication form, and a substantive rationale.
-- Do not publish administrative scraps, context-free requests, skeletal summaries, or serial fragments as standalone entries merely because they are authoritative. A one- or two-page text document with fewer than 250 extractable words requires an explicit limited-content exception; maps, forms, legal instruments, and dense visual or tabular records may qualify when their distinct use is documented.
-- Review every component or serial document against its complete family before publication. Prefer one curated, chronological or program-level master historical record when several short official files are meaningful mainly together. Preserve the byte-identical originals and their individual provenance in R2 and inventory history even when the public site presents a consolidated master record.
+- Is it specifically about Albuquerque? A state or regional document needs a substantial Albuquerque part. A passing mention is not enough.
+- Would a resident learn something worth knowing about a project, plan, rule, cost, condition or decision?
 
-- A normal content PR should be a substantial coherent batch, generally 15-30 visible additions across 3-8 appropriate pages. Do not stop after one small source cluster unless a genuine technical, authorization, storage, or usage boundary requires it.
-- A static document must be archived to R2 and its public archive download verified (exact size and SHA-256, plus authoritative-source provenance) before it is added to any site page. Retain the official source link alongside the archive link. The only exception is content that cannot meaningfully be archived as a document, such as a live ArcGIS web map or another genuinely live official service; label and link those as live sources rather than treating them as archived records.
-- Never open or describe a content PR as site-ready when it contains a direct-source-only static document. If archival is not authorized or cannot be completed, keep the item inventory-only and state that blocker.
-- Any addition, removal, substantive rewrite, heading or section rename, move, canonical-page change, cross-listing change, or other change visible to a normal site visitor must be presented in a PR for the user's manual review and approval before merge. Codex must not autonomously merge or deploy a PR with visible site-content changes, even when checks and preview pass or the content category is routine. Historical autonomous-content-merge instructions do not override this rule. Background-only changes to agent instructions, project state, inventory, tracking, logs, scripts, or validation machinery do not require a user-facing content PR solely because those files changed.
-- A site-content PR description is a manual editorial review aid, not a repository change log. In concise human-readable UTF-8 Markdown with actual newline characters, identify exactly what changed visibly, where, and why when useful. For each modified page, name the visible addition, removal, rewrite, rename, move, or cross-listing with its actual heading and document titles. Avoid generic counts or descriptions. Do not enumerate routine background files or metadata unless they materially explain a visible change; those remain available in Git history and the Files tab.
-- For each modified public page in an unmerged content PR, give a direct link to the changed page on the verified non-production review deployment, preferably with a working changed-section anchor. The link must open the changed page rather than the preview homepage. Use a production `https://abqinfo.com/` page URL only after the change is live or when no functioning preview URL is available, and explain that limitation.
-- Before creating or editing a PR, construct its description in a real Markdown file, validate it with `scripts/project/Test-PullRequestDescription.ps1`, and submit it with `gh pr create --body-file <file>` or `gh pr edit --body-file <file>`. Do not embed an escaped multi-line body in a command-line string.
-- Distinguish inventory-only work from visible site changes. Report R2 uploads, exact added storage, size warnings, validation results, and unresolved items.
-- After a visible site-content PR is prepared and its preview verified, stop for the user's manual PR review. Merge, deployment, and production verification require the user's subsequent approval. Background-only, non-visible work may follow its otherwise applicable workflow rules.
+Usually skip: routine agendas and notices, blank forms and templates, procurement paperwork, press releases, navigation pages, single amendment sheets, cover letters, generic guidance, fragments that make no sense alone, and PDFs that only say "Please wait". Short documents are fine when they carry real substance, such as a map, a signed decision or a data table.
 
-## Required End-of-Task Report
+If it is useful, continue. If it is a clear duplicate, record it and tell Ben. If Ben asked for it and it looks unhelpful, explain why in a sentence or two and ask before skipping it. When you are finding documents yourself, skip the unhelpful ones and record the reason.
 
-At the end of a substantive task, Codex should report what it completed, commits and artifacts created, validation performed, unresolved blockers or issues, and the recommended next type of work and model/reasoning level when useful. Codex should not generate a copy-and-paste continuation prompt.
+**3. Choose the section.** Use [the section guide](project-state/section-guide.md). Put it under an existing heading beside related records. List it on a second page only when readers of that page would clearly look for it there.
 
-## Interruption and Usage-Limit Resilience
+**4. Archive it.** Upload the unchanged original, then link both the archived copy and the official source:
 
-Assume any Codex session may terminate without warning because of usage limits, terminal interruption, or account switching.
+`./scripts/upload-r2-document.ps1 -SourcePath "<file>" -ObjectKey "<section>/<page>/<agency>-<short-title>-<year>.pdf"`
 
-- Do not accumulate substantial completed work only in conversational context.
-- During substantive multi-step work, persist completed decisions, findings, progress, and remaining work to the appropriate repository artifact at natural checkpoints.
-- Before beginning a long or high-reasoning stage, ensure the preceding stage is durably saved.
-- Save authoritative inventory changes promptly rather than deferring a large set of completed decisions until the end of the session.
-- When a coherent stage is complete and the repository state is suitable for a commit, prefer a small logical checkpoint commit rather than waiting until the entire multi-stage task is finished.
-- Do not create noisy commits for trivial intermediate edits; checkpoint at meaningful, internally consistent boundaries.
-- Repository state must be sufficient for a resumed session to determine what is complete, what remains, and what should not be repeated without relying on prior conversational context.
-- Treat conversational context as disposable and repository artifacts as durable project memory.
-## Model and Stage Handoffs
+A request to add a specific document covers this one upload. The script refuses to overwrite a file, upload an exact duplicate or pass the storage limit. Never delete or replace archived files without asking. Files over 100 MB need Ben's approval. Live maps, dashboards and web pages are linked, not archived.
 
-For work that naturally divides into stages with materially different reasoning needs, use the least expensive appropriate model and reasoning level for each stage rather than carrying one model through the entire workflow.
+**5. Write the entry.** Follow the format of the entries around it:
 
-At the end of a stage, stop before beginning work that would materially benefit from a different model or reasoning level.
+```markdown
+- [Title in Title Case (2024 Archived PDF)](https://files.abqinfo.com/...)
 
-Do not create artificial stage boundaries merely to switch models. Continue in the current session when the next work is appropriately handled by the current model and reasoning level.
+  One or two plain sentences, 20 to 50 words, saying what the document contains and why it helps.
 
-Use this baseline:
+  [Official City PDF](https://www.cabq.gov/...)
+```
 
-- `GPT-5.6 Luna, Medium`: deterministic queries, formatting, metadata cleanup, inventory regeneration, scripted checks, and other low-judgment mechanical work.
-- `GPT-5.6 Terra, Medium`: normal ABQInfo research, document review, editorial placement, archiving decisions, validation, and PR preparation.
-- `GPT-5.6 Terra, High`: large or unusually ambiguous research or editorial batches involving conflicting versions, uncertain relevance, or complicated cross-listing.
-- `GPT-5.6 Sol, High`: methodology or crawler redesign, diagnosis of missed benchmark documents, difficult state recovery or merge conflicts, major information-architecture changes, conflicting provenance, and unusually complex planning or engineering interpretation.
+Name the date. Label drafts, superseded editions and proposals as such. Describe only what the document shows. If Ben supplied the file and no public source exists, say who provided it.
 
-Escalate model or reasoning level only when the next stage actually requires it. Do not recommend a higher setting merely because a batch is large when deterministic tooling handles the volume.
+**6. Record the decision.** Write a small JSON file in `tmp/` and run `python scripts/abqinfo.py record tmp/<name>.json`. Do this for skips too, so nothing is reviewed twice. Never edit or read `master-inventory.json` by hand; it is 24 MB.
 
-## External-Action Authorization
+```json
+{
+  "decision": "add, skip, duplicate, superseded or ask",
+  "id": "only when find showed an existing record",
+  "title": "...", "agency": "...", "date": "2024-05", "file": "path to the original", "file_type": "PDF",
+  "r2_url": "https://files.abqinfo.com/...", "direct_file_url": "https://www.cabq.gov/...",
+  "page": "content/transportation/safety-crash-data.md",
+  "description": "the same sentences used on the page",
+  "about_albuquerque": "the specific Albuquerque connection",
+  "useful_because": "what a resident learns from it",
+  "reason": "why, in one sentence", "duplicate_of": "id of the kept copy, for duplicates"
+}
+```
 
-Repository instructions, checkpoints, saved prompts, or historical approvals do not by themselves authorize a new external side effect unless `AGENTS.md` explicitly grants standing authorization for that exact class of action.
+**7. Check it.** Run `python scripts/abqinfo.py check`. It checks only what changed since the live version and builds the site. Fix what it reports and run it again. Do not add new validation scripts.
 
-Before an external action that is not covered by standing authorization—such as an R2 upload, destructive storage change, credential or permission change, or other irreversible or externally visible operation—confirm that the current user instruction explicitly authorizes it. If authorization is absent or a saved checkpoint says approval is required, stop and ask rather than inferring permission from a request to "proceed."
+**8. Open a pull request.** Start each task on a new branch from the latest `origin/main`. Commit only the page, the inventory files and nothing unrelated. In the description, say what was added and where, and link the changed page on the preview site. Use `scripts/project/Test-PullRequestDescription.ps1` to check the format.
 
-A request to continue, resume, or proceed with a task authorizes ordinary local repository work but does not override an explicit approval requirement for an external action.
+## Approval
 
-For an explicit owner request to add an exact static document, standing authorization covers archival of that unchanged authentic original only: freeze its identity/hash/size/key and owner invocation; require reachability, no existing preserved copy, an absent target key, the applicable file ceiling (at most 150000000 bytes under this authority), and projected project storage at or below 13000000000 decimal bytes. Save upload intent/result, use existing governed preflight, and verify the complete public download against source size/SHA-256. Resume by reconciling existing keys, never repeating a PUT. No overwrite, deletion, compression/substitution, capacity circumvention, other-file upload or live-application mirroring is authorized. Other protected actions and manual content-PR merge/deployment approval remain required.
+- Ben approves every change visitors can see. Leave the pull request open and never merge it yourself.
+- Ask before deleting anything from the site or the archive, changing credentials, or spending money.
+- After Ben merges, no follow-up paperwork is needed.
 
-## Autonomous background campaign entrypoint
+## Other content rules
 
-Read `project-state/campaign-workflow.md`, `project-state/active-campaign.json` and its referenced profile/campaign before launching or resuming background work. Persist each family and every external-mutation intent/result. The standing project-storage ceiling is **13000000000 decimal bytes** in `project-state/r2-storage-policy.json`; authorized campaign objects remain **150000000 bytes** maximum. Never delete or overwrite R2 objects for capacity. Profiles do not authorize unrelated future external effects; preserve the recorded current campaign authorization through interruption and verify its scope on resume. No visitor-visible work or protected/human-review family entry is permitted by a background profile.
+- Projects from the current year and the five before it are recent. Older ones are past.
+- Prefer approved minutes. Use an agenda only when no approved minutes can be found, and label it "Agenda (approved minutes not located)". Never use agendas for cancelled meetings.
+- For TIP and STIP programs, keep every formally adopted document. Keep other snapshots only when the data really changed.
+- Group short records that only make sense together under one entry.
+- Include a contact only when the source names that person or address for that specific, current project.
+- Put a page's contents ahead of its paperwork: no notes to visitors about internal reviews or checks.
 
-For an owner-invoked `ordinary-review-large` campaign, standing authorization covers the exact profile's eligible unchanged-original R2 uploads at or below 150000000 bytes under the project ceiling, exact full public-byte verification, and background-only Git integration and reconciliation of main/planning-snapshot. An invocation can be short because this section and the profile define the bounded effects. Save the invocation authority and immutable population before any mutation; recovery continues that same authorization. A saved profile or queue alone does not launch a new campaign. Publication, protected review, destructive storage, credentials, or effects outside this class still require explicit authorization.
+## Batches and searching for new documents
+
+Use the same steps for each item, with up to about 20 items per pull request. When asked to search a source, agree on the source first, skip what `find` already knows, and record every skip.
+
+## Files
+
+- `content/`: the site pages.
+- `project-state/`: see [its README](project-state/README.md). `CURRENT.md` lists open work.
+- `tmp/`, `research/`, `backups/`: local working files, not committed.
+- The process used before December 24, 2026 is in Git history at commit `5edcd2f8`. Do not load it or bring it back unless Ben asks.
