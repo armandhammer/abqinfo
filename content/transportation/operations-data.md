@@ -42,6 +42,18 @@ Regional roadway operations, traffic analysis, incident management, and intellig
 
   Displays weekly updated operational status for City streetlights using vendor data, helping users examine working and non-working assets while the City expands integration with PNM work-order information.
 
+- [Downtown Parking Operations and Financial Review (2002 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-17429d7a-city-of-albuquerque-parking-system-review-parking-operations-and-financial-review-october-20.pdf)
+
+  Reviews Albuquerque’s public parking system as of October 2002, including Downtown supply, occupancy, rates, maintenance, and debt. The survey found 18,592 spaces with about 55 percent occupied, and the consultant compares options for managing and funding the system.
+
+  [Official City Record](https://www.cabq.gov/council/documents/completed-reports-studies/parking.pdf/view)
+
+- [Cruising Task Force Findings and Recommendations (2018 Archived PDF)](https://files.abqinfo.com/transportation/cabq-cruising-task-force-final-report-2018.pdf)
+
+  Presents the City Council task force’s April 2018 findings on cruising in Albuquerque, including its history and regulation. It recommends repealing the cruising ordinance and addressing unsafe driving through traffic laws, enforcement, public education, and event coordination.
+
+  [Official City PDF](https://www.cabq.gov/council/documents/cruising-task-force-final-report_.pdf)
+
 ## Signal Operations and Crossing Controls
 
 - [Stop Sign Reconfiguration Proposal for Raynolds and Barelas (2008 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/cabq-raynolds-barelas-stop-sign-reconfiguration-proposal-2008.pdf)
@@ -61,6 +73,12 @@ Regional roadway operations, traffic analysis, incident management, and intellig
   Explains how pedestrians, bicyclists, and drivers use the HAWK crossing signal at Lomas Boulevard and Alvarado Drive, including beacon phases, countdown indications, and the median restart button.
 
   [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/hawk-trifold-1.pdf)
+
+- [Alameda Boulevard Adaptive Signal Study Findings (2013 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/source-ac5275bc-findings-from-alameda-boulevard-adaptive-traffic-signal-study.pdf)
+
+  Compares travel before and after Bernalillo County activated seven adaptive traffic signals on Alameda Boulevard between Loretta Drive and Second Street. Average peak-period travel time fell 10.5 percent, with most improvement in the busiest commuting direction.
+
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2072/Findings-from-Alameda-Boulevard-Adaptive-Traffic-Signal-Study-PDF)
 
 ## Bernalillo County Street Operations
 
@@ -159,6 +177,12 @@ Regional roadway operations, traffic analysis, incident management, and intellig
 - [Congestion Management Process Archives](https://www.mrcog-nm.gov/575/CMP-Archives)
 
   Preserves regional corridor rankings, congestion profiles, strategy matrices, network maps, commuting studies, transit travel-time analysis, adaptive-signal findings, and related Albuquerque-area congestion-management work dating to 2008.
+
+- [Traffic Growth and Changing Patterns Across Bernalillo County and Rio Rancho (2015 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/source-a749e1d0-an-examination-of-vmt-growth-and-changing-traffic-patterns-across-bernalillo-county-and-ri.pdf)
+
+  Analyzes traffic by area, river crossing, and major corridor from 2000 through 2012. It finds that nearly all corridors east of the Rio Grande carried less traffic in 2012, except Interstate 40, while west-side corridor volumes were roughly unchanged.
+
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2070/An-Examination-of-VMT-Growth-and-Changing-Traffic-Patterns-Across-Bernalillo-County-and-Rio-Rancho-PDF)
 
 ### Historical Traffic-Flow Map Archives
 

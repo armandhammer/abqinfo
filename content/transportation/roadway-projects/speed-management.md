@@ -90,6 +90,12 @@ Traffic calming and speed management initiatives.
 
   [Official City PDF](https://www.cabq.gov/council/documents/ntmp-rancho-sereno-public-meeting-2-slides.pdf)
 
+- [Four Hills Speed Hump Evaluation Study (2007 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/speed-management/cabq-d8f7ec08-four-hills-speed-hump-evaluation-study-final-report-july-2007.pdf)
+
+  Evaluates speed humps installed in Four Hills in 2004 and 2005, weighing crash reductions against delays to emergency vehicles. The consultant’s July 2007 report recommends removing 12 of 21 humps and using medians, striping, and other traffic-calming measures.
+
+  [Official City Record](https://www.cabq.gov/council/documents/four-hills-speed-hump-studies/fourhillsreport.pdf/view)
+
 ### Policy Archive
 
 - [Neighborhood Traffic Management Program Policy Manual (2015)](https://files.abqinfo.com/transportation/roadway-projects/speed-management/cabq-ntmp-policy-manual-2015.pdf)

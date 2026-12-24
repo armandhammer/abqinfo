@@ -8,6 +8,14 @@ Historical area, sector, and community plans that explain how Albuquerque neighb
 
   Maintains the City’s current reference index for adopted historical plans. ABQInfo preserves selected complete plans and adoption records whose context remains independently useful.
 
+## Earlier Comprehensive Plan
+
+- [Albuquerque/Bernalillo County Comprehensive Plan (1988, Amended Through 2002 Archived PDF)](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-2f5e70d5-albuquerque-bernalillo-county-comprehensive-plan-as-adopted-1988-and-amended-through-january.pdf)
+
+  Contains the complete joint City and County plan adopted in 1988, with amendments through January 2002. Its goals and policies guided land use, transportation, environmental protection, and public services before later editions replaced it.
+
+  [Official City Record](https://www.cabq.gov/council/documents/Volcano%20Heights%20Sector%20Development%20Plan/abq_comp_plan.pdf/view)
+
 ## Citywide Growth Strategy
 
 The Planned Growth Strategy is a historical City and County study of future growth in Albuquerque and Bernalillo County. It examines development patterns and land-use alternatives alongside infrastructure costs, public services, level-of-service standards, finance, regulatory approaches, and City/County responsibilities. It is a planning-history record, not a statement of current zoning rules.
@@ -78,6 +86,22 @@ The broader Planned Growth Strategy study is historical planning analysis. These
   Documents Near Heights land use, transportation, housing, economic conditions, community facilities, public engagement, proposed projects, policy priorities, and performance metrics across the International District, Nob Hill, university area, and surrounding neighborhoods.
 
   [Current City CPA Assessment Page](https://www.cabq.gov/planning/urban-design-development/community-planning-area-assessments/community-planning-areas) · [Internet Archive Capture of Former City PDF](https://web.archive.org/web/20250321070350if_/https://documents.cabq.gov/planning/environmental-planning-commission/Nov10_2022/Agenda%202_NH%20CPA_Assessment_Report-FIN.pdf)
+
+## La Cueva
+
+- [La Cueva Sector Development Plan (2000 Archived PDF)](https://files.abqinfo.com/development-land-use/area-sector-plans/cabq-eb96077b-la-cueva-sector-development-plan-june-2000.pdf)
+
+  Covers 656 acres in North Albuquerque Acres around La Cueva High School. The plan, approved by City Council in June 2000, addresses zoning, subdivision rules, streets, trails, drainage, utilities, and how to pay for infrastructure.
+
+  [Official City Record](https://www.cabq.gov/council/documents/form-based-code/lacueva.pdf/view)
+
+## Uptown
+
+- [Uptown Sector Development Plan (2009 Archived PDF)](https://files.abqinfo.com/development-land-use/area-sector-plans/source-2aa87993-uptown-sector-development-plan-adopted-plan-february-2009.pdf)
+
+  Sets the zoning, building design, open space, parking, and pedestrian standards adopted for Uptown in 2009. This complete early edition does not include later amendments through 2013, and the plan has since been repealed.
+
+  [Official City Record](https://www.cabq.gov/council/documents/uptown-documents/uptown_sdp_adopted_plan_2_4_09.pdf/view)
 
 ## Sunport Commerce Center
 

@@ -106,6 +106,12 @@ Project contacts: Dan McGregor, [dmcgregor@bernco.gov](mailto:dmcgregor@bernco.g
 
   [Official City climate-plan hub](https://www.cabq.gov/sustainability/climate-action-plan) · [Official City PDF](https://www.cabq.gov/sustainability/documents/ccap_-2023-community-scale-greenhouse-gas-inventory_accessible.pdf)
 
+- [City of Albuquerque Greenhouse Gas Inventory (2020 Archived PDF)](https://files.abqinfo.com/city-data/climate-environment/cabq-5bd345e0-city-of-albuquerque-greenhouse-gas-inventory.pdf)
+
+  Measures emissions within Albuquerque from 2008 through 2017 for buildings, transportation, and waste. It reports about 5.8 million metric tons in 2017, or 10.37 per resident, with little overall change during the period.
+
+  [Official City PDF](https://www.cabq.gov/sustainability/documents/city-of-albuquerque-ghg-inventory-3.pdf)
+
 ## Albuquerque Energy Council Meeting Records
 
 The City-hosted records below are arranged chronologically. Entries labeled **Agenda (approved minutes not located)** preserve the surviving official agenda after an exhaustive official-source review did not locate approved minutes; they are not minutes and do not establish that a meeting occurred.
