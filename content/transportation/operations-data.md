@@ -42,7 +42,7 @@ Regional roadway operations, traffic analysis, incident management, and intellig
 
   Displays weekly updated operational status for City streetlights using vendor data, helping users examine working and non-working assets while the City expands integration with PNM work-order information.
 
-- [Downtown Parking Operations and Financial Review (2002 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-17429d7a-city-of-albuquerque-parking-system-review-parking-operations-and-financial-review-october-20.pdf)
+- [Downtown Parking Operations and Financial Review (2002 Archived PDF)](https://files.abqinfo.com/city-data/public-safety-data/cabq-downtown-parking-operations-financial-review-2002.pdf)
 
   Reviews Albuquerque’s public parking system as of October 2002, including Downtown supply, occupancy, rates, maintenance, and debt. The survey found 18,592 spaces with about 55 percent occupied, and the consultant compares options for managing and funding the system.
 
@@ -74,7 +74,7 @@ Regional roadway operations, traffic analysis, incident management, and intellig
 
   [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/hawk-trifold-1.pdf)
 
-- [Alameda Boulevard Adaptive Signal Study Findings (2013 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/source-ac5275bc-findings-from-alameda-boulevard-adaptive-traffic-signal-study.pdf)
+- [Alameda Boulevard Adaptive Signal Study Findings (2013 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/mrcog-alameda-boulevard-adaptive-signal-study-2013.pdf)
 
   Compares travel before and after Bernalillo County activated seven adaptive traffic signals on Alameda Boulevard between Loretta Drive and Second Street. Average peak-period travel time fell 10.5 percent, with most improvement in the busiest commuting direction.
 
@@ -178,7 +178,7 @@ Regional roadway operations, traffic analysis, incident management, and intellig
 
   Preserves regional corridor rankings, congestion profiles, strategy matrices, network maps, commuting studies, transit travel-time analysis, adaptive-signal findings, and related Albuquerque-area congestion-management work dating to 2008.
 
-- [Traffic Growth and Changing Patterns Across Bernalillo County and Rio Rancho (2015 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/source-a749e1d0-an-examination-of-vmt-growth-and-changing-traffic-patterns-across-bernalillo-county-and-ri.pdf)
+- [Traffic Growth and Changing Patterns Across Bernalillo County and Rio Rancho (2015 Archived PDF)](https://files.abqinfo.com/transportation/operations-data/mrcog-traffic-growth-changing-patterns-2015.pdf)
 
   Analyzes traffic by area, river crossing, and major corridor from 2000 through 2012. It finds that nearly all corridors east of the Rio Grande carried less traffic in 2012, except Interstate 40, while west-side corridor volumes were roughly unchanged.
 

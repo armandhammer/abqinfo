@@ -98,7 +98,7 @@ Citywide indicator reports and resident surveys preserve how Albuquerque measure
 
   Reports an August 2020 telephone survey of 303 adult residents about City services, COVID-19 response, crime, safety, the economy, community priorities, and Albuquerque’s overall direction.
 
-- [2014 Albuquerque Citizens’ Perception Survey (Archived PDF)](https://files.abqinfo.com/city-data/city-progress-surveys/source-39b907a6-citizens-perception-survey-april-2014.pdf)
+- [2014 Albuquerque Citizens’ Perception Survey (Archived PDF)](https://files.abqinfo.com/city-data/city-progress-surveys/cabq-citizens-perception-survey-2014.pdf)
 
   Reports an April 2014 telephone survey of 416 Albuquerque adults about quality of life, neighborhood and Downtown safety, City services, police, fire response, and future priorities, with some comparisons to 2011 results and the full questionnaire.
 

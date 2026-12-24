@@ -34,11 +34,11 @@ Projects dated from 2021 through 2026 are grouped as recent. Projects from 2020 
 
 The following records were supplied directly by the City of Albuquerque.
 
-- [MLK Avenue Separated Bicycle Lane Pilot Engineering Fee Proposal (July 31, 2025 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/mlk-p720700-ntp-21-9.pdf)
+- [MLK Avenue Separated Bicycle Lane Pilot Engineering Fee Proposal (July 31, 2025 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/cabq-mlk-bike-lane-engineering-fee-proposal-2025.pdf)
 
   WSP estimates engineering fees of $83,962.94 before applicable gross receipts tax for the pilot, with staff hours, rates, labor multiplier and reimbursables. The document records a fee proposal.
 
-- [MLK Avenue Separated Bicycle Lane Pilot Construction Plans (2025, Engineer-Signed PDF)](https://files.abqinfo.com/transportation/bicycling/projects/mlk-788890-production-signed.pdf)
+- [MLK Avenue Separated Bicycle Lane Pilot Construction Plans (2025, Engineer-Signed PDF)](https://files.abqinfo.com/transportation/bicycling/projects/cabq-mlk-bike-lane-construction-plans-2025.pdf)
 
   Engineer-signed construction drawings for City project 788890 show delineators, protected intersections, bus-stop treatments, striping and signage between Arno Street and Oak Street. The City construction-approval block on the cover is blank.
 
@@ -46,7 +46,7 @@ The following records were supplied directly by the City of Albuquerque.
 
   San Bar quotes $12,695.45 for estimated delineation and pavement-marking work between Arno and Edith, including parking stops, flexible markers and thermoplastic markings. The acceptance fields are blank.
 
-- [MLK Avenue Separated Bicycle Lane Pilot Payment Application (November 9, 2026 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/mlk-payment-application-353270.pdf)
+- [MLK Avenue Separated Bicycle Lane Pilot Payment Application (November 9, 2026 PDF)](https://files.abqinfo.com/transportation/bicycling/projects/cabq-mlk-bike-lane-payment-application-2026-11.pdf)
 
   RoadSafe requests $79,871.64 for project 788890 under purchase order P750300. The application includes annotated quantity questions and blank City recommendation and approval fields; whether payment was authorized or made remains unconfirmed.
 

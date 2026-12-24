@@ -50,7 +50,7 @@ title: "Safety & Crash Data"
 
   Collects historical Albuquerque metropolitan crash and safety reports, including Bernalillo County pedestrian and bicycle analysis covering crash severity, locations, timing, people involved, and reported contributing factors.
 
-- [Vision Zero Executive Order (2019 Archived PDF)](https://files.abqinfo.com/transportation/safety-crash-data/cabq-af3e21b6afd5f99b-executive-order-vision-zero-pledge-to-end-traffic-fatalities-and-severe-injuries.pdf)
+- [Vision Zero Executive Order (2019 Archived PDF)](https://files.abqinfo.com/transportation/safety-crash-data/cabq-vision-zero-executive-order-2019.pdf)
 
   Commits Albuquerque to Vision Zero, the goal of ending traffic deaths and severe injuries. The order, signed by the mayor on May 15, 2019, creates a task force and requires a completed action plan by May 18, 2020.
 
@@ -200,7 +200,7 @@ title: "Safety & Crash Data"
 
   [Official APS PDF](https://www.aps.edu/capital-master-plan/documents/website-updates/vision-zero/superintendent-letter)
 
-- [Albuquerque Middle and High School Zone Active Timings (Archived PDF)](https://files.abqinfo.com/transportation/safety-crash-data/abq-middle-high-school-zone-active-timings-ipra-fade828a553f.pdf)
+- [Albuquerque Middle and High School Zone Active Timings (Archived PDF)](https://files.abqinfo.com/transportation/safety-crash-data/cabq-middle-high-school-zone-active-timings.pdf)
 
   Provides Albuquerque middle and high school zone flasher schedules, including activation times, locations, shared-school schedules, and operational notes. Obtained through an Inspection of Public Records Act (IPRA) request, this 33-page record is archived unchanged by ABQInfo. The PDF identifies no issuing agency or single effective date.
 

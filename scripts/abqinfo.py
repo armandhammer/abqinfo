@@ -37,6 +37,21 @@ STOP = set('the a an of and for to in on at by with from pdf archived document d
            'albuquerque cabq www https http gov com org file files final'.split())
 
 
+# Codes, database numbers and filler words that do not help a reader.
+BAD_NAME = re.compile(r'(?<![0-9a-z])(?=[0-9a-f]*[a-f])(?=[0-9a-f]*\d)[0-9a-f]{8,}(?![0-9a-z])|\d{6,}'
+                      r'|(?<![a-z])(src|onbase|undated|untitled|program-document|final-final)(?![a-z])|[^a-z0-9./-]')
+RENAME_FIELDS = {'r2_url', 'r2_key', 'processing_notes', 'updated_at'}
+
+
+def name_problem(key):
+    name = key.rsplit('/', 1)[-1]
+    found = BAD_NAME.search(key)
+    if found:
+        return 'Unclear file name (' + found.group() + '): ' + name
+    if len(name) > 100:
+        return 'File name is over 100 characters: ' + name
+
+
 def load(path):
     return json.loads(path.read_text(encoding='utf-8-sig'))
 
@@ -293,6 +308,45 @@ def record(args):
         save(R2, r2)
 
 
+def name(args):
+    problem = name_problem(args.key)
+    if problem:
+        raise SystemExit(problem + '. Use <agency>-<short-title>-<year>.')
+
+
+def rename(args):
+    """Point records and pages at clearer copies already uploaded with -Renaming. Old copies stay in place."""
+    names = json.loads(Path(args.file).read_text(encoding='utf-8-sig'))
+    inventory, r2, now = load(INVENTORY), load(R2), datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z')
+    objects = {o['key']: o for o in r2['objects']}
+    for old, new in names.items():
+        if name_problem(new):
+            raise SystemExit(name_problem(new))
+        with request(ARCHIVE + new, 'HEAD') as head:
+            size, etag = int(head.headers['Content-Length']), head.headers.get('ETag', '').strip('"')
+        if size != objects[old]['size_bytes']:
+            raise SystemExit('The copy differs from the original: ' + new)
+        if new not in objects:
+            objects[new] = {**objects[old], 'key': new, 'last_modified': now, 'etag': etag, 'public_url': ARCHIVE + new}
+            r2['objects'].append(objects[new])
+        for row in inventory['candidates']:
+            if row.get('r2_key') == old or row.get('r2_url') == ARCHIVE + old:
+                row.update(r2_key=new, r2_url=ARCHIVE + new, updated_at=now)
+                row['processing_notes'] = list(row.get('processing_notes') or []) + ['Renamed. Earlier copy: ' + ARCHIVE + old]
+    for page in (ROOT / 'content').rglob('*.md'):
+        data = page.read_bytes()
+        fresh = data
+        for old, new in names.items():
+            fresh = fresh.replace((ARCHIVE + old).encode(), (ARCHIVE + new).encode())
+        if fresh != data:
+            page.write_bytes(fresh)
+    inventory['generated_at'] = now
+    save(INVENTORY, inventory)
+    r2.update(object_count=len(r2['objects']), total_bytes=sum(o['size_bytes'] for o in r2['objects']), generated_at=now)
+    save(R2, r2)
+    print('Renamed', len(names), 'files')
+
+
 def git(*args):
     return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, check=True).stdout.decode('utf-8-sig')
 
@@ -320,7 +374,9 @@ def check(args):
         name = row['id'] + ' (' + str(row['title']) + ')'
         if row['status'] not in inventory['allowed_statuses']:
             errors.append(name + ': unknown status ' + str(row['status']))
-        errors += [name + ': ' + p for p in review_problems(row)]
+        earlier = before.get(row['id'], {})
+        if any(row.get(f) != earlier.get(f) for f in {*row, *earlier} - RENAME_FIELDS):
+            errors += [name + ': ' + p for p in review_problems(row)]
         if row['status'] not in LIVE:
             if row.get('r2_url') and everywhere[row['r2_url']]:
                 errors.append(name + ': is ' + row['status'] + ' but its file is still linked on the site')
@@ -343,6 +399,8 @@ def check(args):
         now = collections.Counter(urls)
         for url in now.keys() - previous.keys():
             added.append(url)
+            if url.startswith(ARCHIVE) and name_problem(url[len(ARCHIVE):]):
+                errors.append(name_problem(url[len(ARCHIVE):]) + ' on ' + page)
             if url not in known:
                 errors.append('Link has no inventory record: ' + url + ' on ' + page)
         errors += ['Linked twice on ' + page + ': ' + u for u in now
@@ -403,6 +461,12 @@ def main():
     p = commands.add_parser('record', help='save an add, skip, duplicate, superseded or ask decision')
     p.add_argument('file')
     p.set_defaults(run=record)
+    p = commands.add_parser('name', help='check that a new archive path has a clear file name')
+    p.add_argument('key')
+    p.set_defaults(run=name)
+    p = commands.add_parser('rename', help='switch the site to clearer copies, from a JSON list of old and new paths')
+    p.add_argument('file')
+    p.set_defaults(run=rename)
     p = commands.add_parser('check', help='check everything changed since the live version')
     p.add_argument('--base', default='origin/main')
     p.add_argument('--offline', action='store_true')

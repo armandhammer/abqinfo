@@ -246,7 +246,7 @@ Project contact: Andrew de Garmo, Principal Planner, ABQ RIDE — [adegarmo@cabq
 
   Maps building permits and reported construction value along the ART corridor, preserving a concise City GIS snapshot of post-project development activity. Its exact former City download location remains under review.
 
-- [Regional Access Benefits of Albuquerque Rapid Transit (2015 Archived PDF)](https://files.abqinfo.com/transportation/transit/abq-ride/source-c0dfb6d5-regional-accessibility-benefits-associated-with-implementation-of-the-albuquerque-rapid-tr.pdf)
+- [Regional Access Benefits of Albuquerque Rapid Transit (2015 Archived PDF)](https://files.abqinfo.com/transportation/transit/abq-ride/mrcog-albuquerque-rapid-transit-regional-access-benefits-2015.pdf)
 
   Estimates how many more jobs and residents transit riders could reach after ART opened, using ten starting points across Albuquerque. The December 2015 paper presents modeled results prepared before construction, not measured performance.
 
