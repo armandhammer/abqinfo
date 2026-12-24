@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:33:02.525341Z",
+  "generated_at": "2026-12-24T19:50:17.100866Z",
   "allowed_statuses": [
     "pending review",
     "approved for addition",
@@ -24,12 +24,12 @@
     "downloaded": 0,
     "parsed": 0,
     "description drafted": 0,
-    "placement assigned": 168,
-    "implemented": 448,
-    "validated": 1473,
-    "excluded": 2919,
+    "placement assigned": 143,
+    "implemented": 474,
+    "validated": 1469,
+    "excluded": 2928,
     "duplicate": 1604,
-    "superseded": 295,
+    "superseded": 299,
     "blocked": 0,
     "requires human review": 0
   },
@@ -31703,7 +31703,7 @@
     },
     {
       "id": "src-0d585b0b0e0819d7",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/5845/Mid-Region-Regional-Transportation-Plan-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/background-originals/src-0d585b0b0e0819d7/new-mexico-transportation-plan-mid-region-regional-transportation-plan.pdf",
@@ -31750,10 +31750,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "Exact original official-source size/SHA-256 and full public GET verified; background archive complete",
-      "exclusion_reason": null,
+      "exclusion_reason": "Covers the rural counties outside the Albuquerque planning area.",
       "local_path": "research/staging/human-review-reassessment-2026-09-26/src-0d585b0b0e0819d7-1efd3f92.bin",
       "discovered_at": "2026-08-14T23:33:00.2412647Z",
-      "updated_at": "2026-09-26T23:29:36.5166712Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26",
         "geographic_institutional_scope": "City of Albuquerque and its directly connected public infrastructure/services",
@@ -31775,7 +31775,12 @@
         "extracted_word_count": 18723,
         "visual_inspection_evidence": "tmp/pdfs/human-review/src-0d585b0b0e0819d7.png"
       },
-      "review_reason": null
+      "review_reason": null,
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Covers the rural counties outside the Albuquerque planning area."
+      }
     },
     {
       "id": "src-0d5a549bf8dc46e6",
@@ -38407,16 +38412,16 @@
     },
     {
       "id": "src-122524ebaecabdfe",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2260/6-Public-Transportation-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-122524eb-mrcog-2030-metropolitan-transportation-plan-public-transportation.pdf",
-      "r2_key": "transportation/transportation-plans/source-122524eb-mrcog-2030-metropolitan-transportation-plan-public-transportation.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2260/6-Public-Transportation-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-public-transportation-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-public-transportation-2007.pdf",
       "r2_etag": "bd08d6b62d1ffcb5655198e19fb1c788",
       "r2_last_modified": "2026-09-26T13:53:30.397-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Public Transportation",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 6: Public Transportation (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 1383224,
       "checksum_sha256": "d629579261b502fb45f1c4e2f691238f2f916f0593256c0d59bf98cb6e66a761",
@@ -38436,22 +38441,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-122524eb-mrcog-2030-metropolitan-transportation-plan-public-transportation.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-122524ebaecabdfe.pdf",
       "discovered_at": "2026-08-14T23:33:00.5014611Z",
-      "updated_at": "2026-09-26T19:53:33.1196554Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.458827Z",
         "geographic_institutional_scope": "MRCOG",
@@ -38460,6 +38468,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -39320,7 +39335,7 @@
     },
     {
       "id": "src-12bdf1e9036ee327",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2205/R-15-04-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-12bdf1e9-r-15-04.pdf",
@@ -39361,10 +39376,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Short adoption resolution for a regional plan already on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-12bdf1e9036ee327.pdf",
       "discovered_at": "2026-08-14T23:32:59.7724577Z",
-      "updated_at": "2026-09-26T19:51:25.6267266Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.442740Z",
         "geographic_institutional_scope": "MRCOG",
@@ -39373,6 +39388,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Signed official instruments approve specific Albuquerque metropolitan plans, TIP amendments or federal conformity determinations. These are local programme decisions, not generic statewide compliance background."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Short adoption resolution for a regional plan already on the site."
       }
     },
     {
@@ -50768,16 +50788,16 @@
     },
     {
       "id": "src-1b4f9fe87a5e6422",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2263/9-Transportation-Systems-Management-and-Operations-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-1b4f9fe8-mrcog-2030-metropolitan-transportation-plan-transportation-systems-management-and-operatio.pdf",
-      "r2_key": "transportation/transportation-plans/source-1b4f9fe8-mrcog-2030-metropolitan-transportation-plan-transportation-systems-management-and-operatio.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2263/9-Transportation-Systems-Management-and-Operations-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-systems-management-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-systems-management-2007.pdf",
       "r2_etag": "aa37014bd3a318c7921fc40447fcaff9",
       "r2_last_modified": "2026-09-26T13:53:52.974-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Transportation Systems Management and Operations",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 9: Transportation Systems Management (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 3287046,
       "checksum_sha256": "fbad3df9506a476bb450c5d8a134fb8dfc4e43401a9ec6fb7850e1f65f12ebaf",
@@ -50797,22 +50817,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-1b4f9fe8-mrcog-2030-metropolitan-transportation-plan-transportation-systems-management-and-operatio.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-1b4f9fe87a5e6422.pdf",
       "discovered_at": "2026-08-14T23:33:00.5643818Z",
-      "updated_at": "2026-09-26T19:53:55.8083737Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.462758Z",
         "geographic_institutional_scope": "MRCOG",
@@ -50821,6 +50844,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -71836,7 +71866,7 @@
     },
     {
       "id": "src-29a1d22427148b89",
-      "status": "validated",
+      "status": "superseded",
       "source_url": "https://www.mrcog-nm.gov/623/Traffic-Flow-Maps-and-Busiest-Intersecti",
       "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6378/Big-I-Approach-Volumes-Historic-to-Current-2023-PDF",
       "r2_url": "https://files.abqinfo.com/maps/mrmpo-big-i-approach-volumes-1980-2024.pdf",
@@ -71844,7 +71874,7 @@
       "r2_etag": "855cb45fc04711741db2d1cb2ef744be",
       "r2_last_modified": "09/02/2026 14:44:16",
       "agency": "MRCOG",
-      "title": "Big I Approach Volumes, 1980-2024",
+      "title": "Big I Approach Volumes, 1980–2024",
       "date": "2024",
       "file_type": "PDF",
       "size_bytes": 143250,
@@ -71881,10 +71911,15 @@
       ],
       "cross_listing_approved": true,
       "validation_status": "passed: authoritative government provenance, exact local size and SHA-256, public byte-identical R2 download, 20–50-word description, and page placement validated",
-      "exclusion_reason": null,
+      "exclusion_reason": "Replaced on the site by the 2025 edition, which includes the earlier years.",
       "local_path": "research/staging/queue/src-29a1d22427148b89.pdf",
       "discovered_at": "2026-08-14T23:32:59.3890129Z",
-      "updated_at": "2026-09-02T20:51:08.4076695Z"
+      "updated_at": "2026-12-24T19:49:38.611969Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "Replaced on the site by the 2025 edition, which includes the earlier years."
+      }
     },
     {
       "id": "src-29a3e186c9e7828c",
@@ -79935,16 +79970,16 @@
     },
     {
       "id": "src-2fa9c37bc0cc1e2e",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2259/5-Roadways-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-2fa9c37b-mrcog-2030-metropolitan-transportation-plan-roadways.pdf",
-      "r2_key": "transportation/transportation-plans/source-2fa9c37b-mrcog-2030-metropolitan-transportation-plan-roadways.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2259/5-Roadways-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-roadways-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-roadways-2007.pdf",
       "r2_etag": "35afbd372e1a0ffc5e8048de88412b46",
       "r2_last_modified": "2026-09-26T13:54:16.097-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Roadways",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 5: Roadways (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 622213,
       "checksum_sha256": "2a3f81e818c6063f9812377c3581492b7a6bfc73f73793dbba4d4320f7dcba92",
@@ -79964,22 +79999,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-2fa9c37b-mrcog-2030-metropolitan-transportation-plan-roadways.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-2fa9c37bc0cc1e2e.pdf",
       "discovered_at": "2026-08-14T23:32:59.8269275Z",
-      "updated_at": "2026-09-26T19:54:20.0159336Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.457247Z",
         "geographic_institutional_scope": "MRCOG",
@@ -79988,6 +80026,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -106085,16 +106130,16 @@
     },
     {
       "id": "src-437b8dda846d4989",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2257/3-Transportation-Challenges-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-437b8dda-mrcog-2030-metropolitan-transportation-plan-transportation-challenges.pdf",
-      "r2_key": "transportation/transportation-plans/source-437b8dda-mrcog-2030-metropolitan-transportation-plan-transportation-challenges.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2257/3-Transportation-Challenges-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-transportation-challenges-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-transportation-challenges-2007.pdf",
       "r2_etag": "f06ead72194eacda4e2c979fe72accea",
       "r2_last_modified": "2026-09-26T13:54:41.719-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Transportation Challenges",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 3: Transportation Challenges (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 3741587,
       "checksum_sha256": "207bfc07429f9a3c63edb0c57a1fa9aaf7a85aa9917a7684d53607012a032889",
@@ -106114,22 +106159,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-437b8dda-mrcog-2030-metropolitan-transportation-plan-transportation-challenges.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-437b8dda846d4989.pdf",
       "discovered_at": "2026-08-14T23:33:00.5061269Z",
-      "updated_at": "2026-09-26T19:54:45.6003157Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.454739Z",
         "geographic_institutional_scope": "MRCOG",
@@ -106138,6 +106186,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -110717,16 +110772,16 @@
     },
     {
       "id": "src-46ac5779e0d7ff15",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2258/4-Mission-and-Goals-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-46ac5779-mrcog-2030-metropolitan-transportation-plan-mission-and-goals.pdf",
-      "r2_key": "transportation/transportation-plans/source-46ac5779-mrcog-2030-metropolitan-transportation-plan-mission-and-goals.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2258/4-Mission-and-Goals-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-mission-goals-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-mission-goals-2007.pdf",
       "r2_etag": "db065e6d2b727785ae6fe7ab4f20022e",
       "r2_last_modified": "2026-09-26T13:55:08.214-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Mission and Goals",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 4: Mission and Goals (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 57222,
       "checksum_sha256": "2d3e9d577bf4cd9d3d21819ce0db3f2c29a16affa9de89304e67464ed34403fb",
@@ -110746,22 +110801,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-46ac5779-mrcog-2030-metropolitan-transportation-plan-mission-and-goals.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-46ac5779e0d7ff15.pdf",
       "discovered_at": "2026-08-14T23:33:00.2076122Z",
-      "updated_at": "2026-09-26T19:55:10.8622232Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.455851Z",
         "geographic_institutional_scope": "MRCOG",
@@ -110770,6 +110828,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -118173,7 +118238,7 @@
     },
     {
       "id": "src-4c9f1c66d314608a",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2179/Conformity-Approval-PDF?bidId=",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-4c9f1c66-air-quality-conformity-letter.pdf",
@@ -118214,10 +118279,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Procedural air quality approval for a regional plan already on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-4c9f1c66d314608a.pdf",
       "discovered_at": "2026-08-14T23:33:00.3717822Z",
-      "updated_at": "2026-09-26T19:51:55.3473914Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.438563Z",
         "geographic_institutional_scope": "MRCOG",
@@ -118226,6 +118291,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Signed official instruments approve specific Albuquerque metropolitan plans, TIP amendments or federal conformity determinations. These are local programme decisions, not generic statewide compliance background."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Procedural air quality approval for a regional plan already on the site."
       }
     },
     {
@@ -149361,7 +149431,7 @@
     },
     {
       "id": "src-614981bcd06ef6c1",
-      "status": "validated",
+      "status": "superseded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6380/Historic-to-Current-AMPA-Daily-per-Capita-VMT-chart-2023-PDF",
       "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6380/Historic-to-Current-AMPA-Daily-per-Capita-VMT-chart-2024-PDF?bidId=",
       "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-ampa-vmt-per-capita-1970-2024.pdf",
@@ -149369,7 +149439,7 @@
       "r2_etag": null,
       "r2_last_modified": null,
       "agency": "MRCOG",
-      "title": "Historic to Current AMPA Daily per Capita VMT, Chart (PDF)",
+      "title": "Vehicle-Miles Traveled per Capita, 1970–2024",
       "date": null,
       "file_type": "PDF",
       "size_bytes": 184258,
@@ -149407,10 +149477,15 @@
       ],
       "cross_listing_approved": true,
       "validation_status": "passed: authoritative government provenance, exact local size and SHA-256, public byte-identical R2 download, 20–50-word description, and page placement validated",
-      "exclusion_reason": null,
+      "exclusion_reason": "Replaced on the site by the 2025 edition, which includes the earlier years.",
       "local_path": "research/staging/queue/src-614981bcd06ef6c1.pdf",
       "discovered_at": "2026-08-14T23:32:59.9458771Z",
-      "updated_at": "2026-09-03T02:40:09.7981684Z"
+      "updated_at": "2026-12-24T19:49:38.611969Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "Replaced on the site by the 2025 edition, which includes the earlier years."
+      }
     },
     {
       "id": "src-614be70118062297",
@@ -166622,7 +166697,7 @@
     },
     {
       "id": "src-6e176d8210637ebf",
-      "status": "validated",
+      "status": "superseded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6376/AMPA-VMT-Historic-to-Current--Daily-and-Per-Capita-Information-2023-PDF",
       "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6376/AMPA-VMT-Historic-to-Current--Daily-and-Per-Capita-Information-2024-PDF?bidId=",
       "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-ampa-vmt-history-1970-2024.pdf",
@@ -166630,7 +166705,7 @@
       "r2_etag": null,
       "r2_last_modified": null,
       "agency": "MRCOG",
-      "title": "AMPA VMT, Historic to Current: Daily and Per Capita Information (PDF)",
+      "title": "Daily and Per-Capita Vehicle-Miles Traveled, 1970–2024",
       "date": null,
       "file_type": "PDF",
       "size_bytes": 170759,
@@ -166668,10 +166743,15 @@
       ],
       "cross_listing_approved": true,
       "validation_status": "passed: authoritative government provenance, exact local size and SHA-256, public byte-identical R2 download, 20–50-word description, and page placement validated",
-      "exclusion_reason": null,
+      "exclusion_reason": "Replaced on the site by the 2025 edition, which includes the earlier years.",
       "local_path": "research/staging/queue/src-6e176d8210637ebf.pdf",
       "discovered_at": "2026-08-14T23:33:00.1572971Z",
-      "updated_at": "2026-09-03T02:40:09.8473673Z"
+      "updated_at": "2026-12-24T19:49:38.611969Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "Replaced on the site by the 2025 edition, which includes the earlier years."
+      }
     },
     {
       "id": "src-6e1796403cf5dcf3",
@@ -179889,16 +179969,16 @@
     },
     {
       "id": "src-77a504c84cffee27",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2266/12-Transportation-Security-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-77a504c8-mrcog-2030-metropolitan-transportation-plan-transportation-security.pdf",
-      "r2_key": "transportation/transportation-plans/source-77a504c8-mrcog-2030-metropolitan-transportation-plan-transportation-security.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2266/12-Transportation-Security-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-security-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-security-2007.pdf",
       "r2_etag": "72fd642335d6849b4900c65a96c075eb",
       "r2_last_modified": "2026-09-26T13:55:31.676-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Transportation Security",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 12: Transportation Security (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 88449,
       "checksum_sha256": "f279183d57f110812fd687f1d3f0ca6bb9af7f322cc1633068a13db5445f952b",
@@ -179918,22 +179998,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-77a504c8-mrcog-2030-metropolitan-transportation-plan-transportation-security.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-77a504c84cffee27.pdf",
       "discovered_at": "2026-08-14T23:33:00.3730489Z",
-      "updated_at": "2026-09-26T19:55:35.0251342Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.467973Z",
         "geographic_institutional_scope": "MRCOG",
@@ -179942,6 +180025,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -184150,7 +184240,7 @@
     },
     {
       "id": "src-7a90167f2ad9a83e",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/4212/Appendix-H---Model-Methodologies-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-7a90167f-connections-2040-appendix-h-model-methodologies.pdf",
@@ -184191,10 +184281,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Technical description of traffic modeling software with little for residents.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-7a90167f2ad9a83e.pdf",
       "discovered_at": "2026-08-14T23:33:00.1178032Z",
-      "updated_at": "2026-09-26T19:59:16.9191516Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.478699Z",
         "geographic_institutional_scope": "MRCOG",
@@ -184203,6 +184293,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The detailed model-methodology appendix explains the local model, regional input data and forecasting assumptions supporting Albuquerque metropolitan infrastructure choices. It belongs to the existing plan/appendix family and is not an unrelated generic modeling manual."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Technical description of traffic modeling software with little for residents."
       }
     },
     {
@@ -199008,16 +199103,16 @@
     },
     {
       "id": "src-84c4dd82cc737bb3",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2256/2-Our-Metro-Area-Today-and-Tomorrow-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-84c4dd82-mrcog-2030-metropolitan-transportation-plan-our-metro-area-today-and-tomorrow.pdf",
-      "r2_key": "transportation/transportation-plans/source-84c4dd82-mrcog-2030-metropolitan-transportation-plan-our-metro-area-today-and-tomorrow.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2256/2-Our-Metro-Area-Today-and-Tomorrow-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-metro-area-growth-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-metro-area-growth-2007.pdf",
       "r2_etag": "e5152c74f42c330d7dae3b17e76cf219",
       "r2_last_modified": "2026-09-26T13:55:56.641-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Our Metro Area Today and Tomorrow",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 2: Our Metro Area Today and Tomorrow (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 3225517,
       "checksum_sha256": "00d22b10c4682e42932510a05a7bbddf87aff4734aad3002fc28976b7e07c224",
@@ -199037,22 +199132,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-84c4dd82-mrcog-2030-metropolitan-transportation-plan-our-metro-area-today-and-tomorrow.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-84c4dd82cc737bb3.pdf",
       "discovered_at": "2026-08-14T23:33:00.1523052Z",
-      "updated_at": "2026-09-26T19:56:00.5287275Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.453600Z",
         "geographic_institutional_scope": "MRCOG",
@@ -199061,6 +199159,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -203270,16 +203375,16 @@
     },
     {
       "id": "src-87aecb70fc3cd5b3",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2264/10-Freight-and-Commercial-Goods-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-87aecb70-mrcog-2030-metropolitan-transportation-plan-freight-and-commercial-goods.pdf",
-      "r2_key": "transportation/transportation-plans/source-87aecb70-mrcog-2030-metropolitan-transportation-plan-freight-and-commercial-goods.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2264/10-Freight-and-Commercial-Goods-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-freight-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-freight-2007.pdf",
       "r2_etag": "3c4eee698d64daf514dadba3753ee80b",
       "r2_last_modified": "2026-09-26T13:56:21.971-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Freight and Commercial Goods",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 10: Freight (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 52429,
       "checksum_sha256": "697004128256a6c33856d07d3e2dcb1f159a935047d6ee6bca011dd862c56f29",
@@ -203299,22 +203404,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-87aecb70-mrcog-2030-metropolitan-transportation-plan-freight-and-commercial-goods.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-87aecb70fc3cd5b3.pdf",
       "discovered_at": "2026-08-14T23:32:59.477878Z",
-      "updated_at": "2026-09-26T19:56:25.5298883Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.464499Z",
         "geographic_institutional_scope": "MRCOG",
@@ -203323,6 +203431,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -204159,7 +204274,7 @@
     },
     {
       "id": "src-880f10ac96b754dd",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2203/R-15-01-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-880f10ac-r-15-01.pdf",
@@ -204200,10 +204315,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Already included as Appendix K of the Futures 2040 appendices on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-880f10ac96b754dd.pdf",
       "discovered_at": "2026-08-14T23:33:00.4452876Z",
-      "updated_at": "2026-09-26T19:52:23.1300060Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.440089Z",
         "geographic_institutional_scope": "MRCOG",
@@ -204212,6 +204327,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Signed official instruments approve specific Albuquerque metropolitan plans, TIP amendments or federal conformity determinations. These are local programme decisions, not generic statewide compliance background."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Already included as Appendix K of the Futures 2040 appendices on the site."
       }
     },
     {
@@ -216163,16 +216283,16 @@
     },
     {
       "id": "src-90c5665545b9991e",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2255/1-Introduction-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-90c56655-mrcog-2030-metropolitan-transportation-plan-introduction.pdf",
-      "r2_key": "transportation/transportation-plans/source-90c56655-mrcog-2030-metropolitan-transportation-plan-introduction.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2255/1-Introduction-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-introduction-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-introduction-2007.pdf",
       "r2_etag": "0be44b0e9cce06f69c777e39ab7db73f",
       "r2_last_modified": "2026-09-26T13:56:47.584-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Introduction",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 1: Introduction (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 280841,
       "checksum_sha256": "8cf412d8db1340480ea3a3c68d26d56e36fa5c013bf60cfb4ff4c0c926ecc49b",
@@ -216192,22 +216312,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-90c56655-mrcog-2030-metropolitan-transportation-plan-introduction.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-90c5665545b9991e.pdf",
       "discovered_at": "2026-08-14T23:33:00.0966471Z",
-      "updated_at": "2026-09-26T19:56:50.4009751Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.452106Z",
         "geographic_institutional_scope": "MRCOG",
@@ -216216,6 +216339,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -227526,7 +227656,7 @@
     },
     {
       "id": "src-99a8c847c0ec87c8",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2204/R-15-03-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-99a8c847-r-15-03.pdf",
@@ -227567,10 +227697,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Procedural air quality approval for a regional plan already on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-99a8c847c0ec87c8.pdf",
       "discovered_at": "2026-08-14T23:33:00.1734488Z",
-      "updated_at": "2026-09-26T19:52:47.7103483Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.441554Z",
         "geographic_institutional_scope": "MRCOG",
@@ -227579,6 +227709,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Signed official instruments approve specific Albuquerque metropolitan plans, TIP amendments or federal conformity determinations. These are local programme decisions, not generic statewide compliance background."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Procedural air quality approval for a regional plan already on the site."
       }
     },
     {
@@ -237397,16 +237532,16 @@
     },
     {
       "id": "src-a1f621d5eb91c420",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2254/Table-of-Contents-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-a1f621d5-mrcog-2030-metropolitan-transportation-plan-table-of-contents.pdf",
-      "r2_key": "transportation/transportation-plans/source-a1f621d5-mrcog-2030-metropolitan-transportation-plan-table-of-contents.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2254/Table-of-Contents-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-contents-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-contents-2007.pdf",
       "r2_etag": "f5b0647a2d0cf3de07a312af20076b45",
       "r2_last_modified": "2026-09-26T13:57:11.866-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Table of Contents",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan (2007 Archived PDFs)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 134111,
       "checksum_sha256": "dfb6d3e9251f36f3a1fad092b1af809519fe8054308d75bfd346712f57d375af",
@@ -237426,22 +237561,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-a1f621d5-mrcog-2030-metropolitan-transportation-plan-table-of-contents.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-a1f621d5eb91c420.pdf",
       "discovered_at": "2026-08-14T23:33:00.3472769Z",
-      "updated_at": "2026-09-26T19:57:14.7825050Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.450436Z",
         "geographic_institutional_scope": "MRCOG",
@@ -237450,6 +237588,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -260897,16 +261042,16 @@
     },
     {
       "id": "src-b1dd650fabc9c406",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2261/7-Bicycle-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-b1dd650f-mrcog-2030-metropolitan-transportation-plan-bicycle.pdf",
-      "r2_key": "transportation/transportation-plans/source-b1dd650f-mrcog-2030-metropolitan-transportation-plan-bicycle.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2261/7-Bicycle-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-bicycle-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-bicycle-2007.pdf",
       "r2_etag": "fe10b0d9127346dc90d20606b500fcfd",
       "r2_last_modified": "2026-09-26T13:57:35.963-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Bicycle",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 7: Bicycle (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 1057626,
       "checksum_sha256": "d292239111747114f728b95c02a610b12bb03ab01bcfcea4f1e557c6afd5b4be",
@@ -260926,22 +261071,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-b1dd650f-mrcog-2030-metropolitan-transportation-plan-bicycle.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-b1dd650fabc9c406.pdf",
       "discovered_at": "2026-08-14T23:32:59.7923455Z",
-      "updated_at": "2026-09-26T19:57:39.6658057Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.460696Z",
         "geographic_institutional_scope": "MRCOG",
@@ -260950,6 +261098,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -266299,7 +266454,7 @@
     },
     {
       "id": "src-b5a87ce12f1a37d5",
-      "status": "validated",
+      "status": "superseded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6377/River-Crossing-Volumes-Historic-to-Current-2023-PDF",
       "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6377/River-Crossing-Volumes-Historic-to-Current--Daily-and-Per-Capita-Information-2024-PDF?bidId=",
       "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-river-crossing-volumes-1970-2024.pdf",
@@ -266307,7 +266462,7 @@
       "r2_etag": null,
       "r2_last_modified": null,
       "agency": "MRCOG",
-      "title": "River Crossing Volumes - Total, Historic to Current (PDF)",
+      "title": "River-Crossing Traffic Volumes, 1970–2024",
       "date": null,
       "file_type": "PDF",
       "size_bytes": 136268,
@@ -266345,10 +266500,15 @@
       ],
       "cross_listing_approved": true,
       "validation_status": "passed: authoritative government provenance, exact local size and SHA-256, public byte-identical R2 download, 20–50-word description, and page placement validated",
-      "exclusion_reason": null,
+      "exclusion_reason": "Replaced on the site by the 2025 edition, which includes the earlier years.",
       "local_path": "research/staging/queue/src-b5a87ce12f1a37d5.pdf",
       "discovered_at": "2026-08-14T23:32:59.6925061Z",
-      "updated_at": "2026-09-09T20:52:53.9423433Z"
+      "updated_at": "2026-12-24T19:49:38.611969Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "superseded",
+        "reason": "Replaced on the site by the 2025 edition, which includes the earlier years."
+      }
     },
     {
       "id": "src-b5a89df643c9abc4",
@@ -271044,7 +271204,7 @@
     },
     {
       "id": "src-b94bb22557b167e3",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6164/R-23-01-MRRTPO-Title-VI-Resolution_Signed",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-b94bb225-mrrtpo-resolution.pdf",
@@ -271085,10 +271245,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Procedural civil rights resolution for the rural planning area outside Albuquerque.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-b94bb22557b167e3.pdf",
       "discovered_at": "2026-08-14T23:33:00.1270747Z",
-      "updated_at": "2026-09-26T19:23:56.7529414Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.446742Z",
         "geographic_institutional_scope": "MRCOG",
@@ -271097,6 +271257,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Signed official instruments approve specific Albuquerque metropolitan plans, TIP amendments or federal conformity determinations. These are local programme decisions, not generic statewide compliance background."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Procedural civil rights resolution for the rural planning area outside Albuquerque."
       }
     },
     {
@@ -283529,7 +283694,7 @@
     },
     {
       "id": "src-c19104a123d87ad1",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2314/Resolution-Approving-2035-MTP-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-c19104a1-resolution.pdf",
@@ -283570,10 +283735,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Short adoption resolution for a regional plan already on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-c19104a123d87ad1.pdf",
       "discovered_at": "2026-08-14T23:33:00.0270978Z",
-      "updated_at": "2026-09-26T19:24:14.6987826Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.444020Z",
         "geographic_institutional_scope": "MRCOG",
@@ -283582,6 +283747,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Signed official instruments approve specific Albuquerque metropolitan plans, TIP amendments or federal conformity determinations. These are local programme decisions, not generic statewide compliance background."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Short adoption resolution for a regional plan already on the site."
       }
     },
     {
@@ -291490,15 +291660,15 @@
     },
     {
       "id": "src-c7fcd58b9998999c",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6997",
-      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6997/2025-Annual-Performance-and-Expenditure-Report?bidId=",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/6997",
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrmpo-annual-performance-expenditure-report-ffy2025.pdf",
       "r2_key": "transportation/transportation-plans/mrmpo-annual-performance-expenditure-report-ffy2025.pdf",
       "r2_etag": "8fbdb723033f948fcd9dfe01f1089f7f-17",
       "r2_last_modified": null,
-      "agency": "MRCOG",
-      "title": "MRMPO Annual Performance and Expenditure Report, FFY 2025",
+      "agency": "Mid-Region Council of Governments",
+      "title": "MRMPO Annual Performance and Expenditure Report, FFY 2025 (Archived PDF, 136 MB)",
       "date": "2025",
       "file_type": "PDF",
       "size_bytes": 135951095,
@@ -291519,8 +291689,8 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": "Documents MRMPO work, deliverables and expenditures during FFY 2025, including Albuquerque transportation planning, safety, traffic monitoring, development review, incident management, transit studies, ABQ RIDE coordination, consultant work and Title VI compliance.",
-      "description_word_count": 31,
+      "description": "Reports what the regional transportation planning office did and spent from October 2024 through September 2025, including safety, traffic counts, development review, incident management, transit studies, and ABQ RIDE planning.",
+      "description_word_count": 30,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Downloaded exact size: 135951095 bytes (129.65 MiB); SHA-256 recorded.",
@@ -291532,14 +291702,16 @@
         "2026-09-26 owner-invoked human-review reassessment: obsolete storage-only hold cleared after current-source exact size/SHA-256, substantive scope, visual quality and complete live storage reconciliation. Historical approval warnings remain dated evidence, not current authorization gates.",
         "2026-09-26 human-review reassessment: unchanged original archived under current authorization and full public GET matched exact size/SHA-256. Receipt: project-state/discovery/human-review-reassessment-2026-09-26/archive-receipts.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "Exact original official-source size/SHA-256 and full public GET verified; background archive complete",
       "exclusion_reason": null,
       "local_path": "research/staging/human-review-reassessment-2026-09-26/src-c7fcd58b9998999c-e36aa032.bin",
       "discovered_at": "2026-08-14T23:32:59.6778004Z",
-      "updated_at": "2026-09-26T22:28:03.3669359Z",
+      "updated_at": "2026-12-24T19:50:17.100866Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26",
         "geographic_institutional_scope": "MRMPO metropolitan transportation planning and expenditure accountability",
@@ -291562,7 +291734,14 @@
         "visual_inspection_evidence": "tmp/pdfs/human-review/src-c7fcd58b9998999c.png",
         "visual_review": "Complete map reviewed; all 50 report pages reviewed; representative UNM pages across the complete plan reviewed alongside full extracted text."
       },
-      "review_reason": null
+      "review_reason": null,
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Regional planning work for the Albuquerque area",
+        "useful_because": "Shows how regional transportation planning money was spent"
+      }
     },
     {
       "id": "src-c80d513cc903b5eb",
@@ -304583,16 +304762,16 @@
     },
     {
       "id": "src-d0e8e7bc436424a7",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2265/11-Safety-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-d0e8e7bc-mrcog-2030-metropolitan-transportation-plan-safety.pdf",
-      "r2_key": "transportation/transportation-plans/source-d0e8e7bc-mrcog-2030-metropolitan-transportation-plan-safety.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2265/11-Safety-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-safety-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-safety-2007.pdf",
       "r2_etag": "80cc72ffb1c046d4a80e105e081293f8",
       "r2_last_modified": "2026-09-26T13:58:01.239-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Safety",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 11: Safety (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 690226,
       "checksum_sha256": "c93f430963a7d27aa5302f48d427649e6bcbc4b52c6a4096cd9a1dfe466426f9",
@@ -304612,22 +304791,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-d0e8e7bc-mrcog-2030-metropolitan-transportation-plan-safety.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-d0e8e7bc436424a7.pdf",
       "discovered_at": "2026-08-14T23:33:00.4696848Z",
-      "updated_at": "2026-09-26T19:58:04.9378478Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.466206Z",
         "geographic_institutional_scope": "MRCOG",
@@ -304636,6 +304818,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -315951,16 +316140,16 @@
     },
     {
       "id": "src-d8b7b5acf48f4b5b",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2267/13-Evaluation-of-the-Transportation-System-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-d8b7b5ac-mrcog-2030-metropolitan-transportation-plan-evaluation-of-the-transportation-system.pdf",
-      "r2_key": "transportation/transportation-plans/source-d8b7b5ac-mrcog-2030-metropolitan-transportation-plan-evaluation-of-the-transportation-system.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2267/13-Evaluation-of-the-Transportation-System-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-evaluation-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-evaluation-2007.pdf",
       "r2_etag": "6afc39df3ab89959514acf65ea1e3e2e",
       "r2_last_modified": "2026-09-26T13:58:26.476-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Evaluation of the Transportation System",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 13: Evaluation of the Transportation System (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 1176101,
       "checksum_sha256": "1c8c06361767956b61d9d55bf2ac821134478d229e203a3c8c0ebd32b84c36f2",
@@ -315980,22 +316169,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-d8b7b5ac-mrcog-2030-metropolitan-transportation-plan-evaluation-of-the-transportation-system.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-d8b7b5acf48f4b5b.pdf",
       "discovered_at": "2026-08-14T23:33:00.0299363Z",
-      "updated_at": "2026-09-26T19:58:29.6724204Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.469756Z",
         "geographic_institutional_scope": "MRCOG",
@@ -316004,6 +316196,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -356192,16 +356391,16 @@
     },
     {
       "id": "src-f6271cb7607a5804",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://cabq.legistar.com/LegislationDetail.aspx?GUID=D9480313-E65D-4287-8E70-5214FD423609&ID=6517786&Options=ID%7CText%7CAttachments%7C&Search=o-24-6",
-      "direct_file_url": "https://cabq.legistar.com/View.ashx?M=F&ID=13190899&GUID=CB647439-22B0-4E52-A6C7-9ACFA8A8A328",
+      "direct_file_url": "https://cabq.legistar.com/LegislationDetail.aspx?GUID=D9480313-E65D-4287-8E70-5214FD423609&ID=6517786&Options=ID%7CText%7CAttachments%7C&Search=o-24-6",
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/cabq-complete-streets-green-stormwater-ordinance-o-2024-008.pdf",
       "r2_key": "transportation/transportation-plans/cabq-complete-streets-green-stormwater-ordinance-o-2024-008.pdf",
       "r2_etag": "f10b46ae6ecf9a586971e67c883ce013",
       "r2_last_modified": "2026-09-26T10:55:50.789-06:00",
       "agency": "City of Albuquerque",
-      "title": "Enacted Ordinance O-2024-008: Complete Streets Green Stormwater Infrastructure Amendment",
-      "date": "2024-04-17",
+      "title": "Complete Streets Green Stormwater Amendment, O-2024-008 (April 2024 Archived PDF)",
+      "date": "2024-04-12",
       "file_type": "PDF",
       "size_bytes": 162611,
       "checksum_sha256": "bd50db65917b77f6734bb7918bf930e1ea18afd282cc42971487dd94725e5798",
@@ -356221,22 +356420,24 @@
       "cited_successors": [],
       "provenance_status": "Authoritative final enacted attachment captured from City Legistar; O-2024-008 and publication date verified against the legislative detail page.",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": "Amends Albuquerque's Complete Streets ordinance to define arid-adapted green stormwater infrastructure and include it in City medians and landscape buffers.",
-      "description_word_count": 20,
+      "description": "Amends the Complete Streets Ordinance to require green stormwater features, such as sunken planting areas that capture street runoff, in road, median, and landscape projects where practical. City Council passed it 9 to 0 in April 2024.",
+      "description_word_count": 37,
       "processing_notes": [
         "Final enacted counterpart to C/S O-24-6 (src-844d4e3d0227e107); captured container has 6 pages, 162611 bytes, and SHA-256 bd50db65917b77f6734bb7918bf930e1ea18afd282cc42971487dd94725e5798.",
         "Archive preparation only: proposed R2 key transportation/transportation-plans/cabq-complete-streets-green-stormwater-ordinance-o-2024-008.pdf was collision-checked against project-state/r2-inventory.json; no R2 upload or public content action is authorized.",
         "Mission-scope audit 2026-09-22: passes_both_gates. Saved counterpart capture establishes these as final City legislative records with direct civic-information value. Prior proposed placement/archive-preparation evidence is preserved as historical evidence and superseded for any excluded record.",
         "Background campaign 2026-09-26: unchanged authoritative original exact-source staged and public-byte verified at transportation/transportation-plans/cabq-complete-streets-green-stormwater-ordinance-o-2024-008.pdf; 162611 bytes / SHA-256 bd50db65917b77f6734bb7918bf930e1ea18afd282cc42971487dd94725e5798. No visitor-visible implementation. Governing campaign evidence: project-state/discovery/approved-backlog-background-archive-campaign-2026-09-26.json."
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "authoritative source and fresh full public R2 GET match exact size and SHA-256; archival complete; no visitor-visible implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/approved-background-campaign-2026-09-26/src-f6271cb7607a5804.pdf",
       "discovered_at": "2026-09-20T16:19:08.0802471Z",
-      "updated_at": "2026-09-26T16:55:54.8922932Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "quality_assessment": {
         "visual_inspection": "Final enacted Legistar PDF container was captured; page extent is 6 pages.",
         "measured_content": "6 pages; 162,611 bytes; SHA-256 bd50db65917b77f6734bb7918bf930e1ea18afd282cc42971487dd94725e5798.",
@@ -356254,6 +356455,13 @@
         "general_context_exclusion_test": "A City enactment is not approved solely because it can sit on a topical page; its formal municipal decision-making content supplies the value.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Saved counterpart capture establishes these as final City legislative records with direct civic-information value."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Amends an Albuquerque street design ordinance",
+        "useful_because": "Shows what new street projects must include for stormwater"
       }
     },
     {
@@ -361704,7 +361912,7 @@
     },
     {
       "id": "src-f9b2e06b5c9647dd",
-      "status": "placement assigned",
+      "status": "excluded",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2327/Air-Quality-Conformity-PDF",
       "direct_file_url": null,
       "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-f9b2e06b-air-quality-conformity-letter.pdf",
@@ -361745,10 +361953,10 @@
       "implementation_locations": [],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
-      "exclusion_reason": null,
+      "exclusion_reason": "Procedural air quality approval for a regional plan already on the site.",
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-f9b2e06b5c9647dd.pdf",
       "discovered_at": "2026-08-14T23:32:59.8474828Z",
-      "updated_at": "2026-09-26T19:53:10.1599634Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.445499Z",
         "geographic_institutional_scope": "MRCOG",
@@ -361757,6 +361965,11 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Signed official instruments approve specific Albuquerque metropolitan plans, TIP amendments or federal conformity determinations. These are local programme decisions, not generic statewide compliance background."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "skip",
+        "reason": "Procedural air quality approval for a regional plan already on the site."
       }
     },
     {
@@ -371459,16 +371672,16 @@
     },
     {
       "id": "src-ffd9bf769ec5eec3",
-      "status": "placement assigned",
+      "status": "implemented",
       "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2268/14-Public-Participation-PDF",
-      "direct_file_url": null,
-      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/source-ffd9bf76-mrcog-2030-metropolitan-transportation-plan-public-participation.pdf",
-      "r2_key": "transportation/transportation-plans/source-ffd9bf76-mrcog-2030-metropolitan-transportation-plan-public-participation.pdf",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/2268/14-Public-Participation-PDF",
+      "r2_url": "https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-public-participation-2007.pdf",
+      "r2_key": "transportation/transportation-plans/mrcog-2030-transportation-plan-public-participation-2007.pdf",
       "r2_etag": "eedf0232a1d8ead5f78eec9d3b46a528",
       "r2_last_modified": "2026-09-26T13:58:51.039-06:00",
       "agency": "Mid-Region Council of Governments",
-      "title": "MRCOG 2030 Metropolitan Transportation Plan: Public Participation",
-      "date": null,
+      "title": "MRCOG 2030 Metropolitan Transportation Plan, Chapter 14: Public Participation (2007 Archived PDF)",
+      "date": "2007-04-26",
       "file_type": "PDF",
       "size_bytes": 95139,
       "checksum_sha256": "1e9fbeb1545128f7d039f61ff4a270afe808a68d061badc890fa7fc5b4f0bbff",
@@ -371488,22 +371701,25 @@
       "cited_successors": [],
       "provenance_status": "authoritative government source recorded",
       "proposed_canonical_page": "content/transportation/transportation-plans.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.",
+      "description_word_count": 37,
       "processing_notes": [
         "Discovered by deterministic crawl of https://riometro.org/381/Rio-Metro-Publications.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json. Background only; no content or publication changes.",
-        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json"
+        "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-152-04-2026-09-26.json",
+        "Renamed. Earlier copy: https://files.abqinfo.com/transportation/transportation-plans/source-ffd9bf76-mrcog-2030-metropolitan-transportation-plan-public-participation.pdf"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/transportation-plans.md",
+      "implementation_locations": [
+        "content/transportation/transportation-plans.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-ffd9bf769ec5eec3.pdf",
       "discovered_at": "2026-08-14T23:33:00.5414202Z",
-      "updated_at": "2026-09-26T19:58:53.6916934Z",
+      "updated_at": "2026-12-24T19:49:27.857494Z",
       "scope_assessment": {
         "assessed_at": "2026-09-26T18:58:05.471585Z",
         "geographic_institutional_scope": "MRCOG",
@@ -371512,6 +371728,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. Fourteen original deliveries, together with the already retained pedestrian element src-00edbf1ee3434578, form the historic regional plan. Local forecasts, facility priorities, funding, safety and mode policies are substantive; preserve each original but curate one plan family, not fourteen independent standalone fragments."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Long-range transportation plan for the Albuquerque area",
+        "useful_because": "Shows what planners expected and proposed for 2030"
       }
     },
     {
@@ -384350,6 +384573,336 @@
         "useful_because": "Shows that relocating or rebuilding the fairgrounds was studied two decades ago"
       },
       "updated_at": "2026-12-24T17:28:46.066547Z"
+    },
+    {
+      "id": "doc-98cffc59447ad33f",
+      "status": "implemented",
+      "title": "Albuquerque Metropolitan Planning Area Daily Vehicle-Miles Traveled per Capita, 1970–2025 (Archived Image)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2025",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7815/AMPA25VMTperCap_trendLINE",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7815/AMPA25VMTperCap_trendLINE",
+      "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-vmt-per-capita-1970-2025.png",
+      "r2_key": "transportation/traffic-operations/mrmpo-vmt-per-capita-1970-2025.png",
+      "file_type": "PNG",
+      "size_bytes": 132687,
+      "checksum_sha256": "466f71519109d537b373454b8554116df3d98524ed0691bfbb68952e4adeb8cf",
+      "description": "Charts daily miles driven per person in the Albuquerque area from 1970 through 2025. It shows the long rise, the sharp drop in 2020, the recovery that followed, and a decline in 2025.",
+      "description_word_count": 33,
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Miles driven per person in the Albuquerque area",
+        "useful_because": "Shows whether residents are driving more or less over time"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-d93bf558f8f1bae5",
+      "status": "implemented",
+      "title": "Albuquerque Metropolitan Planning Area Population and Daily Vehicle-Miles Traveled, 1970–2025 (Archived PDF)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2025",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7817/AMPAVMTHisttoCurrentDailyPerCap_to25TABLE",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7817/AMPAVMTHisttoCurrentDailyPerCap_to25TABLE",
+      "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-vmt-history-1970-2025.pdf",
+      "r2_key": "transportation/traffic-operations/mrmpo-vmt-history-1970-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 91891,
+      "checksum_sha256": "2057e115ca691bc62d3ecc2d5f424d03973f3c093a01606a0e8b30e12b935253",
+      "description": "Lists population, miles of roadway, and daily miles driven in the Albuquerque area for each year from 1970 through 2025. Daily driving fell 4.4 percent in 2025, to about 20.8 million miles.",
+      "description_word_count": 32,
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Yearly driving and population totals for the Albuquerque area",
+        "useful_because": "Provides the numbers behind regional traffic trends since 1970"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-5fcfe2ce48e89b10",
+      "status": "implemented",
+      "title": "Albuquerque River-Crossing Traffic by Bridge, 1984–2025 (Archived PDF)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2025",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7823/RiverCrossings_Indiv_Vols_to25-Histo",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7823/RiverCrossings_Indiv_Vols_to25-Histo",
+      "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-river-crossing-volumes-by-bridge-1984-2025.pdf",
+      "r2_key": "transportation/traffic-operations/mrmpo-river-crossing-volumes-by-bridge-1984-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 87187,
+      "checksum_sha256": "c5f32e9062c393f31441927c2e2ae288452e213f9bd334f9808c5339b17c859a",
+      "description": "Charts average weekday traffic on each Albuquerque-area Rio Grande crossing from 1984 through 2025, including Interstate 40, Paseo del Norte, Alameda, Montaño, Central, Bridge, and Rio Bravo. Stacked bars also show the combined total.",
+      "description_word_count": 34,
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Traffic on each Rio Grande bridge in the Albuquerque area",
+        "useful_because": "Shows which bridges carry the most traffic and how that changed"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-40362ff18a63c013",
+      "status": "implemented",
+      "title": "Albuquerque Metropolitan Planning Area Summary Statistics (2025 Archived PDF)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2025",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7813/2025AMPA_SummStatsMileageVMT-VHTadj",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7813/2025AMPA_SummStatsMileageVMT-VHTadj",
+      "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-summary-statistics-2025.pdf",
+      "r2_key": "transportation/traffic-operations/mrmpo-summary-statistics-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 92474,
+      "checksum_sha256": "516eac29d7cdb56adc0a37550bdd1294e29140286e036bc391b5171074e8f1e5",
+      "description": "Totals 2025 roadway miles, weekday miles driven, hours of travel, and average speeds in the Albuquerque area. Figures are broken out by road type, from interstates to local streets, for urban and rural areas.",
+      "description_word_count": 34,
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Road mileage and traffic totals for the Albuquerque area",
+        "useful_because": "Shows how much traffic each type of road carries"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-a0cb27d671e0bf84",
+      "status": "implemented",
+      "title": "Albuquerque Metropolitan Area Top 75 Busiest Intersections (2025 Archived PDF)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2025",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7820/BusiestInts_2019_2025_Top75_v03_TABLEWebPage",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7820/BusiestInts_2019_2025_Top75_v03_TABLEWebPage",
+      "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-top-75-busiest-intersections-2025.pdf",
+      "r2_key": "transportation/traffic-operations/mrmpo-top-75-busiest-intersections-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 72729,
+      "checksum_sha256": "47f3184812825516ec4302a6879e946a9b1e8ff302dd9268cdb007c20ef7deb3",
+      "description": "Ranks the area’s 75 busiest intersections by 2025 weekday traffic and gives each one’s rank and count back to 2019. Montgomery and San Mateo ranked first, with about 79,000 vehicles a day.",
+      "description_word_count": 32,
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Ranks the busiest intersections in the Albuquerque area",
+        "useful_because": "Lets residents compare traffic at specific intersections across seven years"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-011cf957e0be74e8",
+      "status": "implemented",
+      "title": "Greater Albuquerque Area Traffic Flows (2025 Archived PDF)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2026-12",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7810/2025-TFM-Greater-ABQ",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7810/2025-TFM-Greater-ABQ",
+      "r2_url": "https://files.abqinfo.com/maps/mrmpo-greater-albuquerque-traffic-flows-2025.pdf",
+      "r2_key": "maps/mrmpo-greater-albuquerque-traffic-flows-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 28060827,
+      "checksum_sha256": "8e8222fc1fd475cf314df081f8bd2783988c11d62a696873ed799a074ad7a9ec",
+      "description": "Maps 2025 average weekday traffic on major streets across Albuquerque and nearby communities, with a count for each road segment, Uptown and Downtown insets, and a chart of area driving from 2019 through 2025.",
+      "description_word_count": 34,
+      "implementation_location": "content/maps-data/maps.md",
+      "implementation_locations": [
+        "content/maps-data/maps.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Traffic counts on major streets across Albuquerque",
+        "useful_because": "Shows how many vehicles use a particular street each weekday"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-857983db7ce278bb",
+      "status": "implemented",
+      "title": "East Mountains Traffic Flows (2025 Archived PDF)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2026-12",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7812/2025-TFM-BernCounty-East",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7812/2025-TFM-BernCounty-East",
+      "r2_url": "https://files.abqinfo.com/maps/mrmpo-east-mountains-traffic-flows-2025.pdf",
+      "r2_key": "maps/mrmpo-east-mountains-traffic-flows-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 2226441,
+      "checksum_sha256": "e1b339e84105799484bf446ef484d7700a53feb4e61b32b315341c756a144e9a",
+      "description": "Maps 2025 average weekday traffic on Interstate 40, NM 14, NM 333, NM 337, NM 344, Frost Road, and other roads east of Albuquerque, with a chart of area driving in recent years.",
+      "description_word_count": 33,
+      "implementation_location": "content/maps-data/maps.md",
+      "implementation_locations": [
+        "content/maps-data/maps.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Traffic counts on East Mountains roads near Albuquerque",
+        "useful_because": "Shows how many vehicles use each mountain road on weekdays"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-dd991ffab0596b20",
+      "status": "implemented",
+      "title": "Albuquerque Metropolitan Area’s 25 Busiest Intersections (2025 Archived PDF)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2025",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7824/25-Busiest-Intersections-AMPA-2025",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7824/25-Busiest-Intersections-AMPA-2025",
+      "r2_url": "https://files.abqinfo.com/maps/mrmpo-busiest-intersections-2025.pdf",
+      "r2_key": "maps/mrmpo-busiest-intersections-2025.pdf",
+      "file_type": "PDF",
+      "size_bytes": 1961843,
+      "checksum_sha256": "228344189ef8f31a2b9024428330cf5af9ea1e8c68344cb28d4bcc7f11373453",
+      "description": "Maps and lists the area’s 25 busiest intersections by 2025 weekday traffic. Several are clustered along Montgomery Boulevard, Paseo del Norte, and Coors Boulevard. The top 75 table has earlier years for comparison.",
+      "description_word_count": 33,
+      "implementation_location": "content/maps-data/maps.md",
+      "implementation_locations": [
+        "content/maps-data/maps.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Maps the busiest intersections in the Albuquerque area",
+        "useful_because": "Shows at a glance where the heaviest intersection traffic occurs"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-b162826e47f2e84a",
+      "status": "implemented",
+      "title": "Big I Approach Volumes, 1980–2025 (Archived Image)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2025",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7818/BigI_Trnd8025HISTO",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7818/BigI_Trnd8025HISTO",
+      "r2_url": "https://files.abqinfo.com/maps/mrmpo-big-i-approach-volumes-1980-2025.png",
+      "r2_key": "maps/mrmpo-big-i-approach-volumes-1980-2025.png",
+      "file_type": "PNG",
+      "size_bytes": 133831,
+      "checksum_sha256": "e86eea9c59b0f2383f719d3e9fea6e6fbeb79183fa1312b74a62b1d74aee6f34",
+      "description": "Charts average weekday traffic entering Albuquerque’s Big I interchange from 1980 through 2025. It shows long-term growth to a 2019 peak, a drop in 2020, and a slight decline in 2025 after several years of recovery.",
+      "description_word_count": 36,
+      "implementation_location": "content/maps-data/maps.md",
+      "implementation_locations": [
+        "content/maps-data/maps.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Traffic at the Albuquerque interchange of I-25 and I-40",
+        "useful_because": "Gives a long-term baseline for judging proposed interchange changes"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
+    },
+    {
+      "id": "doc-c2f48c32834a8b72",
+      "status": "implemented",
+      "title": "Remote Work and Vehicle-Miles Traveled, 2012–2025 (Archived Image)",
+      "agency": "Mid-Region Council of Governments",
+      "date": "2025",
+      "source_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7821/RemoteWorkIn-OfficePercentageandVMTTrendChart",
+      "direct_file_url": "https://www.mrcog-nm.gov/DocumentCenter/View/7821/RemoteWorkIn-OfficePercentageandVMTTrendChart",
+      "r2_url": "https://files.abqinfo.com/transportation/traffic-operations/mrmpo-remote-work-vehicle-miles-2012-2025.png",
+      "r2_key": "transportation/traffic-operations/mrmpo-remote-work-vehicle-miles-2012-2025.png",
+      "file_type": "PNG",
+      "size_bytes": 71430,
+      "checksum_sha256": "5ee026c0172cdc05ba330717e08673fa1ef212907c506a5d52e85f14add4b76c",
+      "description": "Charts the number of Albuquerque-area workers on site and at home from 2012 through 2025, alongside regional driving. The share working from home rose from 5 percent in 2019 to 19 percent in 2021, then fell to 11 percent in 2025.",
+      "description_word_count": 41,
+      "implementation_location": "content/transportation/operations-data.md",
+      "implementation_locations": [
+        "content/transportation/operations-data.md"
+      ],
+      "cross_listing_approved": false,
+      "exclusion_reason": null,
+      "provenance_status": null,
+      "processing_notes": [],
+      "discovered_at": "2026-12-24T19:49:27.857494Z",
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "Useful record added to the site.",
+        "about_albuquerque": "Remote work and driving in the Albuquerque area",
+        "useful_because": "Shows how working from home changed regional commuting and driving"
+      },
+      "updated_at": "2026-12-24T19:49:27.857494Z"
     }
   ]
 }

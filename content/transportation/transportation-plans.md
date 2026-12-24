@@ -92,11 +92,30 @@ Regional plans, long-range plans, and other system-level transportation planning
 
   Preserves the complete 2035 regional plan and appendices, documenting growth forecasts, multimodal needs, project priorities, financial constraints, environmental analysis, public involvement, and amendments adopted through May 2014.
 
-- [MRCOG 2030 Metropolitan Transportation Plan: Pedestrian Element (2008 Archived PDF)](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-mtp-pedestrian-element-2008.pdf)
-
-  Establishes the Pedestrian Composite Index, maps walking priorities and missing sidewalks, and frames regional policy, accessibility, project, grant, and multimodal implementation needs. [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2262/8-Pedestrian-PDF) · [MRCOG MTP Archive](https://www.mrcog-nm.gov/267/MTP-Archive)
-
   [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2286/Complete-Final-MTP-PDF) · [MRCOG MTP Archive](https://www.mrcog-nm.gov/267/MTP-Archive)
+
+- [MRCOG 2030 Metropolitan Transportation Plan (2007 Archived PDFs)](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-contents-2007.pdf)
+
+  The Albuquerque area’s long-range transportation plan adopted in April 2007, in separate chapters. It covers expected growth, roads, transit, bicycling, walking, freight, and safety, and tests how well the planned projects would meet regional goals by 2030.
+
+  [Official MRCOG Contents PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2254/Table-of-Contents-PDF) · [MRCOG MTP Archive](https://www.mrcog-nm.gov/267/MTP-Archive)
+
+  Chapters:
+
+  - [1. Introduction](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-introduction-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2255/1-Introduction-PDF)
+  - [2. Our Metro Area Today and Tomorrow](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-metro-area-growth-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2256/2-Our-Metro-Area-Today-and-Tomorrow-PDF)
+  - [3. Transportation Challenges](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-transportation-challenges-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2257/3-Transportation-Challenges-PDF)
+  - [4. Mission and Goals](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-mission-goals-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2258/4-Mission-and-Goals-PDF)
+  - [5. Roadways](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-roadways-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2259/5-Roadways-PDF)
+  - [6. Public Transportation](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-public-transportation-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2260/6-Public-Transportation-PDF)
+  - [7. Bicycle](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-bicycle-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2261/7-Bicycle-PDF)
+  - [8. Pedestrian](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-mtp-pedestrian-element-2008.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2262/8-Pedestrian-PDF)
+  - [9. Transportation Systems Management](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-systems-management-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2263/9-Transportation-Systems-Management-and-Operations-PDF)
+  - [10. Freight](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-freight-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2264/10-Freight-and-Commercial-Goods-PDF)
+  - [11. Safety](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-safety-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2265/11-Safety-PDF)
+  - [12. Transportation Security](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-security-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2266/12-Transportation-Security-PDF)
+  - [13. Evaluation of the Transportation System](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-evaluation-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2267/13-Evaluation-of-the-Transportation-System-PDF)
+  - [14. Public Participation](https://files.abqinfo.com/transportation/transportation-plans/mrcog-2030-transportation-plan-public-participation-2007.pdf) · [MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/2268/14-Public-Participation-PDF)
 
 ### 2026 Long-Range Transportation System Maps
 
@@ -202,9 +221,11 @@ The preserved FFY 2008 and 2009 originals contain only one-page report cover she
 
   [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6927) · [Current Unified Planning Work Program](https://www.mrcog-nm.gov/310/Unified-Planning-Work-Program)
 
-- [MRMPO Annual Performance and Expenditure Report, FFY 2025 (Official PDF, 129.65 MiB)](https://www.mrcog-nm.gov/DocumentCenter/View/6997)
+- [MRMPO Annual Performance and Expenditure Report, FFY 2025 (Archived PDF, 136 MB)](https://files.abqinfo.com/transportation/transportation-plans/mrmpo-annual-performance-expenditure-report-ffy2025.pdf)
 
-  Documents MRMPO work, deliverables, staffing, and expenditures during FFY 2025, including safety, traffic monitoring, metropolitan planning, development review, incident management, transit studies, ABQ RIDE activities, consultant work, and Title VI compliance. The original exceeds ABQInfo's 100 MB upload safeguard and remains linked from MRCOG pending archival approval.
+  Reports what the regional transportation planning office did and spent from October 2024 through September 2025, including safety, traffic counts, development review, incident management, transit studies, and ABQ RIDE planning.
+
+  [Official MRCOG PDF](https://www.mrcog-nm.gov/DocumentCenter/View/6997)
 
 - [MRMPO Annual Performance and Expenditure Report, FFY 2024 (Archived PDF)](https://files.abqinfo.com/transportation/transportation-plans/mrmpo-annual-performance-expenditure-report-ffy2024.pdf)
 
@@ -420,6 +441,12 @@ The [2004 street-program record](/city-data/capital-spending/#20032004-general-o
   Records the October 2010 Streets schedule, totaling $234.35 million through 2019 for roadway, intersection, paving, bridge, sidewalk, traffic management, trails, bikeways, lighting, and corridor projects. [Full October 2010 capital-program record](/city-data/capital-spending/#october-2010-program-scope-and-schedule-records) · [Official City PDF](https://www.cabq.gov/municipaldevelopment/documents/cip-documents/environmental-planning-commission-2011-go-bond-program/streets_summary.pdf)
 
 ### Current and Other Citywide Records
+
+- [Complete Streets Green Stormwater Amendment, O-2024-008 (April 2024 Archived PDF)](https://files.abqinfo.com/transportation/transportation-plans/cabq-complete-streets-green-stormwater-ordinance-o-2024-008.pdf)
+
+  Amends the Complete Streets Ordinance to require green stormwater features, such as sunken planting areas that capture street runoff, in road, median, and landscape projects where practical. City Council passed it 9 to 0 in April 2024.
+
+  [Official City Record](https://cabq.legistar.com/LegislationDetail.aspx?GUID=D9480313-E65D-4287-8E70-5214FD423609&ID=6517786&Options=ID%7CText%7CAttachments%7C&Search=o-24-6)
 
 - [Albuquerque Complete Streets Ordinance Update (2019 archived PDF)](https://files.abqinfo.com/transportation/transportation-plans/cabq-complete-streets-ordinance-o-19-64-2019.pdf)
 
