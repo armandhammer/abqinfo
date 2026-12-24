@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T16:49:14.326828Z",
+  "generated_at": "2026-12-24T17:17:11.597664Z",
   "allowed_statuses": [
     "pending review",
     "approved for addition",
@@ -24,8 +24,8 @@
     "downloaded": 0,
     "parsed": 0,
     "description drafted": 0,
-    "placement assigned": 360,
-    "implemented": 333,
+    "placement assigned": 359,
+    "implemented": 334,
     "validated": 1473,
     "excluded": 2873,
     "duplicate": 1603,
@@ -195836,36 +195836,38 @@
     },
     {
       "id": "src-8331f1d05445b90a",
-      "status": "placement assigned",
-      "source_url": "https://www.cabq.gov/neighborhood-traffic-management-program/neighborhood-traffic-management-program/resolveuid/c6583bf29b1046c2964d63d6e688af63",
-      "direct_file_url": null,
+      "status": "implemented",
+      "source_url": "https://www.cabq.gov/neighborhood-traffic-management-program",
+      "direct_file_url": "https://www.cabq.gov/neighborhood-traffic-management-program/documents/2020-ntmp-manual.pdf",
       "r2_url": "https://files.abqinfo.com/transportation/roadway-projects/speed-management/source-8331f1d0-neighborhood-traffic-management-program-program-document.pdf",
       "r2_key": "transportation/roadway-projects/speed-management/source-8331f1d0-neighborhood-traffic-management-program-program-document.pdf",
       "r2_etag": "c6101e9b43b94564e1fc33dec1af9c4a",
       "r2_last_modified": "2026-09-26T13:25:29.916-06:00",
       "agency": "City of Albuquerque",
-      "title": "Neighborhood Traffic Management Program: program document",
-      "date": null,
+      "title": "Neighborhood Traffic Management Program Manual (October 2020 Archived PDF)",
+      "date": "2020-10",
       "file_type": "PDF",
       "size_bytes": 4101479,
       "checksum_sha256": "cb4359339d0360f4289003a870a4ed81b87605314278916db8d1bf21e8cd53ae",
       "proposed_canonical_page": "content/transportation/roadway-projects/speed-management.md",
-      "description": null,
-      "description_word_count": 0,
+      "description": "Explains how residents can request traffic calming on Albuquerque's local and collector streets, including eligibility, petitions, qualifying thresholds and funding priority. A toolbox describes each measure's benefits and costs. This edition updates the 2015 manual.",
+      "description_word_count": 35,
       "processing_notes": [
         "Discovered by deterministic crawl of https://www.cabq.gov/neighborhood-traffic-management-program.",
         "Exact metadata and relevance remain pending source review.",
         "Second large ordinary campaign 2026-09-26: explicit reviewed evidence project-state/discovery/ordinary-second-large-campaign-family-296-2026-09-26.json. Background only; no content or publication changes.",
         "Second large ordinary campaign 2026-09-26: unchanged original exact-public-byte verified; background archival only. project-state/discovery/ordinary-second-large-campaign-family-296-2026-09-26.json"
       ],
-      "implementation_location": null,
-      "implementation_locations": [],
+      "implementation_location": "content/transportation/roadway-projects/speed-management.md",
+      "implementation_locations": [
+        "content/transportation/roadway-projects/speed-management.md"
+      ],
       "cross_listing_approved": false,
       "validation_status": "exact authoritative source and fresh public R2 GET match size/SHA-256; archive complete; no implementation",
       "exclusion_reason": null,
       "local_path": "research/staging/ordinary-second-large-campaign-2026-09-26/src-8331f1d05445b90a.pdf",
       "discovered_at": "2026-08-04T11:50:35.799383Z",
-      "updated_at": "2026-09-26T19:25:31.3743139Z",
+      "updated_at": "2026-12-24T17:17:11.597664Z",
       "parent_url": "https://www.cabq.gov/neighborhood-traffic-management-program",
       "referring_urls": [
         "https://www.cabq.gov/neighborhood-traffic-management-program"
@@ -195889,6 +195891,13 @@
         "general_context_exclusion_test": "City hosting, jurisdiction, geographic origin and procedural usefulness alone are insufficient; the actual document function and distinct public value control.",
         "final_scope_decision": "passes_both_gates",
         "substantive_rationale": "Fresh exact authoritative original reviewed. The complete October 2020 manual contains City eligibility, application/evaluation process, actual local programme policy and the complete toolbox. Retain the coherent manual; isolated generic toolbox sheets do not deserve separate standalone entries."
+      },
+      "review": {
+        "date": "2026-12-24",
+        "decision": "add",
+        "reason": "The site had the 2015 edition but not this 2020 update.",
+        "about_albuquerque": "City manual governing traffic calming requests on Albuquerque local and collector streets.",
+        "useful_because": "Residents learn whether their street qualifies, how to apply and how projects are ranked for funding."
       }
     },
     {
