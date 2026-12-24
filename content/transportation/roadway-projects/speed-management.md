@@ -20,7 +20,7 @@ Traffic calming and speed management initiatives.
 
 - [Neighborhood Traffic Management Program Manual (October 2020 Archived PDF)](https://files.abqinfo.com/transportation/roadway-projects/speed-management/source-8331f1d0-neighborhood-traffic-management-program-program-document.pdf)
 
-  Explains how residents can request traffic calming on Albuquerque's local and collector streets, including eligibility, petitions, scoring thresholds and funding priority. A toolbox describes each measure's benefits and costs. This edition updates the 2015 manual.
+  Explains how residents can request traffic calming on Albuquerque's local and collector streets, including eligibility, petitions, qualifying thresholds and funding priority. A toolbox describes each measure's benefits and costs. This edition updates the 2015 manual.
 
   [Official City PDF](https://www.cabq.gov/neighborhood-traffic-management-program/documents/2020-ntmp-manual.pdf)
 
